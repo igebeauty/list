@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Chaussettes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Sous-vêtements",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "T-shirts basiques",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Serviettes de bain",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Torchons de cuisine",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Lavettes",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Drap-housse",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Taies d'oreiller",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Collants",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pyjama",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Vêtements enfants",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pelotes de laine",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Panier de rangement",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pull",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

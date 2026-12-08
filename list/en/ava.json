@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Paper napkins",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Paper plates",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Paper cups",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tablecloth roll",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Gift wrapping paper",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Gift ribbon",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Greeting cards",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Balloons",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Birthday candles",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tealight candles",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Notebooks",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "A4 printer paper",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Ballpoint pens",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Envelopes",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Adhesive tape",
+    "category": "Other",
+    "unit": "roll"
+  },
+  {
+    "name": "Bubble wrap",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Coffee filters",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Storage boxes",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

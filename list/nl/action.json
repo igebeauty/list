@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Vuilniszakken",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Aluminiumfolie",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Bakpapier",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Vershoudfolie",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Diepvrieszakjes",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "AA-batterijen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "AAA-batterijen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Waxinelichtjes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Opbergboxen",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Afwasmiddel",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Vaatwastabletten",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Wasmiddel",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Wasverzachter",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Allesreiniger",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Microvezeldoeken",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Schuursponsjes",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Tandpasta",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Shampoo",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Douchegel",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Handzeep",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Wattenschijfjes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Tissues",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Chips",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Chocoladereep",
+    "category": "Snacks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Toiletpapier",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Kattensnoepjes",
+    "category": "Pet food",
+    "unit": "pack"
+  }
+]

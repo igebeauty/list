@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Dasty Ontvetter",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Dasty Glas & Spiegel",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Sokken",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Ondergoed",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Basic T-shirts",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Badhanddoeken",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Keukenhanddoeken",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Vaatdoekjes",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Hoeslaken",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kussenslopen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Panty's",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pyjama",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kinderkleding",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Breiwol",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Opbergmand",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Wasmand",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Trui",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

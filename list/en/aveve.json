@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Universal potting soil",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lawn fertilizer",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Plant food",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Flower seeds",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Garden gloves",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Dry dog food",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Dry cat food",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Cat litter",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Wild bird seed",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Chicken feed",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Dog treats",
+    "category": "Pet food",
+    "unit": "pack"
+  },
+  {
+    "name": "Bread flour",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "Bread baking mix",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "Dry yeast",
+    "category": "Bakery",
+    "unit": "pack"
+  }
+]

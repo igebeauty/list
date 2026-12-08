@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Organic apples",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Organic bananas",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Organic avocados",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Organic tomatoes",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Organic spinach",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Organic sweet potatoes",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Organic oat milk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Organic eggs",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Organic goat cheese",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Organic tofu",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Organic tempeh",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Organic hummus",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Organic sourdough bread",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Organic quinoa",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Organic lentils",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Extra virgin olive oil",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Eco dish soap",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Eco laundry detergent",
+    "category": "Cleaning",
+    "unit": "L"
+  }
+]

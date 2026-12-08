@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Velas HEMA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cuaderno HEMA",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cajas de almacenaje",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Perchas",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Velas de té",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Vela aromática",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Toallas de baño",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sábana bajera",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Funda nórdica",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Almohada",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fundas de almohada",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Vasos",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Platos",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tazas",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cepillo lavaplatos",
+    "category": "Cleaning",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bolsas herméticas",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Tápers",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bombillas LED",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pilas AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cojín decorativo",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Manta",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cesto de la ropa",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

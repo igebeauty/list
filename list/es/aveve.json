@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Sustrato universal",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Abono césped",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Fertilizante plantas",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Semillas de flores",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Guantes de jardín",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pienso para perros",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Pienso para gatos",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Arena para gatos",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Alpiste para pájaros",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Harina panificable",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "Levadura seca",
+    "category": "Bakery",
+    "unit": "pack"
+  }
+]

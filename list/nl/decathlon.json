@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Loopsokken",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Drinkbus",
+    "category": "Drinks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Microvezel sporthanddoek",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fietsbinnenband",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fietsverlichting",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Weerstandsbanden",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Yogamat",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tennisballen",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Zwembril",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sportrepen",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Isotone sportdrank",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Rugzak",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hardloopshirt",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Wandelkousen",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

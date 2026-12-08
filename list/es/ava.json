@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Servilletas de papel",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Platos desechables",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Vasos de papel",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Mantel en rollo",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Papel de regalo",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Lazos para regalo",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Tarjetas de felicitación",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Globos",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Velas de cumpleaños",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Velas de té",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cuadernos",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Folios A4",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Bolígrafos",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Sobres",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Cinta adhesiva",
+    "category": "Other",
+    "unit": "roll"
+  },
+  {
+    "name": "Filtros de café",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cajas de almacenaje",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

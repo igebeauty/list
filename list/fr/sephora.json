@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Nettoyant visage",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Crème hydratante",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sérum vitamine C",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Crème solaire visage",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mascara",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Rouge à lèvres",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Anti-cernes",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fond de teint",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Parfum",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Démaquillant",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Masque cheveux",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Shampooing sec",
+    "category": "Personal care",
+    "unit": "bottle"
+  }
+]

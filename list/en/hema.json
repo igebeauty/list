@@ -1,0 +1,122 @@
+[
+  {
+    "name": "HEMA Smoked sausage",
+    "category": "Meat",
+    "unit": "pcs"
+  },
+  {
+    "name": "HEMA Coffee beans",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "HEMA Notebook",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Storage boxes with lid",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Clothes hangers",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tealight candles",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Scented candle",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bath towels",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fitted sheet",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Duvet cover",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pillow",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pillowcases",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Drinking glasses",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Dinner plates",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mugs",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Dish brush",
+    "category": "Cleaning",
+    "unit": "pcs"
+  },
+  {
+    "name": "Resealable bags",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Food containers",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "LED bulbs",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "AA batteries",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Throw pillow",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Throw blanket",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Laundry basket",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Doormat",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

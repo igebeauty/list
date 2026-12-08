@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Tornillos surtidos",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Tacos de pared 6/8mm",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Clavos",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Cola para madera",
+    "category": "Household",
+    "unit": "bottle"
+  },
+  {
+    "name": "Silicona blanca baño",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cinta de carrocero",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Cinta americana",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Pintura plástica blanca",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Rodillos de pintura",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Brochas",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Papel de lija",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Brocas",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bombillas LED E27",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Alargador eléctrico",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Regleta de enchufes",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pilas AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Guantes de trabajo",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Sustrato universal",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pegamento rápido",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

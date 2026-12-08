@@ -1,0 +1,87 @@
+[
+  {
+    "name": "USB-C charging cable",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "USB-C fast charger",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "HDMI cable",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "AA batteries",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "AAA batteries",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Power bank",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Headphones / earbuds",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Phone case",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Screen protector",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "SD memory card",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "USB flash drive",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Printer ink",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "A4 paper",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Vacuum cleaner bags",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Water filter cartridges",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Coffee pods",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Power strip",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "name": "HEMA Rookworst",
+    "category": "Meat",
+    "unit": "pcs"
+  },
+  {
+    "name": "HEMA Tompoucen",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "HEMA Koffiebonen",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "HEMA Notitieboekje",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "HEMA Kaarsen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Opbergdozen met deksel",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kledinghangers",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Waxinelichtjes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Geurkaars",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Badhanddoeken",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hoeslaken",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Dekbedovertrek",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hoofdkussen",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kussenslopen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Drinkglazen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Borden",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mokken",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Afwashorstel",
+    "category": "Cleaning",
+    "unit": "pcs"
+  },
+  {
+    "name": "Diepvrieszakjes",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Vershouddozen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "LED-lampen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "AA-batterijen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Sierkussen",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Plaid / deken",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Wasmand",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Deurmat",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

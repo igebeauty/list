@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Cable USB-C",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cargador rápido USB-C",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cable HDMI",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pilas AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pilas AAA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Batería externa",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Auriculares",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Funda de móvil",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Protector de pantalla",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tarjeta SD",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Memoria USB",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cartuchos de tinta",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Bolsas de aspiradora",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cápsulas de café",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Regleta",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

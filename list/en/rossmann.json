@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Toothpaste",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Toothbrushes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Shampoo",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Conditioner",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Shower gel",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Deodorant",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hand soap",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Body lotion",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Sunscreen SPF50",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Cotton pads",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Cotton swabs",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Facial tissues",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Razor blades",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Bandages",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Pain reliever",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Vitamin D",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lip balm",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hand cream",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Diapers",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Baby wipes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Laundry detergent",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Toilet paper",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

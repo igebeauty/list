@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Pommes bio",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bananes bio",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Avocats bio",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tomates bio",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Épinards bio",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Patates douces bio",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Brocoli bio",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Carottes bio",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Lait d'avoine bio",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Lait entier bio",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Œufs bio",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Yaourt grec bio",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Fromage de chèvre bio",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Tofu bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Tempeh bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Houmous bio",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Pain au levain bio",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Pain d'épeautre bio",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Quinoa bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Lentilles bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Pois chiches bio",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Huile d'olive vierge extra bio",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Flocons d'avoine bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Liquide vaisselle écologique",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Lessive écologique",
+    "category": "Cleaning",
+    "unit": "L"
+  }
+]

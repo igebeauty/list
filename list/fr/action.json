@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Sacs poubelle",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Papier aluminium",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Papier cuisson",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Film alimentaire",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Piles AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bougies chauffe-plat",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Boîtes de rangement",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Liquide vaisselle",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Tablettes lave-vaisselle",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Lessive",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Adoucissant",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Nettoyant multi-usages",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Chiffons microfibres",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Éponges",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Dentifrice",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Shampooing",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Gel douche",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Cotons démaquillants",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Mouchoirs en papier",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Chips",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Chocolat",
+    "category": "Snacks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Papier toilette",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

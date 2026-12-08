@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Câble USB-C",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Chargeur rapide USB-C",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Câble HDMI",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Piles AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Piles AAA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Batterie externe",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Écouteurs / casque",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Coque de téléphone",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Protection d'écran",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Carte SD",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Clé USB",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cartouches d'encre",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Papier A4",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Sacs d'aspirateur",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cartouches filtrantes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Capsules de café",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Multiprise",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

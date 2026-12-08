@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Manzanas bio",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Plátanos bio",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Aguacates bio",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tomates bio",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Espinacas bio",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Boniatos bio",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Bebida de avena bio",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Huevos ecológicos",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Queso de cabra bio",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Tofu ecológico",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Tempeh bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Hummus bio",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Pan de masa madre bio",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Quinoa bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Lentejas bio",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Aceite de oliva virgen extra bio",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Detergente ecológico",
+    "category": "Cleaning",
+    "unit": "L"
+  }
+]

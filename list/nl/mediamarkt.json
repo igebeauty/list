@@ -1,0 +1,92 @@
+[
+  {
+    "name": "USB-C oplaadkabel",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "USB-C snellader",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "HDMI-kabel",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "AA-batterijen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "AAA-batterijen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Powerbank",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Koptelefoon / oortjes",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Telefoonhoesje",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Screenprotector",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Geheugenkaart SD",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "USB-stick",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Printerinkt",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Kopieerpapier A4",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Stofzuigerzakken",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Waterfilterpatronen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Koffiecups",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Stekkerdoos",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Laptopstandaard",
+    "category": "Other",
+    "unit": "pcs"
+  }
+]

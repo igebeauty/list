@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Calcetines deportivos",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Botella de agua",
+    "category": "Drinks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Toalla microfibra",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cámara de bicicleta",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Luces de bicicleta",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Bandas elásticas",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Esterilla de yoga",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pelotas de tenis",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Gafas de natación",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Barritas energéticas",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Bebida isotónica",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Mochila",
+    "category": "Other",
+    "unit": "pcs"
+  }
+]

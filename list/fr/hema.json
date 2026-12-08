@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Saucisse fumée HEMA",
+    "category": "Meat",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pâtisserie HEMA",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Café en grains HEMA",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "Carnet HEMA",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Boîtes de rangement",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cintres",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bougies chauffe-plat",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bougie parfumée",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Serviettes de bain",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Drap-housse",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Housse de couette",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Oreiller",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Taies d'oreiller",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Verres",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Assiettes",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mugs",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Brosse à vaisselle",
+    "category": "Cleaning",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sacs de congélation",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Boîtes alimentaires",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Ampoules LED",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Piles AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Coussin décoratif",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Plaid",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Panier à linge",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Paillasson",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

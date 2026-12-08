@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Papieren servetten",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Papieren bordjes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Papieren bekers",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tafelkleed rol",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Cadeaupapier",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Cadeaulint",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Wenskaarten",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Ballonnen",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Verjaardagskaarsjes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Waxinelichtjes",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Notitieboekjes",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kopieerpapier A4",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Balpennen",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Enveloppen",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Inpakpapier",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Plakband",
+    "category": "Other",
+    "unit": "roll"
+  },
+  {
+    "name": "Noppenfolie",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Koffiefilters",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Taartdozen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Opbergdozen",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Rietjes",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Facial cleanser",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Moisturizer",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Vitamin C serum",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Face sunscreen",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mascara",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lipstick",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Concealer",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Foundation",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Perfume",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Makeup remover",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Hair mask",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Dry shampoo",
+    "category": "Personal care",
+    "unit": "bottle"
+  }
+]

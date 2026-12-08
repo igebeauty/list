@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Gezichtsreiniger",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Dagcrème",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Vitamine C serum",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Zonnecrème gezicht",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mascara",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lippenstift",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Concealer",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Foundation",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Parfum",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Make-up remover",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Haarmasker",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Droogshampoo",
+    "category": "Personal care",
+    "unit": "bottle"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Trash bags",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Aluminum foil",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Baking paper",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Cling film",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "AA batteries",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tealight candles",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Storage boxes",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Dish soap",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Dishwasher tablets",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Laundry detergent",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "All-purpose cleaner",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Microfiber cloths",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Sponges",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Toothpaste",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Shampoo",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Shower gel",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Potato chips",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Toilet paper",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

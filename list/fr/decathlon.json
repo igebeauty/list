@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Chaussettes de sport",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Gourde",
+    "category": "Drinks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Serviette microfibre",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Chambre à air vélo",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Éclairage vélo",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Élastiques de fitness",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Tapis de yoga",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Balles de tennis",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Lunettes de natation",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Barres énergétiques",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Boisson isotonique",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Sac à dos",
+    "category": "Other",
+    "unit": "pcs"
+  }
+]

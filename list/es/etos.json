@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Pasta de dientes",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cepillos de dientes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Champú",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Acondicionador",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Gel de ducha",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Desodorante",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Jabón de manos",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Crema hidratante",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Protector solar SPF50",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Discos de algodón",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Bastoncillos",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Pañuelos de papel",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Cuchillas de afeitar",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Tiritas",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Vitaminas",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bálsamo labial",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pañales",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Toallitas húmedas",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Detergente ropa",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Papel higiénico",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

@@ -1,0 +1,357 @@
+[
+  {
+    "name": "Pain frais Jumbo",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Fromage Jumbo",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Pommes",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bananes",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Oranges",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Citrons",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fraises",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Myrtilles",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Raisins",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Poires",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Avocats",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tomates",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Tomates cerises",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Concombre",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Poivrons",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Oignons",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Ail",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pommes de terre",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Carottes",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Brocoli",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Épinards",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Laitue",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Champignons",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Chicons",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Lait demi-écrémé",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Lait d'avoine",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Œufs",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Beurre",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Yaourt grec",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Comté",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Emmental râpé",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Mozzarella",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Crème fraîche",
+    "category": "Dairy",
+    "unit": "ml"
+  },
+  {
+    "name": "Blanc de poulet",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Bœuf haché",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Jambon blanc",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Lardons",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Filet de saumon",
+    "category": "Fish",
+    "unit": "g"
+  },
+  {
+    "name": "Thon en boîte",
+    "category": "Fish",
+    "unit": "can"
+  },
+  {
+    "name": "Baguette",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pain gris",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Pistolets",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Croissants",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Couques au chocolat",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Wraps",
+    "category": "Bakery",
+    "unit": "pack"
+  },
+  {
+    "name": "Eau pétillante",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Eau plate",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Jus d'orange",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Café en grains",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "Thé vert",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Cola",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Bière",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Petits pois surgelés",
+    "category": "Frozen food",
+    "unit": "g"
+  },
+  {
+    "name": "Pizza surgelée",
+    "category": "Frozen food",
+    "unit": "pcs"
+  },
+  {
+    "name": "Glace vanille",
+    "category": "Frozen food",
+    "unit": "ml"
+  },
+  {
+    "name": "Chips",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Chocolat noir",
+    "category": "Snacks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Houmous",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Spéculoos",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Pâte à tartiner",
+    "category": "Snacks",
+    "unit": "jar"
+  },
+  {
+    "name": "Papier toilette",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Essuie-tout",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Sacs poubelle",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tablettes lave-vaisselle",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Lessive",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Huile d'olive",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Pâtes",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Riz",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Sauce tomate",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Miel",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Flocons d'avoine",
+    "category": "Other",
+    "unit": "g"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Tandpasta",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tandenborstels",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Shampoo",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Conditioner",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Douchegel",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Deodorant",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Handzeep",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Bodylotion",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Zonnecrème SPF50",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Wattenschijfjes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Wattenstaafjes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Tissues",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Scheermesjes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Pleisters",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Paracetamol",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Vitamine D",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Vitamine C",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lippenbalsem",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Handcrème",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Luiers",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Billendoekjes",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Wasmiddel",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Wasverzachter",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Vaatwastabletten",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Toiletpapier",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Eiwitrepen",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Kruidenthee",
+    "category": "Drinks",
+    "unit": "box"
+  }
+]

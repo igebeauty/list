@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Bio appels",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bio bananen",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bio avocado's",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bio tomaten",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Bio spinazie",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Bio zoete aardappelen",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Bio broccoli",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bio wortelen",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Bio havermelk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Bio volle melk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Bio eieren",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bio Griekse yoghurt",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Bio geitenkaas",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Bio tofu",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Bio tempeh",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Bio hummus",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Bio zuurdesembrood",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Bio speltbrood",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Bio quinoa",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Bio linzen",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Bio kikkererwten",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Bio olijfolie extra vierge",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Bio havermout",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Ecologisch afwasmiddel",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Ecologisch wasmiddel",
+    "category": "Cleaning",
+    "unit": "L"
+  }
+]

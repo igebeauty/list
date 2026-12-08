@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Bolsas de basura",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Papel de aluminio",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Papel de horno",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Film transparente",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Pilas AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Velas de té",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cajas de almacenaje",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lavavajillas",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Pastillas lavavajillas",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Detergente ropa",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Limpiador multiusos",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Bayetas de microfibra",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Estropajos",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Pasta de dientes",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Champú",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Gel de ducha",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Patatas fritas",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Papel higiénico",
+    "category": "Household",
+    "unit": "pack"
+  }
+]

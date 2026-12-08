@@ -1,0 +1,392 @@
+[
+  {
+    "name": "Lidl Bakkerij croissants",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lidl Kaasbroodjes",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Milbona Griekse yoghurt",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Freeway Cola",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Appels",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bananen",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sinaasappels",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Citroenen",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Aardbeien",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Blauwe bessen",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Druiven",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Peren",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Avocado's",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mandarijnen",
+    "category": "Fruit",
+    "unit": "kg"
+  },
+  {
+    "name": "Tomaten",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Cherrytomaten",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Komkommer",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Paprika's",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Uien",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Knoflook",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Aardappelen",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Wortelen",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Broccoli",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Spinazie",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Sla",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Champignons",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Witloof",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Spruitjes",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Halfvolle melk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Volle melk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Havermelk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Eieren",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Roomboter",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Griekse yoghurt",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Goudse kaas",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Jong belegen kaas",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Mozzarella",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Roomkaas",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Slagroom",
+    "category": "Dairy",
+    "unit": "ml"
+  },
+  {
+    "name": "Kipfilet",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Gehakt",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Spekblokjes",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Achterham",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Zalmfilet",
+    "category": "Fish",
+    "unit": "g"
+  },
+  {
+    "name": "Tonijn in blik",
+    "category": "Fish",
+    "unit": "can"
+  },
+  {
+    "name": "Volkorenbrood",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Zuurdesembrood",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Stokbrood",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Croissants",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pistolets",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Wraps",
+    "category": "Bakery",
+    "unit": "pack"
+  },
+  {
+    "name": "Bruiswater",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Plat water",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Sinaasappelsap",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Koffiebonen",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "Groene thee",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Cola",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Pils",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Diepvrieserwten",
+    "category": "Frozen food",
+    "unit": "g"
+  },
+  {
+    "name": "Diepvriespizza",
+    "category": "Frozen food",
+    "unit": "pcs"
+  },
+  {
+    "name": "Vanille-ijs",
+    "category": "Frozen food",
+    "unit": "ml"
+  },
+  {
+    "name": "Chips",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Pure chocolade",
+    "category": "Snacks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hummus",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Pindakaas",
+    "category": "Snacks",
+    "unit": "jar"
+  },
+  {
+    "name": "Choco",
+    "category": "Snacks",
+    "unit": "jar"
+  },
+  {
+    "name": "Speculoos",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Toiletpapier",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Keukenrol",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Vuilniszakken",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Vaatwastabletten",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Wasmiddel",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Olijfolie",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Pasta",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Rijst",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Tomatensaus",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Honing",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Havermout",
+    "category": "Other",
+    "unit": "g"
+  }
+]

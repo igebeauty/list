@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Dentifrice",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Brosses à dents",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Shampooing",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Après-shampooing",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Gel douche",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Déodorant",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Savon mains",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Lait corporel",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Crème solaire SPF50",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Cotons démaquillants",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Coton-tiges",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Mouchoirs en papier",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Lames de rasoir",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Pansements",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Paracétamol",
+    "category": "Personal care",
+    "unit": "box"
+  },
+  {
+    "name": "Vitamine D",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Baume à lèvres",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Crème pour les mains",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Couches bébé",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Lingettes bébé",
+    "category": "Personal care",
+    "unit": "pack"
+  },
+  {
+    "name": "Lessive",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Adoucissant",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Tablettes lave-vaisselle",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Papier toilette",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tisanes",
+    "category": "Drinks",
+    "unit": "box"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Vis à bois assortiment",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Chevilles murales 6/8mm",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Clous",
+    "category": "Household",
+    "unit": "box"
+  },
+  {
+    "name": "Colle à bois",
+    "category": "Household",
+    "unit": "bottle"
+  },
+  {
+    "name": "Silicone sanitaire blanc",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Ruban de masquage",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Ruban adhésif toilé",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Peinture murale blanche 10L",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Rouleaux à peinture",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pinceaux",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Papier de verre",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Forets bois et métal",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Ampoules LED E27",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Rallonge électrique",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Multiprise",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Piles AA",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Gants de bricolage",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Terreau 40L",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Raccord tuyau d'arrosage",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Déboucheur canalisation",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Super glue",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

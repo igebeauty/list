@@ -1,0 +1,342 @@
+[
+  {
+    "name": "Delhaize Sourdough bread",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Delhaize Organic eggs",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Apples",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bananas",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Oranges",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Lemons",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Strawberries",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Blueberries",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Grapes",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Pears",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Avocados",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tomatoes",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Cherry tomatoes",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Cucumber",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bell peppers",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Onions",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Garlic",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Potatoes",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Carrots",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Broccoli",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Spinach",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Lettuce",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mushrooms",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Semi-skimmed milk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Oat milk",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Eggs",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Butter",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Greek yogurt",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Gouda cheese",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Mozzarella",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Cream cheese",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Heavy cream",
+    "category": "Dairy",
+    "unit": "ml"
+  },
+  {
+    "name": "Chicken breast",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Ground beef",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Bacon cubes",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Ham slices",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Salmon fillet",
+    "category": "Fish",
+    "unit": "g"
+  },
+  {
+    "name": "Canned tuna",
+    "category": "Fish",
+    "unit": "can"
+  },
+  {
+    "name": "Bread",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Sourdough bread",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Baguette",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Croissants",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tortilla wraps",
+    "category": "Bakery",
+    "unit": "pack"
+  },
+  {
+    "name": "Sparkling water",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Still water",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Orange juice",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Coffee beans",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "Green tea",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Cola",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Beer",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Frozen peas",
+    "category": "Frozen food",
+    "unit": "g"
+  },
+  {
+    "name": "Frozen pizza",
+    "category": "Frozen food",
+    "unit": "pcs"
+  },
+  {
+    "name": "Vanilla ice cream",
+    "category": "Frozen food",
+    "unit": "ml"
+  },
+  {
+    "name": "Potato chips",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Dark chocolate",
+    "category": "Snacks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hummus",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Peanut butter",
+    "category": "Snacks",
+    "unit": "jar"
+  },
+  {
+    "name": "Toilet paper",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Paper towels",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Trash bags",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Dishwasher tablets",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Laundry detergent",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Olive oil",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Pasta",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Rice",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Tomato sauce",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Honey",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Oats",
+    "category": "Other",
+    "unit": "g"
+  }
+]

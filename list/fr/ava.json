@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Serviettes en papier",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Assiettes en carton",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Gobelets en carton",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Nappe en rouleau",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Papier cadeau",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Ruban cadeau",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Cartes de vœux",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Ballons de baudruche",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Bougies d'anniversaire",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bougies chauffe-plat",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Cahiers",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Papier imprimante A4",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Stylos à bille",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Enveloppes",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Ruban adhésif",
+    "category": "Other",
+    "unit": "roll"
+  },
+  {
+    "name": "Papier bulle",
+    "category": "Household",
+    "unit": "roll"
+  },
+  {
+    "name": "Filtres à café",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Boîtes à gâteau",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Boîtes de rangement",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

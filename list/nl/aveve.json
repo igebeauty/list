@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Potgrond universeel",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Gazonmest",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Plantenvoeding",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Bloemenzaden",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Onkruidverdelger",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Tuinhandschoenen",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Hondenbrokken",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Kattenbrokken",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Kattenbakvulling",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Vogelzaad",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Kippenvoer",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Hondensnacks",
+    "category": "Pet food",
+    "unit": "pack"
+  },
+  {
+    "name": "Bloem voor brood",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "All-in broodmix",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "Droge gist",
+    "category": "Bakery",
+    "unit": "pack"
+  }
+]

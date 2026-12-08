@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Limpiador facial",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Crema hidratante",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sérum vitamina C",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Protector solar facial",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Máscara de pestañas",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pintalabios",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Corrector",
+    "category": "Personal care",
+    "unit": "pcs"
+  },
+  {
+    "name": "Base de maquillaje",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Perfume",
+    "category": "Personal care",
+    "unit": "bottle"
+  },
+  {
+    "name": "Desmaquillante",
+    "category": "Personal care",
+    "unit": "bottle"
+  }
+]

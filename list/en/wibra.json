@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Dasty Degreaser spray",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Socks",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Underwear",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Basic T-shirts",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bath towels",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kitchen towels",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Dishcloths",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Fitted sheet",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pillowcases",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Tights",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pyjamas",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Kids clothing",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Knitting yarn",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Storage basket",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Sweater",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

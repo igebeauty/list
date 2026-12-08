@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Running socks",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Sports water bottle",
+    "category": "Drinks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Microfiber gym towel",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bike inner tube",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Bike lights",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Resistance bands",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Yoga mat",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tennis balls",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Swim goggles",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Energy bars",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Isotonic drink",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Hiking backpack",
+    "category": "Other",
+    "unit": "pcs"
+  }
+]

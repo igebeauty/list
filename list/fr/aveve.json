@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Terreau universel",
+    "category": "Other",
+    "unit": "pcs"
+  },
+  {
+    "name": "Engrais gazon",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Engrais plantes",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Graines de fleurs",
+    "category": "Other",
+    "unit": "pack"
+  },
+  {
+    "name": "Désherbant",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Gants de jardinage",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Croquettes chien",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Croquettes chat",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Litière pour chat",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Graines pour oiseaux",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Aliment pour poules",
+    "category": "Pet food",
+    "unit": "kg"
+  },
+  {
+    "name": "Friandises chien",
+    "category": "Pet food",
+    "unit": "pack"
+  },
+  {
+    "name": "Farine à pain",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "Préparation pour pain",
+    "category": "Bakery",
+    "unit": "kg"
+  },
+  {
+    "name": "Levure sèche",
+    "category": "Bakery",
+    "unit": "pack"
+  }
+]

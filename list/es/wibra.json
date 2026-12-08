@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Dasty Desengrasante",
+    "category": "Cleaning",
+    "unit": "bottle"
+  },
+  {
+    "name": "Calcetines",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Ropa interior",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Camisetas básicas",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Toallas de baño",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Paños de cocina",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bayetas",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Sábana bajera",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fundas de almohada",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Medias",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pijama",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Ropa infantil",
+    "category": "Household",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cesta de almacenaje",
+    "category": "Household",
+    "unit": "pcs"
+  }
+]

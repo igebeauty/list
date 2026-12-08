@@ -1,0 +1,332 @@
+[
+  {
+    "name": "Pan masa madre AH",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Stroopwafels AH",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Manzanas",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Plátanos",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Naranjas",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Limones",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Fresas",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Arándanos",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Uvas",
+    "category": "Fruit",
+    "unit": "g"
+  },
+  {
+    "name": "Peras",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Aguacates",
+    "category": "Fruit",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tomates",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Tomates cherry",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Pepino",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Pimientos",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Cebollas",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Ajo",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Patatas",
+    "category": "Vegetables",
+    "unit": "kg"
+  },
+  {
+    "name": "Zanahorias",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Brócoli",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Espinacas",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Lechuga",
+    "category": "Vegetables",
+    "unit": "pcs"
+  },
+  {
+    "name": "Champiñones",
+    "category": "Vegetables",
+    "unit": "g"
+  },
+  {
+    "name": "Leche semidesnatada",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Bebida de avena",
+    "category": "Dairy",
+    "unit": "L"
+  },
+  {
+    "name": "Huevos",
+    "category": "Dairy",
+    "unit": "pcs"
+  },
+  {
+    "name": "Mantequilla",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Yogur griego",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Queso curado",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Mozzarella",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Queso crema",
+    "category": "Dairy",
+    "unit": "g"
+  },
+  {
+    "name": "Nata para cocinar",
+    "category": "Dairy",
+    "unit": "ml"
+  },
+  {
+    "name": "Pechuga de pollo",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Carne picada",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Jamón cocido",
+    "category": "Meat",
+    "unit": "g"
+  },
+  {
+    "name": "Salmón",
+    "category": "Fish",
+    "unit": "g"
+  },
+  {
+    "name": "Atún en lata",
+    "category": "Fish",
+    "unit": "can"
+  },
+  {
+    "name": "Pan de barra",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Pan integral",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "name": "Croissants",
+    "category": "Bakery",
+    "unit": "pcs"
+  },
+  {
+    "name": "Tortillas de trigo",
+    "category": "Bakery",
+    "unit": "pack"
+  },
+  {
+    "name": "Agua con gas",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Agua mineral",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Zumo de naranja",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Café en grano",
+    "category": "Drinks",
+    "unit": "g"
+  },
+  {
+    "name": "Té verde",
+    "category": "Drinks",
+    "unit": "box"
+  },
+  {
+    "name": "Cola",
+    "category": "Drinks",
+    "unit": "L"
+  },
+  {
+    "name": "Cerveza",
+    "category": "Drinks",
+    "unit": "pack"
+  },
+  {
+    "name": "Guisantes congelados",
+    "category": "Frozen food",
+    "unit": "g"
+  },
+  {
+    "name": "Pizza congelada",
+    "category": "Frozen food",
+    "unit": "pcs"
+  },
+  {
+    "name": "Helado de vainilla",
+    "category": "Frozen food",
+    "unit": "ml"
+  },
+  {
+    "name": "Patatas fritas",
+    "category": "Snacks",
+    "unit": "pack"
+  },
+  {
+    "name": "Chocolate negro",
+    "category": "Snacks",
+    "unit": "pcs"
+  },
+  {
+    "name": "Hummus",
+    "category": "Snacks",
+    "unit": "g"
+  },
+  {
+    "name": "Crema de cacahuete",
+    "category": "Snacks",
+    "unit": "jar"
+  },
+  {
+    "name": "Papel higiénico",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Papel de cocina",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Bolsas de basura",
+    "category": "Household",
+    "unit": "pack"
+  },
+  {
+    "name": "Pastillas lavavajillas",
+    "category": "Cleaning",
+    "unit": "pack"
+  },
+  {
+    "name": "Detergente ropa",
+    "category": "Cleaning",
+    "unit": "L"
+  },
+  {
+    "name": "Aceite de oliva",
+    "category": "Other",
+    "unit": "bottle"
+  },
+  {
+    "name": "Pasta",
+    "category": "Other",
+    "unit": "g"
+  },
+  {
+    "name": "Arroz",
+    "category": "Other",
+    "unit": "kg"
+  },
+  {
+    "name": "Tomate frito",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Miel",
+    "category": "Other",
+    "unit": "jar"
+  },
+  {
+    "name": "Avena",
+    "category": "Other",
+    "unit": "g"
+  }
+]
