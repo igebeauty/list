@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#00704A"/>
+  <g fill="#FFFFFF">
+    <!-- Crown & center star -->
+    <polygon points="100,19 103.2,27.5 112,27.5 104.8,32.7 107.6,41.2 100,36 92.4,41.2 95.2,32.7 88,27.5 96.8,27.5"/>
+    <path d="M72 48 L80 35 L90 45 L100 39 L110 45 L120 35 L128 48 Z"/>
+    <!-- Siren face silhouette -->
+    <path d="M84 54 C84 48 116 48 116 54 L116 74 C116 90 108 98 100 98 C92 98 84 90 84 74 Z"/>
+    <!-- Flowing hair left & right -->
+    <path d="M81 56 C62 66 52 94 58 130 C63 148 73 162 84 170 L89 156 C78 144 73 125 75 102 C77 84 82 70 84 64 Z"/>
+    <path d="M119 56 C138 66 148 94 142 130 C137 148 127 162 116 170 L111 156 C122 144 127 125 125 102 C123 84 118 70 116 64 Z"/>
+    <!-- Twin tails -->
+    <path d="M40 120 C26 112 22 92 34 80 C41 96 47 106 54 114 C48 126 52 148 66 164 L54 171 C40 156 35 138 40 120 Z"/>
+    <path d="M160 120 C174 112 178 92 166 80 C159 96 153 106 146 114 C152 126 148 148 134 164 L146 171 C160 156 165 138 160 120 Z"/>
+    <!-- Collar & torso -->
+    <path d="M88 104 L100 116 L112 104 C114 130 112 160 108 184 L92 184 C88 160 86 130 88 104 Z"/>
+  </g>
+  <g fill="#00704A">
+    <!-- Facial features & wavy hair lines -->
+    <path d="M90 66 Q94 63 97 66 M103 66 Q106 63 110 66" stroke="#00704A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M97 70 L100 79 L103 70" stroke="#00704A" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M93 85 Q100 89 107 85" stroke="#00704A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M67 84 C61 104 62 128 71 149 M133 84 C139 104 138 128 129 149" stroke="#00704A" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

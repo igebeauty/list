@@ -154,7 +154,7 @@
     const e2 = ((r1 + r2) * 7) / total;
 
     let bestDigit = -1;
-    let bestErr = 1.5;
+    let bestErr = 1.15;
     for (let d = 0; d < 10; d++) {
       const p = candidates[d];
       const pe1 = p[0] + p[1];
@@ -190,22 +190,22 @@
         if (v > maxSp) maxSp = v;
       }
     }
-    if (maxBar > minBar * 2.6 || (minSp < Infinity && maxSp > minSp * 2.6)) return false;
-    return expectedRatioSum ? Math.abs(sum - expectedRatioSum) < expectedRatioSum * 0.78 : true;
+    if (maxBar > minBar * 2.2 || (minSp < Infinity && maxSp > minSp * 2.2)) return false;
+    return expectedRatioSum ? Math.abs(sum - expectedRatioSum) < expectedRatioSum * 0.62 : true;
   }
 
   function hasQuietZoneBefore(runs, idx, modEst) {
     if (idx <= 0) return false;
     const space = runs[idx - 1];
-    if (idx === 1) return space >= Math.max(2, modEst * 1.1);
-    return space >= modEst * 1.35;
+    if (idx === 1) return space >= Math.max(2, modEst * 1.25);
+    return space >= modEst * 1.65;
   }
 
   function hasQuietZoneAfter(runs, idx, modEst) {
     if (idx >= runs.length) return true;
     const space = runs[idx];
-    if (idx === runs.length - 1) return space >= Math.max(2, modEst * 1.1);
-    return space >= modEst * 1.35;
+    if (idx === runs.length - 1) return space >= Math.max(2, modEst * 1.25);
+    return space >= modEst * 1.65;
   }
 
   function decodeEAN13FromRuns(runs) {
@@ -314,7 +314,7 @@
     const e3 = (r3 + r4) / unit;
 
     let bestCode = -1;
-    let bestErr = 2.95;
+    let bestErr = 2.05;
 
     for (let code = 0; code <= 105; code++) {
       const pe = CODE128_EDGES[code];
@@ -365,7 +365,7 @@
       Math.abs((runs[offset + 1] + runs[offset + 2]) / unit - (stopPat[1] + stopPat[2])) +
       Math.abs((runs[offset + 2] + runs[offset + 3]) / unit - (stopPat[2] + stopPat[3])) +
       Math.abs((runs[offset + 3] + runs[offset + 4]) / unit - (stopPat[3] + stopPat[4]));
-    return (eErr * 1.1 + wErr * 0.35) < 3.4;
+    return (eErr * 1.1 + wErr * 0.35) < 2.35;
   }
 
   function isCode128ReversedStop(runs, offset) {
@@ -384,11 +384,11 @@
       Math.abs((runs[offset + 1] + runs[offset + 2]) / unit - (stopPat[5] + stopPat[4])) +
       Math.abs((runs[offset + 2] + runs[offset + 3]) / unit - (stopPat[4] + stopPat[3])) +
       Math.abs((runs[offset + 3] + runs[offset + 4]) / unit - (stopPat[3] + stopPat[2]));
-    return (eErr * 1.1 + wErr * 0.35) < 3.4;
+    return (eErr * 1.1 + wErr * 0.35) < 2.35;
   }
 
   function interpretCode128Codes(codes) {
-    if (codes.length < 3) return null;
+    if (codes.length < 4) return null;
     const startCode = codes[0];
     if (startCode !== 103 && startCode !== 104 && startCode !== 105) return null;
 
@@ -429,18 +429,18 @@
       }
     }
 
-    if (out.length > 0) {
+    if (out.length >= 3) {
       return { value: out, format: 'code128', kind: 'barcode', label: 'Barcode (Code 128)' };
     }
     return null;
   }
 
   function decodeCode128FromRuns(runs) {
-    for (let i = 1; i <= runs.length - 19; i += 2) {
+    for (let i = 1; i <= runs.length - 25; i += 2) {
       let startSum = 0;
       for (let k = 0; k < 6; k++) startSum += runs[i + k];
       const modEst = startSum / 11;
-      if (modEst < 0.65 || !hasQuietZoneBefore(runs, i, modEst)) continue;
+      if (modEst < 0.75 || !hasQuietZoneBefore(runs, i, modEst)) continue;
 
       // Forward direction: Start -> Data -> Checksum -> Stop
       const startCode = matchCode128Symbol(runs, i);
@@ -451,9 +451,14 @@
 
         while (pos + 6 < runs.length && codes.length < 80) {
           if (isCode128Stop(runs, pos)) {
-            stopped = true;
+            if (hasQuietZoneAfter(runs, pos + 7, modEst)) {
+              stopped = true;
+            }
             break;
           }
+          let symSum = 0;
+          for (let k = 0; k < 6; k++) symSum += runs[pos + k];
+          if (symSum < startSum * 0.58 || symSum > startSum * 1.65) break;
           const c = matchCode128Symbol(runs, pos);
           if (c === -1 || c >= 103) break;
           codes.push(c);
@@ -468,10 +473,17 @@
 
       // Upside-down direction: Stop_rev(7) -> Checksum_rev -> Data_rev -> Start_rev
       if (isCode128ReversedStop(runs, i)) {
+        let stopSum = 0;
+        for (let k = 0; k < 7; k++) stopSum += runs[i + k];
+        const revMod = stopSum / 13;
+        const expectedSymSum = revMod * 11;
         const revCodes = [];
         let pos = i + 7;
         let foundStart = false;
         while (pos + 5 < runs.length && revCodes.length < 80) {
+          let symSum = 0;
+          for (let k = 0; k < 6; k++) symSum += runs[pos + k];
+          if (symSum < expectedSymSum * 0.58 || symSum > expectedSymSum * 1.65) break;
           const c = matchCode128SymbolTuple(
             runs[pos + 5], runs[pos + 4], runs[pos + 3],
             runs[pos + 2], runs[pos + 1], runs[pos]
@@ -480,7 +492,9 @@
           revCodes.push(c);
           pos += 6;
           if (c === 103 || c === 104 || c === 105) {
-            foundStart = true;
+            if (hasQuietZoneAfter(runs, pos, revMod)) {
+              foundStart = true;
+            }
             break;
           }
         }
@@ -498,42 +512,49 @@
     let max = 0;
     for (let k = 0; k < 9; k++) {
       const v = runs[offset + k];
+      if (v <= 0) return null;
       if (v < min) min = v;
       if (v > max) max = v;
     }
-    if (max < min * 1.45) return null;
+    if (max < min * 1.95) return null;
     const threshold = (min + max) * 0.5;
+    const deadBand = (max - min) * 0.12;
     let pattern = '';
     for (let k = 0; k < 9; k++) {
-      pattern += runs[offset + k] > threshold ? '1' : '0';
+      const v = runs[offset + k];
+      if (Math.abs(v - threshold) < deadBand) return null;
+      pattern += v > threshold ? '1' : '0';
     }
     return CODE39_DECODE_MAP[pattern] || null;
   }
 
   function decodeCode39FromRuns(runs) {
-    for (let i = 1; i <= runs.length - 29; i += 2) {
+    for (let i = 1; i <= runs.length - 49; i += 2) {
       if (decodeCode39Char(runs, i) !== '*') continue;
       let sumStart = 0;
       for (let k = 0; k < 9; k++) sumStart += runs[i + k];
       const modEst = sumStart / 15;
-      if (!hasQuietZoneBefore(runs, i, modEst)) continue;
+      if (modEst < 0.75 || !hasQuietZoneBefore(runs, i, modEst)) continue;
 
       let out = '';
       let pos = i + 10;
       let stopped = false;
 
       while (pos + 9 <= runs.length && out.length < 48) {
+        if (runs[pos - 1] > modEst * 2.6) break;
         const ch = decodeCode39Char(runs, pos);
         if (!ch) break;
         if (ch === '*') {
-          stopped = true;
+          if (hasQuietZoneAfter(runs, pos + 9, modEst)) {
+            stopped = true;
+          }
           break;
         }
         out += ch;
         pos += 10;
       }
 
-      if (stopped && out.length >= 2) {
+      if (stopped && out.length >= 4) {
         return { value: out, format: 'code39', kind: 'barcode', label: 'Barcode (Code 39)' };
       }
     }
@@ -542,17 +563,17 @@
 
   function decodeITFFromRuns(runs) {
     // Interleaved 2 of 5: Start (1,1,1,1), digit pairs (10 runs each), Stop (wide,1,1)
-    for (let i = 1; i <= runs.length - 37; i += 2) {
+    for (let i = 1; i <= runs.length - 47; i += 2) {
       const sbMin = Math.min(runs[i], runs[i + 2]);
       const sbMax = Math.max(runs[i], runs[i + 2]);
       const ssMin = Math.min(runs[i + 1], runs[i + 3]);
       const ssMax = Math.max(runs[i + 1], runs[i + 3]);
       if (sbMin <= 0 || ssMin <= 0) continue;
-      if (sbMax > sbMin * 2.1 || ssMax > ssMin * 2.1) continue;
+      if (sbMax > sbMin * 1.85 || ssMax > ssMin * 1.85) continue;
       const startBarEst = (runs[i] + runs[i + 2]) * 0.5;
       const startSpaceEst = (runs[i + 1] + runs[i + 3]) * 0.5;
       const narrowEst = (startBarEst + startSpaceEst) * 0.5;
-      if (narrowEst < 0.7 || !hasQuietZoneBefore(runs, i, narrowEst)) continue;
+      if (narrowEst < 0.75 || !hasQuietZoneBefore(runs, i, narrowEst)) continue;
 
       let out = '';
       let pos = i + 4;
@@ -562,11 +583,11 @@
         // Check stop pattern: wide bar, narrow space, narrow bar, followed by wide quiet zone
         const afterSpace = pos + 3 < runs.length ? runs[pos + 3] : Infinity;
         if (
-          out.length >= 6 &&
-          runs[pos] > startBarEst * 1.7 &&
-          runs[pos + 1] <= startSpaceEst * 1.85 &&
-          runs[pos + 2] <= startBarEst * 1.7 &&
-          afterSpace >= narrowEst * 4.5
+          out.length >= 8 &&
+          runs[pos] > startBarEst * 1.75 &&
+          runs[pos + 1] <= startSpaceEst * 1.75 &&
+          runs[pos + 2] <= startBarEst * 1.65 &&
+          afterSpace >= narrowEst * 5.0
         ) {
           stopped = true;
           break;
@@ -577,7 +598,8 @@
         const spaces = [runs[pos + 1], runs[pos + 3], runs[pos + 5], runs[pos + 7], runs[pos + 9]];
         const bSorted = bars.slice().sort((a, b) => a - b);
         const sSorted = spaces.slice().sort((a, b) => a - b);
-        if (bSorted[3] <= bSorted[2] * 1.28 || sSorted[3] <= sSorted[2] * 1.28) break;
+        if (bSorted[2] > bSorted[0] * 1.85 || sSorted[2] > sSorted[0] * 1.85) break;
+        if (bSorted[3] <= bSorted[2] * 1.62 || sSorted[3] <= sSorted[2] * 1.62) break;
 
         const bThresh = (bSorted[2] + bSorted[3]) * 0.5;
         const sThresh = (sSorted[2] + sSorted[3]) * 0.5;
@@ -595,7 +617,7 @@
         pos += 10;
       }
 
-      if (stopped && out.length >= 6) {
+      if (stopped && out.length >= 8) {
         return { value: out, format: 'itf', kind: 'barcode', label: 'Barcode (ITF)' };
       }
     }
@@ -662,7 +684,7 @@
         if (v > mx) mx = v;
       }
       const range = mx - mn;
-      if (range < 14) {
+      if (range < 36) {
         outBin[i] = 0;
       } else {
         anyContrast = true;
@@ -681,7 +703,7 @@
       if (v < min) min = v;
       if (v > max) max = v;
     }
-    if (max - min < 18) return false;
+    if (max - min < 32) return false;
     const thresh = (min + max) * 0.52;
     for (let i = 0; i < len; i++) {
       outBin[i] = gray[i] < thresh ? 1 : 0;
@@ -690,6 +712,15 @@
   }
 
   function binarizeLineAdaptive(gray, len, bias, outBin) {
+    let min = 255;
+    let max = 0;
+    for (let i = 0; i < len; i++) {
+      const v = gray[i];
+      if (v < min) min = v;
+      if (v > max) max = v;
+    }
+    if (max - min < 32) return false;
+    const effectiveBias = Math.max(bias, 10);
     const halfWin = Math.max(16, Math.floor(len / 12));
     const pref = new Int32Array(len + 1);
     for (let i = 0; i < len; i++) pref[i + 1] = pref[i] + gray[i];
@@ -697,7 +728,7 @@
       const l = Math.max(0, i - halfWin);
       const r = Math.min(len - 1, i + halfWin);
       const mean = (pref[r + 1] - pref[l]) / (r - l + 1);
-      outBin[i] = gray[i] < mean - bias ? 1 : 0;
+      outBin[i] = gray[i] < mean - effectiveBias ? 1 : 0;
     }
     return true;
   }
@@ -737,7 +768,7 @@
         const res = tryDecodeRuns(runs) || tryDecodeRuns(reverseRunsForScan(runs));
         if (res) return res;
       }
-      if (binarizeLineAdaptive(buf, len, 4, bin)) {
+      if (binarizeLineAdaptive(buf, len, 10, bin)) {
         const runs = extractRunsFromBinaryRow(bin, len);
         const res = tryDecodeRuns(runs) || tryDecodeRuns(reverseRunsForScan(runs));
         if (res) return res;
@@ -786,15 +817,98 @@
     return a === 255 ? lum : Math.round((lum * a + 255 * (255 - a)) / 255);
   }
 
+  function sampleHorizontalLine(data, width, height, y, outGray) {
+    const cy = Math.max(0, Math.min(height - 1, y));
+    const yPrev = Math.max(0, cy - 1);
+    const yNext = Math.min(height - 1, cy + 1);
+    const b0 = yPrev * width * 4;
+    const b1 = cy * width * 4;
+    const b2 = yNext * width * 4;
+    for (let x = 0; x < width; x++) {
+      const off = x * 4;
+      outGray[x] = Math.round((pixelLum(data, b0 + off) + pixelLum(data, b1 + off) + pixelLum(data, b2 + off)) / 3);
+    }
+  }
+
+  function sampleVerticalLine(data, width, height, x, outGray) {
+    const cx = Math.max(0, Math.min(width - 1, x));
+    const xPrev = Math.max(0, cx - 1);
+    const xNext = Math.min(width - 1, cx + 1);
+    for (let y = 0; y < height; y++) {
+      const rowBase = y * width * 4;
+      outGray[y] = Math.round(
+        (pixelLum(data, rowBase + xPrev * 4) +
+          pixelLum(data, rowBase + cx * 4) +
+          pixelLum(data, rowBase + xNext * 4)) / 3
+      );
+    }
+  }
+
+  function sampleDiagLine(data, width, height, cosA, sinA, cx, cy, maxDiag, outGray) {
+    let tMin = -maxDiag;
+    let tMax = maxDiag;
+    if (Math.abs(cosA) > 1e-6) {
+      const tx0 = (0 - cx) / cosA;
+      const tx1 = (width - 1 - cx) / cosA;
+      tMin = Math.max(tMin, Math.min(tx0, tx1));
+      tMax = Math.min(tMax, Math.max(tx0, tx1));
+    }
+    if (Math.abs(sinA) > 1e-6) {
+      const ty0 = (0 - cy) / sinA;
+      const ty1 = (height - 1 - cy) / sinA;
+      tMin = Math.max(tMin, Math.min(ty0, ty1));
+      tMax = Math.min(tMax, Math.max(ty0, ty1));
+    }
+    const startT = Math.ceil(tMin);
+    const endT = Math.floor(tMax);
+    const len = endT - startT + 1;
+    if (len < 60 || len > maxDiag) return 0;
+    for (let i = 0; i < len; i++) {
+      const t = startT + i;
+      const px = Math.min(width - 1, Math.max(0, Math.round(cx + t * cosA)));
+      const py = Math.min(height - 1, Math.max(0, Math.round(cy + t * sinA)));
+      outGray[i] = pixelLum(data, (py * width + px) * 4);
+    }
+    return len;
+  }
+
   function decode1DFromImageData(imageData) {
     const { data, width, height } = imageData;
     if (width < 40 || height < 20) return null;
 
     const gray = new Uint8Array(width);
     const bin = new Uint8Array(width);
+    const probeGray = new Uint8Array(Math.max(width, height));
+    const probeBin = new Uint8Array(Math.max(width, height));
+    const rowDelta = Math.max(4, Math.round(height * 0.015));
+    const colDelta = Math.max(4, Math.round(width * 0.015));
+
+    const confirmHorizontal = (y, cand, allowInverted) => {
+      const offsets = [-rowDelta, rowDelta, -Math.max(2, Math.round(rowDelta * 0.5)), Math.max(2, Math.round(rowDelta * 0.5))];
+      for (let k = 0; k < offsets.length; k++) {
+        const ny = y + offsets[k];
+        if (ny < 0 || ny >= height || ny === y) continue;
+        sampleHorizontalLine(data, width, height, ny, probeGray);
+        const r2 = tryDecodeGrayLine(probeGray, width, probeBin, allowInverted);
+        if (r2 && r2.format === cand.format && r2.value === cand.value) return true;
+      }
+      return false;
+    };
+
+    const confirmVertical = (x, cand, allowInverted) => {
+      const offsets = [-colDelta, colDelta, -Math.max(2, Math.round(colDelta * 0.5)), Math.max(2, Math.round(colDelta * 0.5))];
+      for (let k = 0; k < offsets.length; k++) {
+        const nx = x + offsets[k];
+        if (nx < 0 || nx >= width || nx === x) continue;
+        sampleVerticalLine(data, width, height, nx, probeGray);
+        const r2 = tryDecodeGrayLine(probeGray, height, probeBin, allowInverted);
+        if (r2 && r2.format === cand.format && r2.value === cand.value) return true;
+      }
+      return false;
+    };
 
     // 1. Horizontal scanlines (weighted center outward, 3px vertical strip average)
-    const rowSteps = 17;
+    const rowSteps = 21;
     const yOffsets = [];
     for (let k = 0; k < rowSteps; k++) {
       const y = Math.floor(((k + 1) / (rowSteps + 1)) * height);
@@ -804,25 +918,17 @@
 
     for (let r = 0; r < yOffsets.length; r++) {
       const y = yOffsets[r];
-      const yPrev = Math.max(0, y - 1);
-      const yNext = Math.min(height - 1, y + 1);
-      const b0 = yPrev * width * 4;
-      const b1 = y * width * 4;
-      const b2 = yNext * width * 4;
-
-      for (let x = 0; x < width; x++) {
-        const off = x * 4;
-        gray[x] = Math.round((pixelLum(data, b0 + off) + pixelLum(data, b1 + off) + pixelLum(data, b2 + off)) / 3);
-      }
-
+      sampleHorizontalLine(data, width, height, y, gray);
       const res = tryDecodeGrayLine(gray, width, bin, r < 3);
-      if (res) return res;
+      if (res && confirmHorizontal(y, res, r < 3)) {
+        return { ...res, viaFallback1D: true };
+      }
     }
 
     // 2. Vertical scanlines (3px horizontal strip average)
     const vGray = new Uint8Array(height);
     const vBin = new Uint8Array(height);
-    const colSteps = 9;
+    const colSteps = 11;
     const xOffsets = [];
     for (let k = 0; k < colSteps; k++) {
       xOffsets.push(Math.floor(((k + 1) / (colSteps + 1)) * width));
@@ -831,24 +937,19 @@
 
     for (let c = 0; c < xOffsets.length; c++) {
       const x = xOffsets[c];
-      const xPrev = Math.max(0, x - 1);
-      const xNext = Math.min(width - 1, x + 1);
-      for (let y = 0; y < height; y++) {
-        const rowBase = y * width * 4;
-        vGray[y] = Math.round(
-          (pixelLum(data, rowBase + xPrev * 4) +
-            pixelLum(data, rowBase + x * 4) +
-            pixelLum(data, rowBase + xNext * 4)) / 3
-        );
-      }
+      sampleVerticalLine(data, width, height, x, vGray);
       const res = tryDecodeGrayLine(vGray, height, vBin, c < 2);
-      if (res) return res;
+      if (res && confirmVertical(x, res, c < 2)) {
+        return { ...res, viaFallback1D: true };
+      }
     }
 
     // 3. Tilted diagonal scanlines (±15 deg, ±28 deg across center band)
     const maxDiag = Math.ceil(Math.hypot(width, height));
     const dGray = new Uint8Array(maxDiag);
     const dBin = new Uint8Array(maxDiag);
+    const diagProbeGray = new Uint8Array(maxDiag);
+    const diagProbeBin = new Uint8Array(maxDiag);
     const angles = [0.26, -0.26, 0.50, -0.50]; // ~±15 deg, ±28.6 deg
     const centerFracs = [0.5, 0.36, 0.64];
 
@@ -860,37 +961,21 @@
       for (let cIdx = 0; cIdx < centerFracs.length; cIdx++) {
         const cx = width * 0.5;
         const cy = height * centerFracs[cIdx];
-
-        // Trace backward to frame edge, then step forward
-        let tMin = -maxDiag;
-        let tMax = maxDiag;
-        if (Math.abs(cosA) > 1e-6) {
-          const tx0 = (0 - cx) / cosA;
-          const tx1 = (width - 1 - cx) / cosA;
-          tMin = Math.max(tMin, Math.min(tx0, tx1));
-          tMax = Math.min(tMax, Math.max(tx0, tx1));
-        }
-        if (Math.abs(sinA) > 1e-6) {
-          const ty0 = (0 - cy) / sinA;
-          const ty1 = (height - 1 - cy) / sinA;
-          tMin = Math.max(tMin, Math.min(ty0, ty1));
-          tMax = Math.min(tMax, Math.max(ty0, ty1));
-        }
-
-        const startT = Math.ceil(tMin);
-        const endT = Math.floor(tMax);
-        const len = endT - startT + 1;
-        if (len < 60 || len > maxDiag) continue;
-
-        for (let i = 0; i < len; i++) {
-          const t = startT + i;
-          const px = Math.min(width - 1, Math.max(0, Math.round(cx + t * cosA)));
-          const py = Math.min(height - 1, Math.max(0, Math.round(cy + t * sinA)));
-          dGray[i] = pixelLum(data, (py * width + px) * 4);
-        }
+        const len = sampleDiagLine(data, width, height, cosA, sinA, cx, cy, maxDiag, dGray);
+        if (!len) continue;
 
         const res = tryDecodeGrayLine(dGray, len, dBin, false);
-        if (res) return res;
+        if (res) {
+          const shiftOffsets = [-rowDelta, rowDelta];
+          for (let s = 0; s < shiftOffsets.length; s++) {
+            const pLen = sampleDiagLine(data, width, height, cosA, sinA, cx, cy + shiftOffsets[s], maxDiag, diagProbeGray);
+            if (!pLen) continue;
+            const r2 = tryDecodeGrayLine(diagProbeGray, pLen, diagProbeBin, false);
+            if (r2 && r2.format === res.format && r2.value === res.value) {
+              return { ...res, viaFallback1D: true };
+            }
+          }
+        }
       }
     }
 
@@ -1286,6 +1371,7 @@
     const offCtx = offscreen.getContext('2d', { willReadFrequently: true });
     let lastDecodeTs = 0;
     let decoding = false;
+    let pending1D = { key: '', count: 0, ts: 0 };
 
     const scanFrame = (ts) => {
       if (!activeSession || activeSession !== session || session.resolved) return;
@@ -1318,7 +1404,22 @@
 
         const res = await decodeCanvas(offscreen);
         if (res && activeSession === session) {
-          finishScan(res);
+          if (res.viaFallback1D) {
+            const key = res.format + ':' + res.value;
+            if (pending1D.key === key && ts - pending1D.ts < 900) {
+              pending1D.count += 1;
+              pending1D.ts = ts;
+            } else {
+              pending1D = { key, count: 1, ts };
+            }
+            if (pending1D.count >= 2) {
+              finishScan(res);
+            }
+          } else {
+            finishScan(res);
+          }
+        } else if (ts - pending1D.ts > 900) {
+          pending1D = { key: '', count: 0, ts: 0 };
         }
       })()
         .catch(() => {})

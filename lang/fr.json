@@ -11,6 +11,7 @@
   "header": {
     "completedProgress": "{completed} / {total} cochés",
     "remainingCount": "{remaining} restants",
+    "customerCardShort": "Carte",
     "share": "Partager",
     "shopOptions": "Options du magasin",
     "sortCustom": "Ordre personnalisé",
@@ -18,8 +19,7 @@
     "sortCategory": "Par catégorie",
     "sortUnchecked": "À acheter d'abord",
     "group": "Grouper",
-    "clearDone": "Effacer cochés",
-    "customerCardShort": "Carte"
+    "clearDone": "Effacer cochés"
   },
   "composer": {
     "productPlaceholder": "Ajouter un produit…",
@@ -77,6 +77,28 @@
     "purple": "Violet",
     "pink": "Rose"
   },
+  "cardColors": {
+    "default": "Défaut",
+    "yellow": "Jaune",
+    "blue": "Bleu",
+    "green": "Vert",
+    "red": "Rouge",
+    "orange": "Orange",
+    "purple": "Violet",
+    "pink": "Rose",
+    "teal": "Turquoise",
+    "dark": "Sombre"
+  },
+  "shopGroups": {
+    "Supermarket": "Supermarché",
+    "Food & Coffee": "Restauration & Café",
+    "Beauty & Pharmacy": "Beauté & Pharmacie",
+    "Home & DIY": "Maison & Bricolage",
+    "Electronics": "Électronique",
+    "Fashion & Sport": "Mode & Sport",
+    "Discount & Variety": "Discount & Bazar",
+    "Other": "Autre"
+  },
   "categories": {
     "Fruit": "Fruits",
     "Vegetables": "Légumes",
@@ -101,7 +123,9 @@
     "confirm": "Confirmer",
     "addShopTitle": "Ajouter un magasin",
     "shopNameLabel": "Nom du magasin",
-    "shopNamePlaceholder": "ex. Aldi, Carrefour, Boulangerie…",
+    "shopNamePlaceholder": "ex. Carrefour, Yves Rocher, Starbucks…",
+    "shopGroupLabel": "Catégorie du magasin",
+    "cardColorLabel": "Couleur de carte",
     "quickPresets": "Suggestions rapides",
     "createShop": "Ajouter un magasin",
     "iconMatched": "Icône détectée automatiquement ({file}).",
@@ -137,7 +161,7 @@
     "resetBtn": "Tout réinitialiser",
     "customerCardLabel": "Numéro de carte fidélité",
     "customerCardPlaceholder": "Numéro de carte, code-barres ou QR",
-    "customerCardHint": "Enregistré par magasin pour un accès rapide et futur code-barres/QR.",
+    "customerCardHint": "Enregistré par magasin pour un accès rapide et code-barres/QR.",
     "customerCardTitle": "Carte {shop}",
     "customerCardFormat": "Type détecté : {format}",
     "copyCardNumber": "Copier le numéro",
@@ -145,7 +169,11 @@
     "scanCard": "Scanner QR / Code-barres",
     "cardTypeDetected": "Détecté : {type}",
     "switchToQr": "Afficher en QR",
-    "switchToBarcode": "Afficher en code-barres"
+    "switchToBarcode": "Afficher en code-barres",
+    "welcomeCountryTitle": "Bienvenue dans Listed",
+    "welcomeCountryDesc": "Choisissez votre pays pour afficher les enseignes populaires de votre région. Vous pouvez toujours ajouter n'importe quel magasin manuellement.",
+    "countrySkip": "Monde / Passer",
+    "countryContinue": "Continuer"
   },
   "scanner": {
     "title": "Scanner QR ou Code-barres",
@@ -174,8 +202,6 @@
     "sms": "SMS"
   },
   "footer": {
-    "rateApp": "Noter l'app",
-    "shareApp": "Partager l'app",
     "follow": "Suivre :"
   },
   "settings": {
@@ -201,8 +227,8 @@
     "customSuggestions": "Suggestions personnalisées ({count})",
     "remove": "Retirer",
     "dataManagement": "Gestion des données",
-    "exportJson": "Exporter les listes",
-    "importJson": "Importer les listes",
+    "exportJson": "Enregistrer la sauvegarde",
+    "importJson": "Importer une sauvegarde",
     "copyJson": "Copier la liste",
     "pasteJson": "Coller la liste",
     "resetData": "Réinitialiser les données de l'app",
@@ -231,7 +257,7 @@
     "clearedList": "Liste {shop} vidée",
     "noCompleted": "Aucun article coché à effacer.",
     "alreadyEmpty": "Cette liste est déjà vide.",
-    "exportedJson": "Listes exportées en JSON",
+    "exportedJson": "Sauvegarde enregistrée",
     "copiedJson": "Sauvegarde JSON copiée",
     "importedLists": "{count} listes importées",
     "copiedList": "Liste \"{shop}\" copiée",

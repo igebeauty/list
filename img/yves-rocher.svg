@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120">
+  <g transform="translate(110,44)">
+    <circle cx="0" cy="0" r="34" fill="#1B4D2B"/>
+    <path fill="#FFFFFF" d="M-12 -18 C-6 -10 -2 -4 0 0 C2 -4 6 -10 12 -18 C16 -10 12 0 3 6 L3 20 L-3 20 L-3 6 C-12 0 -16 -10 -12 -18 Z"/>
+    <path fill="#7AC143" d="M0 -24 C5 -18 5 -10 0 -5 C-5 -10 -5 -18 0 -24 Z"/>
+    <path fill="none" stroke="#7AC143" stroke-width="2.5" stroke-linecap="round" d="M-21 -4 C-22 10 -14 21 0 24 C14 21 22 10 21 -4"/>
+  </g>
+  <text x="110" y="103" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="22" letter-spacing="2.5" fill="#1B4D2B">YVES ROCHER</text>
+</svg>

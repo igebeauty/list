@@ -3,14 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Listed — Shopping List</title>
-  <meta name="description" content="A clean, fast, multi-shop shopping list web application with offline localStorage persistence, smart autocomplete, and custom shop tabs." />
-  <meta property="og:title" content="Listed — Shopping List" />
-  <meta property="og:description" content="A clean, fast, multi-shop shopping list web application with offline localStorage persistence, smart autocomplete, and custom shop tabs." />
+  <title>Listed – Multi-Shop Shopping List &amp; Loyalty Card App</title>
+  <meta name="description" content="Organize multi-shop grocery lists, scan QR or barcode loyalty cards, and keep everything fast and private offline with Listed." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" id="canonical-link" href="https://ige.beauty/" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Listed" />
+  <meta property="og:title" content="Listed – Multi-Shop Shopping List &amp; Loyalty Card App" />
+  <meta property="og:description" content="Organize multi-shop grocery lists, scan QR or barcode loyalty cards, and keep everything fast and private offline with Listed." />
+  <meta property="og:url" id="og-url" content="https://ige.beauty/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Listed – Multi-Shop Shopping List &amp; Loyalty Card App" />
+  <meta name="twitter:description" content="Organize multi-shop grocery lists, scan QR or barcode loyalty cards, and keep everything fast and private offline with Listed." />
   <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0E0F12" media="(prefers-color-scheme: dark)" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cstyle%3Eg%7Bstroke:%232563EB%7D@media(prefers-color-scheme:dark)%7Bg%7Bstroke:%23FFFFFF%7D%7D%3C/style%3E%3Cg fill='none' stroke-width='36' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='112' y='88' width='288' height='336' rx='12'/%3E%3Cpath d='M184 184 H328'/%3E%3Cpath d='M184 256 H328'/%3E%3Cpath d='M184 328 H328'/%3E%3C/g%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Listed",
+    "description": "Organize multi-shop grocery lists, scan QR or barcode loyalty cards, and keep everything fast and private offline with Listed.",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
   <style>
     /* =========================================================================
        1. DESIGN TOKENS & THEME VARIABLES
@@ -504,10 +526,16 @@
       margin-top: 3px;
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       font-size: 0.8125rem;
       color: var(--text-muted);
       font-variant-numeric: tabular-nums;
+    }
+
+    .shop-group-label {
+      font-weight: 500;
+      color: var(--text-secondary);
     }
 
     .progress-track {
@@ -2005,6 +2033,112 @@
       border: 1px solid var(--border-hairline);
       background-color: var(--bg-surface-subtle);
       text-align: center;
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+    }
+
+    .customer-card-box.card-color-yellow {
+      background-color: #FEF08A;
+      border-color: #EAB308;
+      color: #422006;
+    }
+    .customer-card-box.card-color-blue {
+      background-color: #DBEAFE;
+      border-color: #60A5FA;
+      color: #1E3A8A;
+    }
+    .customer-card-box.card-color-green {
+      background-color: #DCFCE7;
+      border-color: #4ADE80;
+      color: #14532D;
+    }
+    .customer-card-box.card-color-red {
+      background-color: #FEE2E2;
+      border-color: #F87171;
+      color: #7F1D1D;
+    }
+    .customer-card-box.card-color-orange {
+      background-color: #FFEDD5;
+      border-color: #FB923C;
+      color: #7C2D12;
+    }
+    .customer-card-box.card-color-purple {
+      background-color: #F3E8FF;
+      border-color: #C084FC;
+      color: #4C1D95;
+    }
+    .customer-card-box.card-color-pink {
+      background-color: #FCE7F3;
+      border-color: #F472B6;
+      color: #831843;
+    }
+    .customer-card-box.card-color-teal {
+      background-color: #CCFBF1;
+      border-color: #2DD4BF;
+      color: #134E4A;
+    }
+    .customer-card-box.card-color-dark {
+      background-color: #18181B;
+      border-color: #3F3F46;
+      color: #FAFAFA;
+    }
+
+    .customer-card-box:not(.card-color-default) .customer-card-shop,
+    .customer-card-box:not(.card-color-default) .customer-card-meta,
+    .customer-card-box:not(.card-color-default) .card-type-switch {
+      color: inherit;
+    }
+
+    .customer-card-box:not(.card-color-default) .customer-card-meta {
+      opacity: 0.85;
+    }
+
+    .customer-card-box:not(.card-color-default) .card-type-switch:hover {
+      background-color: rgba(0, 0, 0, 0.08);
+    }
+
+    .customer-card-box.card-color-dark .card-type-switch:hover {
+      background-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .customer-card-box:not(.card-color-default) .customer-card-number {
+      background-color: rgba(255, 255, 255, 0.78);
+      border-color: rgba(0, 0, 0, 0.1);
+      color: inherit;
+    }
+
+    .customer-card-box.card-color-dark .customer-card-number {
+      background-color: #27272A;
+      border-color: rgba(255, 255, 255, 0.14);
+      color: #FAFAFA;
+    }
+
+    .card-color-picker {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .card-color-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 2px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+    }
+
+    .card-color-dot:hover {
+      transform: scale(1.08);
+    }
+
+    .card-color-dot.is-selected {
+      border-color: var(--text-primary);
+      box-shadow: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--accent);
     }
 
     .customer-card-shop {
@@ -2283,16 +2417,24 @@
     }
 
     /* =========================================================================
-       10B. RESPONSIVE BOTTOM ADVERTISEMENT BLOCK (Golden Ratio 1.618:1)
+       10B. RESPONSIVE BOTTOM ADVERTISEMENT BLOCK
        ========================================================================= */
     .ad-slot {
       margin: 22px auto 0;
       width: 100%;
-      max-width: 360px;
+      max-width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 6px;
+    }
+
+    .ad-slot.is-probing {
+      margin: 0;
+      height: 0;
+      overflow: hidden;
+      opacity: 0;
+      pointer-events: none;
     }
 
     .ad-slot-label {
@@ -2304,14 +2446,24 @@
     }
 
     .ad-slot-frame {
-      width: 100%;
-      aspect-ratio: 1.618 / 1;
+      width: auto;
+      max-width: 100%;
       border-radius: var(--radius-md);
       overflow: hidden;
       border: 1px solid var(--border-hairline);
       background-color: var(--bg-surface);
       box-shadow: var(--shadow-xs);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       transition: transform 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
+    }
+
+    .ad-slot-frame.is-embed {
+      width: 100%;
+      border-color: transparent;
+      background-color: transparent;
+      box-shadow: none;
     }
 
     .ad-slot-frame:hover {
@@ -2319,17 +2471,30 @@
       box-shadow: var(--shadow-md);
     }
 
-    .ad-slot-frame a {
-      display: block;
-      width: 100%;
-      height: 100%;
+    .ad-slot-frame.is-embed:hover {
+      transform: none;
+      box-shadow: none;
     }
 
-    .ad-slot-frame img {
+    .ad-slot-frame a {
       display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+      max-width: 100%;
+      line-height: 0;
+    }
+
+    .ad-slot-frame img,
+    .ad-slot-frame picture {
+      display: block;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+    }
+
+    .ad-slot-frame iframe {
+      display: block;
+      border: 0;
+      max-width: 100%;
+      background: transparent;
     }
 
     /* =========================================================================
@@ -2578,6 +2743,8 @@
           <div class="shop-title-group">
             <h1 class="shop-title" id="shop-title" title="Click to rename shop"></h1>
             <div class="shop-progress-meta" id="shop-progress-meta">
+              <span id="shop-group-text" class="shop-group-label" hidden></span>
+              <span id="shop-group-sep" aria-hidden="true" hidden>·</span>
               <span id="progress-text">0 / 0 completed</span>
               <span aria-hidden="true">·</span>
               <span id="remaining-text">0 remaining</span>
@@ -2745,32 +2912,24 @@
       <div id="list-container"></div>
     </section>
 
-    <!-- Compact Responsive Advertisement Block (Golden Ratio 1.618:1, Always Displayed) -->
-    <aside class="ad-slot" id="ad-slot" aria-label="Advertisement">
+    <!-- Responsive Advertisement Block (Hidden unless valid external ad data is returned) -->
+    <aside class="ad-slot" id="ad-slot" aria-label="Advertisement" hidden>
       <span class="ad-slot-label" id="ad-slot-label">Sponsored</span>
-      <div class="ad-slot-frame" id="ad-slot-frame">
-        <a href="https://ige.beauty" target="_blank" rel="noopener noreferrer sponsored">
-          <img src="ad/banner.svg" width="809" height="500" alt="Featured offer — 809×500 golden ratio banner" />
-        </a>
-      </div>
+      <div class="ad-slot-frame" id="ad-slot-frame"></div>
     </aside>
 
     <!-- Quiet App Footer -->
     <footer class="app-footer" id="app-footer">
       <div class="app-footer-links">
-        <a href="https://play.google.com/store/apps/details?id=app.listed.shopping" target="_blank" rel="noopener noreferrer" class="app-footer-link" id="link-footer-rate">Rate this App</a>
-        <span class="app-footer-sep" aria-hidden="true">·</span>
-        <button type="button" class="app-footer-link" id="btn-footer-share">Share App</button>
-        <span class="app-footer-sep" aria-hidden="true">·</span>
         <span class="app-footer-follow">
-          <span class="app-footer-follow-label" id="lbl-footer-follow">Follow:</span>
+          <a href="https://ige.beauty" target="_blank" rel="noopener noreferrer" class="app-footer-link app-footer-follow-label" id="link-footer-follow">Follow:</a>
           <a href="https://x.com/beauty_ige" target="_blank" rel="noopener noreferrer" class="app-footer-social-link" aria-label="Follow on X" title="X">
             <img src="img/social/x.svg" class="app-footer-social-icon" width="15" height="15" alt="X" />
           </a>
           <a href="https://bsky.app/profile/ige.bsky.social" target="_blank" rel="noopener noreferrer" class="app-footer-social-link" aria-label="Follow on Bluesky" title="Bluesky">
             <img src="img/social/bsky.svg" class="app-footer-social-icon" width="15" height="15" alt="Bluesky" />
           </a>
-          <a href="https://github.com/igebeauty" target="_blank" rel="noopener noreferrer" class="app-footer-social-link" aria-label="GitHub" title="GitHub">
+          <a href="https://github.com/igebeauty/card" target="_blank" rel="noopener noreferrer" class="app-footer-social-link" aria-label="GitHub" title="GitHub">
             <img src="img/social/github.svg" class="app-footer-social-icon" width="15" height="15" alt="GitHub" />
           </a>
         </span>
@@ -2853,6 +3012,30 @@
       const DATA_VERSION = 2;
       const MAX_AUTOCOMPLETE_RESULTS = 8;
       const LONG_PRESS_MS = 450;
+
+      const SHOP_GROUPS = [
+        'Supermarket',
+        'Food & Coffee',
+        'Beauty & Pharmacy',
+        'Home & DIY',
+        'Electronics',
+        'Fashion & Sport',
+        'Discount & Variety',
+        'Other'
+      ];
+
+      const SHOP_CARD_COLORS = [
+        { id: 'default', swatch: '#E4E4E7' },
+        { id: 'yellow', swatch: '#FACC15' },
+        { id: 'blue', swatch: '#3B82F6' },
+        { id: 'green', swatch: '#22C55E' },
+        { id: 'red', swatch: '#EF4444' },
+        { id: 'orange', swatch: '#F97316' },
+        { id: 'purple', swatch: '#A855F7' },
+        { id: 'pink', swatch: '#EC4899' },
+        { id: 'teal', swatch: '#14B8A6' },
+        { id: 'dark', swatch: '#18181B' }
+      ];
 
       // Configurable shop-to-icon mapping (names can differ from filenames)
       const SHOP_ICON_MAP = {
@@ -2955,113 +3138,228 @@
         'seven-eleven': 'seven-eleven.svg',
         'esselunga': 'esselunga.svg',
         'conad': 'conad.svg',
-        'biedronka': 'biedronka.svg'
+        'biedronka': 'biedronka.svg',
+        "mcdonald's": 'mcdonalds.svg',
+        'mcdonalds': 'mcdonalds.svg',
+        'starbucks': 'starbucks.svg',
+        'yves rocher': 'yves-rocher.svg',
+        'yves-rocher': 'yves-rocher.svg',
+        'burger king': 'burger-king.svg',
+        'burger-king': 'burger-king.svg',
+        'kfc': 'kfc.svg',
+        'subway': 'subway.svg',
+        "domino's": 'dominos.svg',
+        'dominos': 'dominos.svg',
+        'uniqlo': 'uniqlo.svg',
+        'muji': 'muji.svg',
+        'the home depot': 'home-depot.svg',
+        'home depot': 'home-depot.svg',
+        'home-depot': 'home-depot.svg',
+        'cvs': 'cvs.svg',
+        'cvs pharmacy': 'cvs.svg',
+        'walgreens': 'walgreens.svg',
+        'best buy': 'best-buy.svg',
+        'best-buy': 'best-buy.svg',
+        'boots': 'boots.svg',
+        'douglas': 'douglas.svg',
+        'the body shop': 'the-body-shop.svg',
+        'the-body-shop': 'the-body-shop.svg',
+        'rituals': 'rituals.svg',
+        'monoprix': 'monoprix.svg',
+        'el corte ingles': 'el-corte-ingles.svg',
+        'el corte inglés': 'el-corte-ingles.svg',
+        'el-corte-ingles': 'el-corte-ingles.svg',
+        'continente': 'continente.svg',
+        'pingo doce': 'pingo-doce.svg',
+        'pingo-doce': 'pingo-doce.svg',
+        'ica': 'ica.svg',
+        'billa': 'billa.svg',
+        'familymart': 'familymart.svg',
+        'family mart': 'familymart.svg',
+        'lawson': 'lawson.svg',
+        'daiso': 'daiso.svg',
+        'oxxo': 'oxxo.svg',
+        'watsons': 'watsons.svg',
+        'bim': 'bim.svg',
+        'bım': 'bim.svg',
+        'magnit': 'magnit.svg',
+        'dmart': 'dmart.svg',
+        'd-mart': 'dmart.svg',
+        'lulu': 'lulu.svg',
+        'lulu hypermarket': 'lulu.svg',
+        'emart': 'emart.svg',
+        'e-mart': 'emart.svg',
+        'pao de acucar': 'pao-de-acucar.svg',
+        'pão de açúcar': 'pao-de-acucar.svg',
+        'pao-de-acucar': 'pao-de-acucar.svg',
+        'alfamart': 'alfamart.svg'
       };
 
       const KNOWN_ICON_FILES = new Set(Object.values(SHOP_ICON_MAP));
 
       const SUPPORTED_COUNTRIES = [
         { code: 'AU', fallback: 'Australia' },
+        { code: 'AT', fallback: 'Austria' },
         { code: 'BE', fallback: 'Belgium' },
+        { code: 'BR', fallback: 'Brazil' },
         { code: 'CA', fallback: 'Canada' },
+        { code: 'CN', fallback: 'China' },
         { code: 'FR', fallback: 'France' },
         { code: 'DE', fallback: 'Germany' },
+        { code: 'IN', fallback: 'India' },
+        { code: 'ID', fallback: 'Indonesia' },
         { code: 'IT', fallback: 'Italy' },
         { code: 'JP', fallback: 'Japan' },
+        { code: 'MX', fallback: 'Mexico' },
         { code: 'NL', fallback: 'Netherlands' },
         { code: 'PL', fallback: 'Poland' },
+        { code: 'PT', fallback: 'Portugal' },
+        { code: 'RU', fallback: 'Russia' },
+        { code: 'KR', fallback: 'South Korea' },
         { code: 'ES', fallback: 'Spain' },
         { code: 'SE', fallback: 'Sweden' },
         { code: 'CH', fallback: 'Switzerland' },
+        { code: 'TR', fallback: 'Turkey' },
+        { code: 'AE', fallback: 'United Arab Emirates' },
         { code: 'GB', fallback: 'United Kingdom' },
         { code: 'US', fallback: 'United States' }
       ];
 
-      // Categorized store catalog with country presence + multinational popularity
+      // Categorized global store catalog with preset groups + country presence + multinational popularity
       const SHOP_CATALOG = [
-        { name: 'Aldi', countries: ['US', 'GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'AU'], globalPopular: true },
-        { name: 'Lidl', countries: ['US', 'GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'SE'], globalPopular: true },
-        { name: 'Carrefour', countries: ['BE', 'FR', 'ES', 'IT', 'PL'], globalPopular: true },
-        { name: 'Walmart', countries: ['US', 'CA'], globalPopular: true },
-        { name: 'Costco', countries: ['US', 'CA', 'GB', 'FR', 'ES', 'AU', 'JP'], globalPopular: true },
-        { name: 'Tesco', countries: ['GB', 'PL'], globalPopular: true },
-        { name: 'Spar', countries: ['NL', 'BE', 'DE', 'ES', 'IT', 'PL', 'CH', 'GB', 'AU'], globalPopular: true },
-        { name: 'Auchan', countries: ['FR', 'ES', 'PL', 'IT'], globalPopular: true },
-        { name: 'IKEA', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'SE', 'AU', 'JP'], globalPopular: true },
-        { name: '7-Eleven', countries: ['US', 'CA', 'AU', 'JP', 'SE'], globalPopular: true },
-        { name: 'Action', countries: ['NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH'], globalPopular: true },
-        { name: 'Decathlon', countries: ['BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'NL', 'GB', 'CA', 'AU', 'JP'], globalPopular: true },
-        { name: 'MediaMarkt', countries: ['NL', 'BE', 'DE', 'ES', 'IT', 'PL', 'CH', 'SE'], globalPopular: true },
-        { name: 'JYSK', countries: ['NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'SE', 'GB', 'CA'], globalPopular: true },
-        { name: 'Sephora', countries: ['US', 'CA', 'FR', 'ES', 'IT', 'DE', 'PL', 'CH', 'GB', 'AU'], globalPopular: true },
-        { name: 'H&M', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'SE', 'AU', 'JP'], globalPopular: true },
-        { name: 'Zara', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH', 'SE', 'AU', 'JP'], globalPopular: true },
+        { name: 'Aldi', group: 'Supermarket', countries: ['US', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'CH', 'AU', 'CN'], globalPopular: true },
+        { name: 'Lidl', group: 'Supermarket', countries: ['US', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE'], globalPopular: true },
+        { name: 'Carrefour', group: 'Supermarket', countries: ['BE', 'FR', 'ES', 'IT', 'PL', 'BR', 'AE', 'CN'], globalPopular: true },
+        { name: "McDonald's", group: 'Food & Coffee', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'CN', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'Starbucks', group: 'Food & Coffee', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'CN', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'IKEA', group: 'Home & DIY', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'CN', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'H&M', group: 'Fashion & Sport', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'CN', 'MX', 'IN', 'TR', 'AE'], globalPopular: true },
+        { name: 'Zara', group: 'Fashion & Sport', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'CN', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'Sephora', group: 'Beauty & Pharmacy', countries: ['US', 'CA', 'GB', 'FR', 'ES', 'IT', 'DE', 'PL', 'PT', 'CH', 'SE', 'AU', 'CN', 'BR', 'MX', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'Yves Rocher', group: 'Beauty & Pharmacy', countries: ['FR', 'BE', 'NL', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'MX', 'TR', 'RU', 'CA'], globalPopular: true },
+        { name: 'Decathlon', group: 'Fashion & Sport', countries: ['BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'NL', 'GB', 'CA', 'AU', 'JP', 'KR', 'CN', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'UNIQLO', group: 'Fashion & Sport', countries: ['JP', 'CN', 'KR', 'US', 'CA', 'GB', 'FR', 'DE', 'BE', 'NL', 'ES', 'IT', 'PL', 'SE', 'AU', 'IN', 'ID'], globalPopular: true },
+        { name: 'KFC', group: 'Food & Coffee', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'SE', 'AU', 'JP', 'KR', 'CN', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'Burger King', group: 'Food & Coffee', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'CN', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'Subway', group: 'Food & Coffee', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'BR', 'MX', 'IN', 'ID', 'AE'], globalPopular: true },
+        { name: "Domino's", group: 'Food & Coffee', countries: ['US', 'CA', 'GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'AU', 'JP', 'KR', 'BR', 'MX', 'IN', 'ID', 'TR', 'AE'], globalPopular: true },
+        { name: 'Walmart', group: 'Supermarket', countries: ['US', 'CA', 'MX', 'CN'], globalPopular: true },
+        { name: 'Costco', group: 'Supermarket', countries: ['US', 'CA', 'GB', 'FR', 'ES', 'SE', 'AU', 'JP', 'KR', 'CN', 'MX'], globalPopular: true },
+        { name: '7-Eleven', group: 'Supermarket', countries: ['US', 'CA', 'MX', 'AU', 'JP', 'KR', 'CN', 'SE'], globalPopular: true },
+        { name: 'Spar', group: 'Supermarket', countries: ['NL', 'BE', 'DE', 'AT', 'ES', 'IT', 'PL', 'CH', 'GB', 'AU', 'IN', 'CN', 'AE'], globalPopular: true },
+        { name: 'Auchan', group: 'Supermarket', countries: ['FR', 'ES', 'PL', 'PT', 'RU'], globalPopular: true },
+        { name: 'Action', group: 'Discount & Variety', countries: ['NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH'], globalPopular: true },
+        { name: 'MediaMarkt', group: 'Electronics', countries: ['NL', 'BE', 'DE', 'AT', 'ES', 'IT', 'PL', 'CH', 'SE', 'TR'], globalPopular: true },
+        { name: 'JYSK', group: 'Home & DIY', countries: ['NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'GB', 'CA', 'TR'], globalPopular: true },
+        { name: 'MUJI', group: 'Home & DIY', countries: ['JP', 'CN', 'KR', 'US', 'CA', 'GB', 'FR', 'DE', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'IN', 'AE'], globalPopular: true },
+        { name: 'The Body Shop', group: 'Beauty & Pharmacy', countries: ['GB', 'US', 'CA', 'FR', 'DE', 'AT', 'NL', 'BE', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'AU', 'JP', 'KR', 'BR', 'MX', 'IN', 'ID', 'AE'], globalPopular: true },
+        { name: 'Rituals', group: 'Beauty & Pharmacy', countries: ['NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'SE', 'GB', 'US', 'AE'], globalPopular: true },
 
-        // United States & Canada
-        { name: 'Target', countries: ['US'] },
-        { name: 'Kroger', countries: ['US'] },
-        { name: 'Whole Foods', countries: ['US', 'CA', 'GB'] },
-        { name: "Trader Joe's", countries: ['US'] },
-        { name: 'Publix', countries: ['US'] },
-        { name: 'Safeway', countries: ['US', 'CA'] },
-        { name: 'Loblaw', countries: ['CA'] },
+        // United States & Canada & Mexico & Brazil
+        { name: 'Target', group: 'Supermarket', countries: ['US'] },
+        { name: 'Kroger', group: 'Supermarket', countries: ['US'] },
+        { name: 'Whole Foods', group: 'Supermarket', countries: ['US', 'CA', 'GB'] },
+        { name: "Trader Joe's", group: 'Supermarket', countries: ['US'] },
+        { name: 'Publix', group: 'Supermarket', countries: ['US'] },
+        { name: 'Safeway', group: 'Supermarket', countries: ['US', 'CA'] },
+        { name: 'The Home Depot', group: 'Home & DIY', countries: ['US', 'CA', 'MX'] },
+        { name: 'CVS', group: 'Beauty & Pharmacy', countries: ['US'] },
+        { name: 'Walgreens', group: 'Beauty & Pharmacy', countries: ['US'] },
+        { name: 'Best Buy', group: 'Electronics', countries: ['US', 'CA'] },
+        { name: 'Loblaw', group: 'Supermarket', countries: ['CA'] },
+        { name: 'OXXO', group: 'Supermarket', countries: ['MX', 'BR'] },
+        { name: 'Pão de Açúcar', group: 'Supermarket', countries: ['BR'] },
 
         // United Kingdom
-        { name: "Sainsbury's", countries: ['GB'] },
-        { name: 'Asda', countries: ['GB'] },
-        { name: 'Morrisons', countries: ['GB'] },
-        { name: 'Waitrose', countries: ['GB'] },
-        { name: 'M&S', countries: ['GB', 'FR', 'ES'] },
+        { name: 'Tesco', group: 'Supermarket', countries: ['GB'] },
+        { name: "Sainsbury's", group: 'Supermarket', countries: ['GB'] },
+        { name: 'Asda', group: 'Supermarket', countries: ['GB'] },
+        { name: 'Morrisons', group: 'Supermarket', countries: ['GB'] },
+        { name: 'Waitrose', group: 'Supermarket', countries: ['GB'] },
+        { name: 'M&S', group: 'Fashion & Sport', countries: ['GB', 'FR', 'ES', 'NL'] },
+        { name: 'Boots', group: 'Beauty & Pharmacy', countries: ['GB'] },
 
         // Netherlands & Belgium
-        { name: 'Albert Heijn', countries: ['NL', 'BE'] },
-        { name: 'Jumbo', countries: ['NL', 'BE'] },
-        { name: 'Colruyt', countries: ['BE'] },
-        { name: 'Delhaize', countries: ['BE'] },
-        { name: 'OKay', countries: ['BE'] },
-        { name: 'Bio-Planet', countries: ['BE'] },
-        { name: 'Intermarché', countries: ['FR', 'BE', 'PL'] },
-        { name: 'Cora', countries: ['BE', 'FR'] },
-        { name: 'E.Leclerc', countries: ['FR', 'ES', 'PL'] },
-        { name: 'Kruidvat', countries: ['NL', 'BE'] },
-        { name: 'Etos', countries: ['NL'] },
-        { name: 'HEMA', countries: ['NL', 'BE', 'FR', 'DE', 'ES'] },
-        { name: 'Blokker', countries: ['NL', 'BE'] },
-        { name: 'Hubo', countries: ['BE', 'NL'] },
-        { name: 'Brico', countries: ['BE'] },
-        { name: 'AVA', countries: ['BE'] },
-        { name: 'Aveve', countries: ['BE'] },
-        { name: 'Zeeman', countries: ['NL', 'BE', 'FR', 'DE', 'ES'] },
-        { name: 'Wibra', countries: ['NL', 'BE', 'FR'] },
-        { name: 'Coolblue', countries: ['NL', 'BE', 'DE'] },
-        { name: 'Vanden Borre', countries: ['BE'] },
+        { name: 'Albert Heijn', group: 'Supermarket', countries: ['NL', 'BE'] },
+        { name: 'Jumbo', group: 'Supermarket', countries: ['NL', 'BE'] },
+        { name: 'Colruyt', group: 'Supermarket', countries: ['BE'] },
+        { name: 'Delhaize', group: 'Supermarket', countries: ['BE'] },
+        { name: 'OKay', group: 'Supermarket', countries: ['BE'] },
+        { name: 'Bio-Planet', group: 'Supermarket', countries: ['BE'] },
+        { name: 'Intermarché', group: 'Supermarket', countries: ['FR', 'BE', 'PL', 'PT'] },
+        { name: 'Cora', group: 'Supermarket', countries: ['BE', 'FR'] },
+        { name: 'E.Leclerc', group: 'Supermarket', countries: ['FR', 'ES', 'PL', 'PT'] },
+        { name: 'Monoprix', group: 'Supermarket', countries: ['FR'] },
+        { name: 'Kruidvat', group: 'Beauty & Pharmacy', countries: ['NL', 'BE', 'FR'] },
+        { name: 'Etos', group: 'Beauty & Pharmacy', countries: ['NL'] },
+        { name: 'HEMA', group: 'Discount & Variety', countries: ['NL', 'BE', 'FR', 'DE', 'AT', 'ES'] },
+        { name: 'Blokker', group: 'Home & DIY', countries: ['NL', 'BE'] },
+        { name: 'Hubo', group: 'Home & DIY', countries: ['BE', 'NL'] },
+        { name: 'Brico', group: 'Home & DIY', countries: ['BE'] },
+        { name: 'AVA', group: 'Discount & Variety', countries: ['BE'] },
+        { name: 'Aveve', group: 'Home & DIY', countries: ['BE'] },
+        { name: 'Zeeman', group: 'Fashion & Sport', countries: ['NL', 'BE', 'FR', 'DE', 'ES', 'PT'] },
+        { name: 'Wibra', group: 'Discount & Variety', countries: ['NL', 'BE', 'FR'] },
+        { name: 'Coolblue', group: 'Electronics', countries: ['NL', 'BE', 'DE'] },
+        { name: 'Vanden Borre', group: 'Electronics', countries: ['BE'] },
 
-        // France, Germany, Spain, Italy, Poland, Switzerland, Sweden
-        { name: 'EDEKA', countries: ['DE'] },
-        { name: 'REWE', countries: ['DE'] },
-        { name: 'Kaufland', countries: ['DE', 'PL'] },
-        { name: 'Penny', countries: ['DE', 'IT'] },
-        { name: 'dm', countries: ['DE', 'IT'] },
-        { name: 'Rossmann', countries: ['DE', 'PL', 'ES'] },
-        { name: 'Mercadona', countries: ['ES'] },
-        { name: 'Dia', countries: ['ES'] },
-        { name: 'Esselunga', countries: ['IT'] },
-        { name: 'Conad', countries: ['IT'] },
-        { name: 'Coop', countries: ['IT', 'CH', 'SE', 'GB'] },
-        { name: 'Migros', countries: ['CH'] },
-        { name: 'Biedronka', countries: ['PL'] },
-        { name: 'Leroy Merlin', countries: ['FR', 'ES', 'IT', 'PL'] },
-        { name: 'Hornbach', countries: ['DE', 'NL', 'CH', 'SE'] },
-        { name: 'Fnac', countries: ['FR', 'BE', 'ES', 'CH'] },
-        { name: 'Casa', countries: ['BE', 'NL', 'FR', 'ES', 'IT', 'CH'] },
-        { name: 'Primark', countries: ['GB', 'NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'US'] },
-        { name: 'C&A', countries: ['NL', 'BE', 'FR', 'DE', 'ES', 'IT', 'PL', 'CH'] },
+        // Germany, Austria, Switzerland, Sweden, Spain, Portugal, Italy, Poland, Turkey, Russia
+        { name: 'EDEKA', group: 'Supermarket', countries: ['DE'] },
+        { name: 'REWE', group: 'Supermarket', countries: ['DE'] },
+        { name: 'Kaufland', group: 'Supermarket', countries: ['DE', 'PL'] },
+        { name: 'Penny', group: 'Supermarket', countries: ['DE', 'AT', 'IT'] },
+        { name: 'BILLA', group: 'Supermarket', countries: ['AT'] },
+        { name: 'dm', group: 'Beauty & Pharmacy', countries: ['DE', 'AT', 'IT', 'PL'] },
+        { name: 'Rossmann', group: 'Beauty & Pharmacy', countries: ['DE', 'PL', 'ES', 'TR'] },
+        { name: 'Douglas', group: 'Beauty & Pharmacy', countries: ['DE', 'AT', 'NL', 'BE', 'FR', 'ES', 'IT', 'PL', 'PT', 'CH'] },
+        { name: 'Mercadona', group: 'Supermarket', countries: ['ES', 'PT'] },
+        { name: 'Dia', group: 'Supermarket', countries: ['ES', 'BR'] },
+        { name: 'El Corte Inglés', group: 'Fashion & Sport', countries: ['ES', 'PT'] },
+        { name: 'Continente', group: 'Supermarket', countries: ['PT'] },
+        { name: 'Pingo Doce', group: 'Supermarket', countries: ['PT'] },
+        { name: 'Esselunga', group: 'Supermarket', countries: ['IT'] },
+        { name: 'Conad', group: 'Supermarket', countries: ['IT'] },
+        { name: 'Coop', group: 'Supermarket', countries: ['IT', 'CH', 'SE', 'GB'] },
+        { name: 'Migros', group: 'Supermarket', countries: ['CH', 'TR'] },
+        { name: 'ICA', group: 'Supermarket', countries: ['SE'] },
+        { name: 'Biedronka', group: 'Supermarket', countries: ['PL', 'PT'] },
+        { name: 'BİM', group: 'Supermarket', countries: ['TR'] },
+        { name: 'Magnit', group: 'Supermarket', countries: ['RU'] },
+        { name: 'Leroy Merlin', group: 'Home & DIY', countries: ['FR', 'ES', 'IT', 'PL', 'PT', 'BR'] },
+        { name: 'Hornbach', group: 'Home & DIY', countries: ['DE', 'AT', 'NL', 'CH', 'SE'] },
+        { name: 'Fnac', group: 'Electronics', countries: ['FR', 'BE', 'ES', 'PT', 'CH'] },
+        { name: 'Casa', group: 'Home & DIY', countries: ['BE', 'NL', 'FR', 'ES', 'IT', 'PT', 'CH'] },
+        { name: 'Primark', group: 'Fashion & Sport', countries: ['GB', 'NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'US'] },
+        { name: 'C&A', group: 'Fashion & Sport', countries: ['NL', 'BE', 'FR', 'DE', 'AT', 'ES', 'IT', 'PL', 'PT', 'CH', 'BR', 'MX'] },
 
-        // Australia & Japan
-        { name: 'Woolworths', countries: ['AU'] },
-        { name: 'Coles', countries: ['AU'] },
-        { name: 'AEON', countries: ['JP'] }
+        // Asia-Pacific & Middle East
+        { name: 'Woolworths', group: 'Supermarket', countries: ['AU'] },
+        { name: 'Coles', group: 'Supermarket', countries: ['AU'] },
+        { name: 'AEON', group: 'Supermarket', countries: ['JP', 'CN', 'ID'] },
+        { name: 'FamilyMart', group: 'Supermarket', countries: ['JP', 'CN', 'ID'] },
+        { name: 'Lawson', group: 'Supermarket', countries: ['JP', 'CN', 'ID'] },
+        { name: 'Daiso', group: 'Discount & Variety', countries: ['JP', 'KR', 'AU', 'US', 'CA', 'MX', 'BR', 'AE'] },
+        { name: 'Watsons', group: 'Beauty & Pharmacy', countries: ['CN', 'ID', 'TR', 'AE', 'NL', 'BE', 'GB', 'DE'] },
+        { name: 'DMart', group: 'Supermarket', countries: ['IN'] },
+        { name: 'LuLu', group: 'Supermarket', countries: ['AE', 'IN'] },
+        { name: 'Emart', group: 'Supermarket', countries: ['KR'] },
+        { name: 'Alfamart', group: 'Supermarket', countries: ['ID'] }
       ];
+
+      function resolveShopPresetGroup(shopName) {
+        const norm = normalizeShopString(shopName);
+        if (!norm) return 'Other';
+        const match = SHOP_CATALOG.find((s) => normalizeShopString(s.name) === norm);
+        return match && SHOP_GROUPS.includes(match.group) ? match.group : 'Other';
+      }
+
+      function sanitizeShopGroup(group) {
+        return SHOP_GROUPS.includes(group) ? group : 'Other';
+      }
+
+      function sanitizeCardColor(color) {
+        return SHOP_CARD_COLORS.some((c) => c.id === color) ? color : 'default';
+      }
 
       function getCountryDisplayName(code) {
         if (!code) return t('settings.countryAll');
@@ -3074,6 +3372,157 @@
         } catch (_) {}
         const match = SUPPORTED_COUNTRIES.find((c) => c.code === code);
         return match ? match.fallback : code;
+      }
+
+      const TIMEZONE_COUNTRY_MAP = {
+        'Europe/Amsterdam': 'NL',
+        'Europe/Brussels': 'BE',
+        'Europe/London': 'GB',
+        'Europe/Paris': 'FR',
+        'Europe/Berlin': 'DE',
+        'Europe/Busingen': 'DE',
+        'Europe/Vienna': 'AT',
+        'Europe/Zurich': 'CH',
+        'Europe/Madrid': 'ES',
+        'Atlantic/Canary': 'ES',
+        'Europe/Rome': 'IT',
+        'Europe/Lisbon': 'PT',
+        'Atlantic/Madeira': 'PT',
+        'Atlantic/Azores': 'PT',
+        'Europe/Warsaw': 'PL',
+        'Europe/Stockholm': 'SE',
+        'Europe/Istanbul': 'TR',
+        'Asia/Istanbul': 'TR',
+        'Europe/Moscow': 'RU',
+        'Asia/Yekaterinburg': 'RU',
+        'Asia/Novosibirsk': 'RU',
+        'Asia/Vladivostok': 'RU',
+        'Asia/Tokyo': 'JP',
+        'Asia/Seoul': 'KR',
+        'Asia/Shanghai': 'CN',
+        'Asia/Chongqing': 'CN',
+        'Asia/Urumqi': 'CN',
+        'Asia/Hong_Kong': 'CN',
+        'Asia/Kolkata': 'IN',
+        'Asia/Calcutta': 'IN',
+        'Asia/Jakarta': 'ID',
+        'Asia/Makassar': 'ID',
+        'Asia/Jayapura': 'ID',
+        'Asia/Dubai': 'AE',
+        'America/New_York': 'US',
+        'America/Chicago': 'US',
+        'America/Denver': 'US',
+        'America/Los_Angeles': 'US',
+        'America/Phoenix': 'US',
+        'America/Anchorage': 'US',
+        'Pacific/Honolulu': 'US',
+        'America/Detroit': 'US',
+        'America/Toronto': 'CA',
+        'America/Vancouver': 'CA',
+        'America/Montreal': 'CA',
+        'America/Edmonton': 'CA',
+        'America/Winnipeg': 'CA',
+        'America/Halifax': 'CA',
+        'America/Mexico_City': 'MX',
+        'America/Cancun': 'MX',
+        'America/Monterrey': 'MX',
+        'America/Tijuana': 'MX',
+        'America/Sao_Paulo': 'BR',
+        'America/Fortaleza': 'BR',
+        'America/Manaus': 'BR',
+        'America/Recife': 'BR',
+        'Australia/Sydney': 'AU',
+        'Australia/Melbourne': 'AU',
+        'Australia/Brisbane': 'AU',
+        'Australia/Perth': 'AU',
+        'Australia/Adelaide': 'AU'
+      };
+
+      function isSupportedCountryCode(code) {
+        const upper = String(code || '').trim().toUpperCase();
+        return SUPPORTED_COUNTRIES.some((c) => c.code === upper) ? upper : '';
+      }
+
+      function detectSuggestedCountryCode() {
+        try {
+          const locales = Array.isArray(navigator.languages) && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || ''];
+          for (const loc of locales) {
+            const parts = String(loc || '').split(/[-_]/);
+            for (let i = 1; i < parts.length; i++) {
+              const candidate = isSupportedCountryCode(parts[i]);
+              if (candidate) return candidate;
+            }
+          }
+          if (typeof Intl !== 'undefined' && typeof Intl.DateTimeFormat === 'function') {
+            const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+            const tzCountry = isSupportedCountryCode(TIMEZONE_COUNTRY_MAP[tz]);
+            if (tzCountry) return tzCountry;
+          }
+        } catch (_) {}
+        return '';
+      }
+
+      async function detectSuggestedCountryByIp(timeoutMs = 1500) {
+        const fallback = detectSuggestedCountryCode();
+        if (typeof fetch !== 'function' || typeof navigator !== 'undefined' && navigator.onLine === false) {
+          return fallback;
+        }
+
+        const endpoints = [
+          { url: 'https://api.country.is/', extract: (d) => d && d.country },
+          { url: 'https://ipwho.is/', extract: (d) => d && d.success !== false ? d.country_code : '' },
+          { url: 'https://get.geojs.io/v1/ip/country.json', extract: (d) => d && d.country },
+          { url: 'https://ipapi.co/json/', extract: (d) => d && d.country_code }
+        ];
+
+        const controllers = [];
+        const timer = setTimeout(() => {
+          controllers.forEach((c) => { try { c.abort(); } catch (_) {} });
+        }, timeoutMs);
+
+        try {
+          const lookups = endpoints.map(async (ep) => {
+            const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+            if (ctrl) controllers.push(ctrl);
+            const res = await fetch(ep.url, {
+              cache: 'no-store',
+              signal: ctrl ? ctrl.signal : undefined
+            });
+            if (!res.ok) throw new Error('IP lookup status ' + res.status);
+            const data = await res.json();
+            const code = isSupportedCountryCode(ep.extract(data));
+            if (!code) throw new Error('Unsupported or empty IP country');
+            return code;
+          });
+          const detected = await Promise.any(lookups);
+          controllers.forEach((c) => { try { c.abort(); } catch (_) {} });
+          return detected || fallback;
+        } catch (_) {
+          return fallback;
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+
+      function detectSuggestedLanguageCode() {
+        try {
+          const candidates = [];
+          if (Array.isArray(navigator.languages)) candidates.push(...navigator.languages);
+          if (navigator.language) candidates.push(navigator.language);
+          if (typeof Intl !== 'undefined' && typeof Intl.DateTimeFormat === 'function') {
+            const intlLoc = Intl.DateTimeFormat().resolvedOptions().locale;
+            if (intlLoc) candidates.push(intlLoc);
+          }
+          for (const loc of candidates) {
+            const base = String(loc || '').split(/[-_]/)[0].trim().toLowerCase();
+            if (base && SUPPORTED_LANGUAGES.some((l) => l.code === base)) {
+              return base;
+            }
+          }
+        } catch (_) {}
+        return 'en';
       }
 
       function getQuickPresetShops(limit) {
@@ -3121,12 +3570,24 @@
 
       const SUPPORTED_LANGUAGES = [
         { code: 'en', label: 'English' },
-        { code: 'nl', label: 'Nederlands' },
+        { code: 'zh', label: '中文' },
         { code: 'es', label: 'Español' },
-        { code: 'fr', label: 'Français' }
+        { code: 'hi', label: 'हिन्दी' },
+        { code: 'ar', label: 'العربية' },
+        { code: 'pt', label: 'Português' },
+        { code: 'bn', label: 'বাংলা' },
+        { code: 'ru', label: 'Русский' },
+        { code: 'ja', label: '日本語' },
+        { code: 'de', label: 'Deutsch' },
+        { code: 'fr', label: 'Français' },
+        { code: 'nl', label: 'Nederlands' },
+        { code: 'it', label: 'Italiano' },
+        { code: 'pl', label: 'Polski' },
+        { code: 'tr', label: 'Türkçe' },
+        { code: 'ko', label: '한국어' }
       ];
 
-      // Offline fallback mirror of lang/*.json files (fetched dynamically over HTTP when available)
+      // Offline fallback mirror of lang/*.json files (all 16 languages fetched dynamically over HTTP)
       const BUILTIN_TRANSLATIONS = {
         en: {
           app: { name: 'Listed', addShop: 'Shop', addShopTitle: 'Add a new shop', settings: 'Settings', scrollLeft: 'Scroll shops left', scrollRight: 'Scroll shops right', sponsored: 'Sponsored' },
@@ -3137,13 +3598,15 @@
           shopMenu: { rename: 'Edit / Rename shop', moveLeft: 'Move tab left', moveRight: 'Move tab right', print: 'Print list', clearCompleted: 'Clear completed items', clearAll: 'Clear entire list', deleteShop: 'Delete shop' },
           itemMenu: { edit: 'Edit details & note', color: 'Text color', addFavorite: 'Add to favorites', removeFavorite: 'Remove from favorites', duplicate: 'Duplicate item', moveToShop: 'Move to shop', delete: 'Delete item' },
           colors: { title: 'Text color', default: 'Default', red: 'Red', orange: 'Orange', yellow: 'Yellow', green: 'Green', blue: 'Blue', purple: 'Purple', pink: 'Pink' },
+          cardColors: { default: 'Default', yellow: 'Yellow', blue: 'Blue', green: 'Green', red: 'Red', orange: 'Orange', purple: 'Purple', pink: 'Pink', teal: 'Teal', dark: 'Dark' },
+          shopGroups: { Supermarket: 'Supermarket', 'Food & Coffee': 'Food & Coffee', 'Beauty & Pharmacy': 'Beauty & Pharmacy', 'Home & DIY': 'Home & DIY', Electronics: 'Electronics', 'Fashion & Sport': 'Fashion & Sport', 'Discount & Variety': 'Discount & Variety', Other: 'Other' },
           categories: { Fruit: 'Fruit', Vegetables: 'Vegetables', Dairy: 'Dairy', Meat: 'Meat', Fish: 'Fish', Bakery: 'Bakery', Drinks: 'Drinks', 'Frozen food': 'Frozen food', Snacks: 'Snacks', Household: 'Household', 'Personal care': 'Personal care', Cleaning: 'Cleaning', 'Pet food': 'Pet food', Other: 'Other' },
-          modals: { cancel: 'Cancel', save: 'Save', saveChanges: 'Save Changes', done: 'Done', confirm: 'Confirm', addShopTitle: 'Add Shop', shopNameLabel: 'Shop name', shopNamePlaceholder: 'e.g. Aldi, Colruyt, Local Bakery…', customerCardLabel: 'Customer card number', customerCardPlaceholder: 'Card, barcode, or QR value', customerCardHint: 'Stored per shop for quick access and barcode/QR display.', customerCardTitle: '{shop} Customer Card', customerCardFormat: 'Detected type: {format}', copyCardNumber: 'Copy number', editCard: 'Edit', scanCard: 'Scan QR / Barcode', cardTypeDetected: 'Detected: {type}', switchToQr: 'Show as QR', switchToBarcode: 'Show as Barcode', quickPresets: 'Quick presets', createShop: 'Add Shop', iconMatched: 'Icon matched automatically ({file}).', iconTextFallback: 'Will display as a clean text shop tab.', iconDefaultHint: 'Icons are detected automatically for supported supermarkets, or displayed cleanly as text.', renameShopTitle: 'Edit Shop', editProductTitle: 'Edit Product', productNameLabel: 'Product name', quantityLabel: 'Quantity', optional: 'Optional', unitLabel: 'Unit', categoryLabel: 'Group / Category', noteLabel: 'Note', notePlaceholder: 'Brand preference, ripeness, aisle…', textColorLabel: 'Text color', clearCompletedTitle: 'Clear completed items?', clearCompletedMsg: 'Remove {count} completed items from {shop}?', clearCompletedBtn: 'Clear Completed', clearListTitle: 'Clear entire list?', clearListMsg: 'Remove all {count} items from {shop}? This cannot be undone.', clearListBtn: 'Clear List', deleteShopTitle: 'Delete "{shop}"?', deleteShopMsg: 'Delete this shop and its {count} items? Other shops will not be affected.', deleteShopBtn: 'Delete Shop', importReplaceTitle: 'Replace existing lists?', importReplaceMsg: 'Importing will overwrite your current shops and items with {shops} shops and {items} items.', importReplaceBtn: 'Import & Replace', pasteJsonTitle: 'Import JSON', pasteJsonLabel: 'Paste exported JSON data', validateImport: 'Validate & Import', resetTitle: 'Reset all data?', resetMsg: 'This will permanently erase all your shops, lists, favorites, and custom settings and restore defaults.', resetBtn: 'Reset Everything' },
+          modals: { cancel: 'Cancel', save: 'Save', saveChanges: 'Save Changes', done: 'Done', confirm: 'Confirm', addShopTitle: 'Add Shop', shopNameLabel: 'Shop name', shopNamePlaceholder: 'e.g. Aldi, Carrefour, Starbucks…', shopGroupLabel: 'Store group', cardColorLabel: 'Card color', customerCardLabel: 'Customer card number', customerCardPlaceholder: 'Card, barcode, or QR value', customerCardHint: 'Stored per shop for quick access and barcode/QR display.', customerCardTitle: '{shop} Customer Card', customerCardFormat: 'Detected type: {format}', copyCardNumber: 'Copy number', editCard: 'Edit', scanCard: 'Scan QR / Barcode', cardTypeDetected: 'Detected: {type}', switchToQr: 'Show as QR', switchToBarcode: 'Show as Barcode', quickPresets: 'Quick presets', createShop: 'Add Shop', iconMatched: 'Icon matched automatically ({file}).', iconTextFallback: 'Will display as a clean text shop tab.', iconDefaultHint: 'Icons are detected automatically for supported stores, or displayed cleanly as text.', renameShopTitle: 'Edit Shop', editProductTitle: 'Edit Product', productNameLabel: 'Product name', quantityLabel: 'Quantity', optional: 'Optional', unitLabel: 'Unit', categoryLabel: 'Group / Category', noteLabel: 'Note', notePlaceholder: 'Brand preference, ripeness, aisle…', textColorLabel: 'Text color', clearCompletedTitle: 'Clear completed items?', clearCompletedMsg: 'Remove {count} completed items from {shop}?', clearCompletedBtn: 'Clear Completed', clearListTitle: 'Clear entire list?', clearListMsg: 'Remove all {count} items from {shop}? This cannot be undone.', clearListBtn: 'Clear List', deleteShopTitle: 'Delete "{shop}"?', deleteShopMsg: 'Delete this shop and its {count} items? Other shops will not be affected.', deleteShopBtn: 'Delete Shop', importReplaceTitle: 'Replace existing lists?', importReplaceMsg: 'Importing will overwrite your current shops and items with {shops} shops and {items} items.', importReplaceBtn: 'Import & Replace', pasteJsonTitle: 'Import JSON', pasteJsonLabel: 'Paste exported JSON data', validateImport: 'Validate & Import', resetTitle: 'Reset all data?', resetMsg: 'This will permanently erase all your shops, lists, favorites, and custom settings and restore defaults.', resetBtn: 'Reset Everything', welcomeCountryTitle: 'Welcome to Listed', welcomeCountryDesc: 'Choose your country so quick-add shows popular stores in your region. You can still add any store manually or change this anytime in Settings.', countrySkip: 'Global / Skip', countryContinue: 'Continue' },
           scanner: { title: 'Scan QR or Barcode', hint: 'Point your camera at a customer card QR code or barcode', uploadBtn: 'Scan from image', switchCamera: 'Switch camera', torch: 'Flashlight', cancel: 'Cancel', noCamera: 'Camera access unavailable. You can upload a card photo or screenshot instead.', notFound: 'No QR code or barcode detected in that image.', starting: 'Starting camera…', scanned: 'Scanned {type}' },
           share: { listTitle: 'Share {shop} List', appTitle: 'Share Listed', appMessage: 'Check out Listed — a fast, offline-first shopping list app with multi-shop tabs and loyalty cards: {url}', includeCompleted: 'Include completed items', emptyHint: 'This list is currently empty.', nativeShare: 'Share via device…', copyList: 'Copy list', copyLink: 'Copy text', whatsapp: 'WhatsApp', telegram: 'Telegram', email: 'Email', sms: 'SMS' },
-          footer: { rateApp: 'Rate this App', shareApp: 'Share App', follow: 'Follow:' },
-          settings: { title: 'Settings', appearance: 'Appearance', themeLight: 'Light', themeDark: 'Dark', themeSystem: 'System', language: 'Language', languageDesc: 'Choose interface language', country: 'Country', countryDesc: 'Filter quick store presets by region', countryAll: 'All countries (global popular)', preferences: 'Preferences', showCompleted: 'Show completed products', showCompletedDesc: 'Keep checked-off items visible in lists', autocomplete: 'Product autocomplete', autocompleteDesc: 'Suggest matching products as you type', soundEffects: 'Sound effects', soundEffectsDesc: 'Subtle chime when checking off items', defaultSort: 'Default sorting', defaultSortDesc: 'Order applied on startup', customSuggestions: 'Custom Suggestions ({count})', remove: 'Remove', dataManagement: 'Data Management', exportJson: 'Export lists', importJson: 'Import lists', copyJson: 'Copy List', pasteJson: 'Paste List', resetData: 'Reset app data', shortcuts: 'Keyboard Shortcuts', shortcutFocus: 'Focus product input', shortcutNav: 'Navigate suggestions', shortcutSelect: 'Select suggestion / Add', shortcutClose: 'Close menus / Clear focus' },
-          toasts: { undo: 'Undo', customTag: 'Custom', createdShop: 'Created "{name}"', renamedShop: 'Updated "{name}"', copiedCard: 'Copied card number to clipboard', deletedShop: 'Deleted "{name}"', needOneShop: 'You need at least one shop.', cannotDeleteLastShop: 'You cannot delete your only remaining shop.', removedItem: 'Removed "{name}"', restoredItem: 'Restored "{name}"', duplicatedItem: 'Duplicated "{name}"', movedItem: 'Moved "{name}" to {shop}', updatedItem: 'Updated "{name}"', addedFavorite: 'Added "{name}" to favorites', removedFavorite: 'Removed "{name}" from favorites', clearedCompleted: 'Cleared {count} completed items', clearedList: 'Cleared all items from {shop}', noCompleted: 'No completed items to clear.', alreadyEmpty: 'This list is already empty.', exportedJson: 'Exported shopping lists as JSON', copiedJson: 'Copied JSON backup to clipboard', importedLists: 'Imported {count} shopping lists', copiedList: 'Copied "{shop}" list to clipboard', copiedAppShare: 'Copied share message to clipboard', resetDone: 'Application data reset to defaults', switchCustomReorder: 'Switch to Custom order to drag & reorder', removedCustomSuggestion: 'Removed "{name}" from custom suggestions' }
+          footer: { follow: 'Follow:' },
+          settings: { title: 'Settings', appearance: 'Appearance', themeLight: 'Light', themeDark: 'Dark', themeSystem: 'System', language: 'Language', languageDesc: 'Choose interface language', country: 'Country', countryDesc: 'Filter quick store presets by region', countryAll: 'All countries (global popular)', preferences: 'Preferences', showCompleted: 'Show completed products', showCompletedDesc: 'Keep checked-off items visible in lists', autocomplete: 'Product autocomplete', autocompleteDesc: 'Suggest matching products as you type', soundEffects: 'Sound effects', soundEffectsDesc: 'Subtle chime when checking off items', defaultSort: 'Default sorting', defaultSortDesc: 'Order applied on startup', customSuggestions: 'Custom Suggestions ({count})', remove: 'Remove', dataManagement: 'Data Management', exportJson: 'Save backup', importJson: 'Import backup', copyJson: 'Copy List', pasteJson: 'Paste List', resetData: 'Reset app data', shortcuts: 'Keyboard Shortcuts', shortcutFocus: 'Focus product input', shortcutNav: 'Navigate suggestions', shortcutSelect: 'Select suggestion / Add', shortcutClose: 'Close menus / Clear focus' },
+          toasts: { undo: 'Undo', customTag: 'Custom', createdShop: 'Created "{name}"', renamedShop: 'Updated "{name}"', copiedCard: 'Copied card number to clipboard', deletedShop: 'Deleted "{name}"', needOneShop: 'You need at least one shop.', cannotDeleteLastShop: 'You cannot delete your only remaining shop.', removedItem: 'Removed "{name}"', restoredItem: 'Restored "{name}"', duplicatedItem: 'Duplicated "{name}"', movedItem: 'Moved "{name}" to {shop}', updatedItem: 'Updated "{name}"', addedFavorite: 'Added "{name}" to favorites', removedFavorite: 'Removed "{name}" from favorites', clearedCompleted: 'Cleared {count} completed items', clearedList: 'Cleared all items from {shop}', noCompleted: 'No completed items to clear.', alreadyEmpty: 'This list is already empty.', exportedJson: 'Saved backup file', copiedJson: 'Copied JSON backup to clipboard', importedLists: 'Imported {count} shopping lists', copiedList: 'Copied "{shop}" list to clipboard', copiedAppShare: 'Copied share message to clipboard', resetDone: 'Application data reset to defaults', switchCustomReorder: 'Switch to Custom order to drag & reorder', removedCustomSuggestion: 'Removed "{name}" from custom suggestions' }
         },
         nl: {
           app: { name: 'Listed', addShop: 'Winkel', addShopTitle: 'Nieuwe winkel toevoegen', settings: 'Instellingen', scrollLeft: 'Winkels naar links scrollen', scrollRight: 'Winkels naar rechts scrollen', sponsored: 'Gesponsord' },
@@ -3154,13 +3617,15 @@
           shopMenu: { rename: 'Winkel bewerken', moveLeft: 'Tab naar links', moveRight: 'Tab naar rechts', print: 'Lijst afdrukken', clearCompleted: 'Afgevinkte items wissen', clearAll: 'Hele lijst wissen', deleteShop: 'Winkel verwijderen' },
           itemMenu: { edit: 'Details & notitie bewerken', color: 'Tekstkleur', addFavorite: 'Aan favorieten toevoegen', removeFavorite: 'Uit favorieten verwijderen', duplicate: 'Item dupliceren', moveToShop: 'Verplaats naar winkel', delete: 'Item verwijderen' },
           colors: { title: 'Tekstkleur', default: 'Standaard', red: 'Rood', orange: 'Oranje', yellow: 'Geel', green: 'Groen', blue: 'Blauw', purple: 'Paars', pink: 'Roze' },
+          cardColors: { default: 'Standaard', yellow: 'Geel', blue: 'Blauw', green: 'Groen', red: 'Rood', orange: 'Oranje', purple: 'Paars', pink: 'Roze', teal: 'Zeegroen', dark: 'Donker' },
+          shopGroups: { Supermarket: 'Supermarkt', 'Food & Coffee': 'Eten & Koffie', 'Beauty & Pharmacy': 'Beauty & Drogist', 'Home & DIY': 'Wonen & Klussen', Electronics: 'Elektronica', 'Fashion & Sport': 'Mode & Sport', 'Discount & Variety': 'Voordeel & Huishouden', Other: 'Overig' },
           categories: { Fruit: 'Fruit', Vegetables: 'Groenten', Dairy: 'Zuivel', Meat: 'Vlees', Fish: 'Vis', Bakery: 'Bakkerij', Drinks: 'Dranken', 'Frozen food': 'Diepvries', Snacks: 'Snacks', Household: 'Huishouden', 'Personal care': 'Verzorging', Cleaning: 'Schoonmaak', 'Pet food': 'Dierenvoeding', Other: 'Overig' },
-          modals: { cancel: 'Annuleren', save: 'Opslaan', saveChanges: 'Wijzigingen opslaan', done: 'Klaar', confirm: 'Bevestigen', addShopTitle: 'Winkel toevoegen', shopNameLabel: 'Winkelnaam', shopNamePlaceholder: 'bijv. Aldi, Colruyt, Bakker…', customerCardLabel: 'Klantenkaartnummer', customerCardPlaceholder: 'Kaart-, barcode- of QR-nummer', customerCardHint: 'Wordt per winkel bewaard voor snelle weergave en barcode/QR-weergave.', customerCardTitle: '{shop} Klantenkaart', customerCardFormat: 'Gedetecteerd type: {format}', copyCardNumber: 'Nummer kopiëren', editCard: 'Bewerken', scanCard: 'QR / Barcode scannen', cardTypeDetected: 'Gedetecteerd: {type}', switchToQr: 'Toon als QR', switchToBarcode: 'Toon als Barcode', quickPresets: 'Snelle keuzes', createShop: 'Winkel toevoegen', iconMatched: 'Icoon automatisch gekoppeld ({file}).', iconTextFallback: 'Wordt weergegeven als teksttabblad.', iconDefaultHint: 'Iconen worden automatisch herkend voor ondersteunde supermarkten.', renameShopTitle: 'Winkel bewerken', editProductTitle: 'Product bewerken', productNameLabel: 'Productnaam', quantityLabel: 'Aantal', optional: 'Optioneel', unitLabel: 'Eenheid', categoryLabel: 'Groep / Categorie', noteLabel: 'Notitie', notePlaceholder: 'Merkvoorkeur, rijpheid, gangpad…', textColorLabel: 'Tekstkleur', clearCompletedTitle: 'Afgevinkte items wissen?', clearCompletedMsg: '{count} afgevinkte items uit {shop} verwijderen?', clearCompletedBtn: 'Wis afgevinkt', clearListTitle: 'Hele lijst wissen?', clearListMsg: 'Alle {count} items uit {shop} verwijderen? Dit kan niet ongedaan worden gemaakt.', clearListBtn: 'Lijst wissen', deleteShopTitle: '"{shop}" verwijderen?', deleteShopMsg: 'Deze winkel en {count} items verwijderen? Andere winkels blijven behouden.', deleteShopBtn: 'Winkel verwijderen', importReplaceTitle: 'Bestaande lijsten vervangen?', importReplaceMsg: 'Importeren overschrijft je huidige lijsten met {shops} winkels en {items} items.', importReplaceBtn: 'Importeren & vervangen', pasteJsonTitle: 'JSON importeren', pasteJsonLabel: 'Plak geëxporteerde JSON-gegevens', validateImport: 'Valideren & importeren', resetTitle: 'Alle gegevens resetten?', resetMsg: 'Dit wist permanent alle winkels, lijsten, favorieten en instellingen.', resetBtn: 'Alles resetten' },
+          modals: { cancel: 'Annuleren', save: 'Opslaan', saveChanges: 'Wijzigingen opslaan', done: 'Klaar', confirm: 'Bevestigen', addShopTitle: 'Winkel toevoegen', shopNameLabel: 'Winkelnaam', shopNamePlaceholder: 'bijv. Aldi, Colruyt, Bakker…', shopGroupLabel: 'Winkelgroep', cardColorLabel: 'Kaartkleur', customerCardLabel: 'Klantenkaartnummer', customerCardPlaceholder: 'Kaart-, barcode- of QR-nummer', customerCardHint: 'Wordt per winkel bewaard voor snelle weergave en barcode/QR-weergave.', customerCardTitle: '{shop} Klantenkaart', customerCardFormat: 'Gedetecteerd type: {format}', copyCardNumber: 'Nummer kopiëren', editCard: 'Bewerken', scanCard: 'QR / Barcode scannen', cardTypeDetected: 'Gedetecteerd: {type}', switchToQr: 'Toon als QR', switchToBarcode: 'Toon als Barcode', quickPresets: 'Snelle keuzes', createShop: 'Winkel toevoegen', iconMatched: 'Icoon automatisch gekoppeld ({file}).', iconTextFallback: 'Wordt weergegeven als teksttabblad.', iconDefaultHint: 'Iconen worden automatisch herkend voor ondersteunde winkels.', renameShopTitle: 'Winkel bewerken', editProductTitle: 'Product bewerken', productNameLabel: 'Productnaam', quantityLabel: 'Aantal', optional: 'Optioneel', unitLabel: 'Eenheid', categoryLabel: 'Groep / Categorie', noteLabel: 'Notitie', notePlaceholder: 'Merkvoorkeur, rijpheid, gangpad…', textColorLabel: 'Tekstkleur', clearCompletedTitle: 'Afgevinkte items wissen?', clearCompletedMsg: '{count} afgevinkte items uit {shop} verwijderen?', clearCompletedBtn: 'Wis afgevinkt', clearListTitle: 'Hele lijst wissen?', clearListMsg: 'Alle {count} items uit {shop} verwijderen? Dit kan niet ongedaan worden gemaakt.', clearListBtn: 'Lijst wissen', deleteShopTitle: '"{shop}" verwijderen?', deleteShopMsg: 'Deze winkel en {count} items verwijderen? Andere winkels blijven behouden.', deleteShopBtn: 'Winkel verwijderen', importReplaceTitle: 'Bestaande lijsten vervangen?', importReplaceMsg: 'Importeren overschrijft je huidige lijsten met {shops} winkels en {items} items.', importReplaceBtn: 'Importeren & vervangen', pasteJsonTitle: 'JSON importeren', pasteJsonLabel: 'Plak geëxporteerde JSON-gegevens', validateImport: 'Valideren & importeren', resetTitle: 'Alle gegevens resetten?', resetMsg: 'Dit wist permanent alle winkels, lijsten, favorieten en instellingen.', resetBtn: 'Alles resetten', welcomeCountryTitle: 'Welkom bij Listed', welcomeCountryDesc: 'Kies je land zodat snel toevoegen populaire winkels uit jouw regio toont. Je kunt elke winkel ook handmatig toevoegen of dit aanpassen bij Instellingen.', countrySkip: 'Wereldwijd / Overslaan', countryContinue: 'Doorgaan' },
           scanner: { title: 'QR of Barcode scannen', hint: 'Richt je camera op een QR-code of barcode van je klantenkaart', uploadBtn: 'Scannen vanaf afbeelding', switchCamera: 'Camera wisselen', torch: 'Zaklamp', cancel: 'Annuleren', noCamera: 'Camera niet beschikbaar. Upload een foto of screenshot van de kaart.', notFound: 'Geen QR-code of barcode gevonden in deze afbeelding.', starting: 'Camera starten…', scanned: '{type} gescand' },
           share: { listTitle: '{shop}-lijst delen', appTitle: 'Listed delen', appMessage: 'Probeer Listed — een snelle boodschappenlijst-app met aparte winkeltabs en klantenkaarten: {url}', includeCompleted: 'Afgevinkte items meenemen', emptyHint: 'Deze lijst is momenteel leeg.', nativeShare: 'Delen via apparaat…', copyList: 'Lijst kopiëren', copyLink: 'Tekst kopiëren', whatsapp: 'WhatsApp', telegram: 'Telegram', email: 'E-mail', sms: 'SMS' },
-          footer: { rateApp: 'App beoordelen', shareApp: 'App delen', follow: 'Volg:' },
-          settings: { title: 'Instellingen', appearance: 'Weergave', themeLight: 'Licht', themeDark: 'Donker', themeSystem: 'Systeem', language: 'Taal', languageDesc: 'Kies de taal van de interface', country: 'Land', countryDesc: 'Filter snelle winkelkeuzes op regio', countryAll: 'Alle landen (wereldwijd populair)', preferences: 'Voorkeuren', showCompleted: 'Afgevinkte producten tonen', showCompletedDesc: 'Houd afgevinkte items zichtbaar in lijsten', autocomplete: 'Automatisch aanvullen', autocompleteDesc: 'Stel producten voor tijdens het typen', soundEffects: 'Geluidseffecten', soundEffectsDesc: 'Subtiel geluid bij afvinken', defaultSort: 'Standaardsortering', defaultSortDesc: 'Volgorde bij opstarten', customSuggestions: 'Eigen suggesties ({count})', remove: 'Verwijder', dataManagement: 'Gegevensbeheer', exportJson: 'Lijsten exporteren', importJson: 'Lijsten importeren', copyJson: 'Lijst kopiëren', pasteJson: 'Lijst plakken', resetData: 'App-gegevens resetten', shortcuts: 'Sneltoetsen', shortcutFocus: 'Focus op productinvoer', shortcutNav: 'Navigeer door suggesties', shortcutSelect: 'Suggestie kiezen / Toevoegen', shortcutClose: 'Menu\'s sluiten / Focus wissen' },
-          toasts: { undo: 'Ongedaan maken', customTag: 'Aangepast', createdShop: '"{name}" aangemaakt', renamedShop: '"{name}" bijgewerkt', copiedCard: 'Kaartnummer gekopieerd naar klembord', deletedShop: '"{name}" verwijderd', needOneShop: 'Je hebt minimaal één winkel nodig.', cannotDeleteLastShop: 'Je kunt je enige winkel niet verwijderen.', removedItem: '"{name}" verwijderd', restoredItem: '"{name}" hersteld', duplicatedItem: '"{name}" gedupliceerd', movedItem: '"{name}" verplaatst naar {shop}', updatedItem: '"{name}" bijgewerkt', addedFavorite: '"{name}" toegevoegd aan favorieten', removedFavorite: '"{name}" verwijderd uit favorieten', clearedCompleted: '{count} afgevinkte items gewist', clearedList: 'Alle items uit {shop} gewist', noCompleted: 'Geen afgevinkte items om te wissen.', alreadyEmpty: 'Deze lijst is al leeg.', exportedJson: 'Boodschappenlijsten geëxporteerd als JSON', copiedJson: 'JSON-back-up gekopieerd naar klembord', importedLists: '{count} boodschappenlijsten geïmporteerd', copiedList: '"{shop}"-lijst gekopieerd naar klembord', copiedAppShare: 'Deelbericht gekopieerd naar klembord', resetDone: 'Gegevens hersteld naar standaardwaarden', switchCustomReorder: 'Schakel naar Eigen volgorde om te slepen', removedCustomSuggestion: '"{name}" verwijderd uit suggesties' }
+          footer: { follow: 'Volg:' },
+          settings: { title: 'Instellingen', appearance: 'Weergave', themeLight: 'Licht', themeDark: 'Donker', themeSystem: 'Systeem', language: 'Taal', languageDesc: 'Kies de taal van de interface', country: 'Land', countryDesc: 'Filter snelle winkelkeuzes op regio', countryAll: 'Alle landen (wereldwijd populair)', preferences: 'Voorkeuren', showCompleted: 'Afgevinkte producten tonen', showCompletedDesc: 'Houd afgevinkte items zichtbaar in lijsten', autocomplete: 'Automatisch aanvullen', autocompleteDesc: 'Stel producten voor tijdens het typen', soundEffects: 'Geluidseffecten', soundEffectsDesc: 'Subtiel geluid bij afvinken', defaultSort: 'Standaardsortering', defaultSortDesc: 'Volgorde bij opstarten', customSuggestions: 'Eigen suggesties ({count})', remove: 'Verwijder', dataManagement: 'Gegevensbeheer', exportJson: 'Back-up opslaan', importJson: 'Back-up importeren', copyJson: 'Lijst kopiëren', pasteJson: 'Lijst plakken', resetData: 'App-gegevens resetten', shortcuts: 'Sneltoetsen', shortcutFocus: 'Focus op productinvoer', shortcutNav: 'Navigeer door suggesties', shortcutSelect: 'Suggestie kiezen / Toevoegen', shortcutClose: 'Menu\'s sluiten / Focus wissen' },
+          toasts: { undo: 'Ongedaan maken', customTag: 'Aangepast', createdShop: '"{name}" aangemaakt', renamedShop: '"{name}" bijgewerkt', copiedCard: 'Kaartnummer gekopieerd naar klembord', deletedShop: '"{name}" verwijderd', needOneShop: 'Je hebt minimaal één winkel nodig.', cannotDeleteLastShop: 'Je kunt je enige winkel niet verwijderen.', removedItem: '"{name}" verwijderd', restoredItem: '"{name}" hersteld', duplicatedItem: '"{name}" gedupliceerd', movedItem: '"{name}" verplaatst naar {shop}', updatedItem: '"{name}" bijgewerkt', addedFavorite: '"{name}" toegevoegd aan favorieten', removedFavorite: '"{name}" verwijderd uit favorieten', clearedCompleted: '{count} afgevinkte items gewist', clearedList: 'Alle items uit {shop} gewist', noCompleted: 'Geen afgevinkte items om te wissen.', alreadyEmpty: 'Deze lijst is al leeg.', exportedJson: 'Back-upbestand opgeslagen', copiedJson: 'JSON-back-up gekopieerd naar klembord', importedLists: '{count} boodschappenlijsten geïmporteerd', copiedList: '"{shop}"-lijst gekopieerd naar klembord', copiedAppShare: 'Deelbericht gekopieerd naar klembord', resetDone: 'Gegevens hersteld naar standaardwaarden', switchCustomReorder: 'Schakel naar Eigen volgorde om te slepen', removedCustomSuggestion: '"{name}" verwijderd uit suggesties' }
         },
         es: {
           app: { name: 'Listed', addShop: 'Tienda', addShopTitle: 'Añadir nueva tienda', settings: 'Ajustes', scrollLeft: 'Desplazar tiendas a la izquierda', scrollRight: 'Desplazar tiendas a la derecha', sponsored: 'Patrocinado' },
@@ -3171,13 +3636,15 @@
           shopMenu: { rename: 'Editar tienda', moveLeft: 'Mover pestaña a la izquierda', moveRight: 'Mover pestaña a la derecha', print: 'Imprimir lista', clearCompleted: 'Borrar completados', clearAll: 'Vaciar toda la lista', deleteShop: 'Eliminar tienda' },
           itemMenu: { edit: 'Editar detalles y nota', color: 'Color del texto', addFavorite: 'Añadir a favoritos', removeFavorite: 'Quitar de favoritos', duplicate: 'Duplicar producto', moveToShop: 'Mover a tienda', delete: 'Eliminar producto' },
           colors: { title: 'Color del texto', default: 'Predeterminado', red: 'Rojo', orange: 'Naranja', yellow: 'Amarillo', green: 'Verde', blue: 'Azul', purple: 'Morado', pink: 'Rosa' },
+          cardColors: { default: 'Predeterminado', yellow: 'Amarillo', blue: 'Azul', green: 'Verde', red: 'Rojo', orange: 'Naranja', purple: 'Morado', pink: 'Rosa', teal: 'Turquesa', dark: 'Oscuro' },
+          shopGroups: { Supermarket: 'Supermercado', 'Food & Coffee': 'Comida y Café', 'Beauty & Pharmacy': 'Belleza y Farmacia', 'Home & DIY': 'Hogar y Bricolaje', Electronics: 'Electrónica', 'Fashion & Sport': 'Moda y Deporte', 'Discount & Variety': 'Descuento y Hogar', Other: 'Otros' },
           categories: { Fruit: 'Fruta', Vegetables: 'Verduras', Dairy: 'Lácteos', Meat: 'Carne', Fish: 'Pescado', Bakery: 'Panadería', Drinks: 'Bebidas', 'Frozen food': 'Congelados', Snacks: 'Aperitivos', Household: 'Hogar', 'Personal care': 'Cuidado personal', Cleaning: 'Limpieza', 'Pet food': 'Mascotas', Other: 'Otros' },
-          modals: { cancel: 'Cancelar', save: 'Guardar', saveChanges: 'Guardar cambios', done: 'Listo', confirm: 'Confirmar', addShopTitle: 'Añadir tienda', shopNameLabel: 'Nombre de la tienda', shopNamePlaceholder: 'ej. Aldi, Carrefour, Panadería…', customerCardLabel: 'Número de tarjeta de cliente', customerCardPlaceholder: 'Tarjeta, código de barras o QR', customerCardHint: 'Se guarda por tienda para acceso rápido y código de barras/QR.', customerCardTitle: 'Tarjeta de {shop}', customerCardFormat: 'Tipo detectado: {format}', copyCardNumber: 'Copiar número', editCard: 'Editar', scanCard: 'Escanear QR / Código', cardTypeDetected: 'Detectado: {type}', switchToQr: 'Ver como QR', switchToBarcode: 'Ver como código', quickPresets: 'Sugerencias rápidas', createShop: 'Añadir tienda', iconMatched: 'Icono asignado automáticamente ({file}).', iconTextFallback: 'Se mostrará como pestaña de texto.', iconDefaultHint: 'Los iconos se detectan automáticamente para supermercados compatibles.', renameShopTitle: 'Editar tienda', editProductTitle: 'Editar producto', productNameLabel: 'Nombre del producto', quantityLabel: 'Cantidad', optional: 'Opcional', unitLabel: 'Unidad', categoryLabel: 'Grupo / Categoría', noteLabel: 'Nota', notePlaceholder: 'Marca preferida, madurez, pasillo…', textColorLabel: 'Color del texto', clearCompletedTitle: '¿Borrar completados?', clearCompletedMsg: '¿Eliminar {count} productos completados de {shop}?', clearCompletedBtn: 'Borrar completados', clearListTitle: '¿Vaciar toda la lista?', clearListMsg: '¿Eliminar los {count} productos de {shop}? Esta acción no se puede deshacer.', clearListBtn: 'Vaciar lista', deleteShopTitle: '¿Eliminar "{shop}"?', deleteShopMsg: '¿Eliminar esta tienda y sus {count} productos? Las demás tiendas no se verán afectadas.', deleteShopBtn: 'Eliminar tienda', importReplaceTitle: '¿Reemplazar listas actuales?', importReplaceMsg: 'Importar sobrescribirá tus listas actuales con {shops} tiendas y {items} productos.', importReplaceBtn: 'Importar y reemplazar', pasteJsonTitle: 'Importar JSON', pasteJsonLabel: 'Pega los datos JSON exportados', validateImport: 'Validar e importar', resetTitle: '¿Restablecer todos los datos?', resetMsg: 'Se borrarán permanentemente todas tus tiendas, listas, favoritos y ajustes.', resetBtn: 'Restablecer todo' },
+          modals: { cancel: 'Cancelar', save: 'Guardar', saveChanges: 'Guardar cambios', done: 'Listo', confirm: 'Confirmar', addShopTitle: 'Añadir tienda', shopNameLabel: 'Nombre de la tienda', shopNamePlaceholder: 'ej. Aldi, Carrefour, Panadería…', shopGroupLabel: 'Grupo de tienda', cardColorLabel: 'Color de tarjeta', customerCardLabel: 'Número de tarjeta de cliente', customerCardPlaceholder: 'Tarjeta, código de barras o QR', customerCardHint: 'Se guarda por tienda para acceso rápido y código de barras/QR.', customerCardTitle: 'Tarjeta de {shop}', customerCardFormat: 'Tipo detectado: {format}', copyCardNumber: 'Copiar número', editCard: 'Editar', scanCard: 'Escanear QR / Código', cardTypeDetected: 'Detectado: {type}', switchToQr: 'Ver como QR', switchToBarcode: 'Ver como código', quickPresets: 'Sugerencias rápidas', createShop: 'Añadir tienda', iconMatched: 'Icono asignado automáticamente ({file}).', iconTextFallback: 'Se mostrará como pestaña de texto.', iconDefaultHint: 'Los iconos se detectan automáticamente para tiendas compatibles.', renameShopTitle: 'Editar tienda', editProductTitle: 'Editar producto', productNameLabel: 'Nombre del producto', quantityLabel: 'Cantidad', optional: 'Opcional', unitLabel: 'Unidad', categoryLabel: 'Grupo / Categoría', noteLabel: 'Nota', notePlaceholder: 'Marca preferida, madurez, pasillo…', textColorLabel: 'Color del texto', clearCompletedTitle: '¿Borrar completados?', clearCompletedMsg: '¿Eliminar {count} productos completados de {shop}?', clearCompletedBtn: 'Borrar completados', clearListTitle: '¿Vaciar toda la lista?', clearListMsg: '¿Eliminar los {count} productos de {shop}? Esta acción no se puede deshacer.', clearListBtn: 'Vaciar lista', deleteShopTitle: '¿Eliminar "{shop}"?', deleteShopMsg: '¿Eliminar esta tienda y sus {count} productos? Las demás tiendas no se verán afectadas.', deleteShopBtn: 'Eliminar tienda', importReplaceTitle: '¿Reemplazar listas actuales?', importReplaceMsg: 'Importar sobrescribirá tus listas actuales con {shops} tiendas y {items} productos.', importReplaceBtn: 'Importar y reemplazar', pasteJsonTitle: 'Importar JSON', pasteJsonLabel: 'Pega los datos JSON exportados', validateImport: 'Validar e importar', resetTitle: '¿Restablecer todos los datos?', resetMsg: 'Se borrarán permanentemente todas tus tiendas, listas, favoritos y ajustes.', resetBtn: 'Restablecer todo', welcomeCountryTitle: 'Bienvenido a Listed', welcomeCountryDesc: 'Elige tu país para mostrar las tiendas populares de tu región. Siempre podrás añadir cualquier tienda manualmente o cambiarlo en Ajustes.', countrySkip: 'Global / Omitir', countryContinue: 'Continuar' },
           scanner: { title: 'Escanear QR o Código de barras', hint: 'Apunta la cámara al código QR o de barras de tu tarjeta', uploadBtn: 'Escanear imagen', switchCamera: 'Cambiar cámara', torch: 'Linterna', cancel: 'Cancelar', noCamera: 'Cámara no disponible. Puedes subir una foto o captura de pantalla.', notFound: 'No se detectó ningún código QR o de barras en la imagen.', starting: 'Iniciando cámara…', scanned: '{type} escaneado' },
           share: { listTitle: 'Compartir lista de {shop}', appTitle: 'Compartir Listed', appMessage: 'Prueba Listed — una app rápida de lista de compras por tienda con tarjetas de fidelidad: {url}', includeCompleted: 'Incluir productos completados', emptyHint: 'Esta lista está vacía.', nativeShare: 'Compartir en dispositivo…', copyList: 'Copiar lista', copyLink: 'Copiar texto', whatsapp: 'WhatsApp', telegram: 'Telegram', email: 'Correo', sms: 'SMS' },
-          footer: { rateApp: 'Valorar app', shareApp: 'Compartir app', follow: 'Seguir:' },
-          settings: { title: 'Ajustes', appearance: 'Apariencia', themeLight: 'Claro', themeDark: 'Oscuro', themeSystem: 'Sistema', language: 'Idioma', languageDesc: 'Elige el idioma de la interfaz', country: 'País', countryDesc: 'Filtra las tiendas rápidas por región', countryAll: 'Todos los países (populares)', preferences: 'Preferencias', showCompleted: 'Mostrar productos completados', showCompletedDesc: 'Mantener visibles los productos marcados', autocomplete: 'Autocompletado de productos', autocompleteDesc: 'Sugerir productos mientras escribes', soundEffects: 'Efectos de sonido', soundEffectsDesc: 'Sonido sutil al marcar productos', defaultSort: 'Orden predeterminado', defaultSortDesc: 'Orden aplicado al iniciar', customSuggestions: 'Sugerencias personalizadas ({count})', remove: 'Quitar', dataManagement: 'Gestión de datos', exportJson: 'Exportar listas', importJson: 'Importar listas', copyJson: 'Copiar lista', pasteJson: 'Pegar lista', resetData: 'Restablecer datos de la app', shortcuts: 'Atajos de teclado', shortcutFocus: 'Enfocar entrada de producto', shortcutNav: 'Navegar sugerencias', shortcutSelect: 'Elegir sugerencia / Añadir', shortcutClose: 'Cerrar menús / Quitar foco' },
-          toasts: { undo: 'Deshacer', customTag: 'Personalizado', createdShop: '"{name}" creada', renamedShop: '"{name}" actualizada', copiedCard: 'Número de tarjeta copiado', deletedShop: '"{name}" eliminada', needOneShop: 'Necesitas al menos una tienda.', cannotDeleteLastShop: 'No puedes eliminar tu única tienda.', removedItem: '"{name}" eliminado', restoredItem: '"{name}" restaurado', duplicatedItem: '"{name}" duplicado', movedItem: '"{name}" movido a {shop}', updatedItem: '"{name}" actualizado', addedFavorite: '"{name}" añadido a favoritos', removedFavorite: '"{name}" quitado de favoritos', clearedCompleted: '{count} productos completados eliminados', clearedList: 'Lista de {shop} vaciada', noCompleted: 'No hay productos completados para borrar.', alreadyEmpty: 'Esta lista ya está vacía.', exportedJson: 'Listas exportadas como JSON', copiedJson: 'Copia JSON guardada en el portapapeles', importedLists: '{count} listas importadas', copiedList: 'Lista de "{shop}" copiada al portapapeles', copiedAppShare: 'Mensaje para compartir copiado', resetDone: 'Datos restablecidos a valores iniciales', switchCustomReorder: 'Cambia a Orden personalizado para reordenar', removedCustomSuggestion: '"{name}" quitado de sugerencias' }
+          footer: { follow: 'Seguir:' },
+          settings: { title: 'Ajustes', appearance: 'Apariencia', themeLight: 'Claro', themeDark: 'Oscuro', themeSystem: 'Sistema', language: 'Idioma', languageDesc: 'Elige el idioma de la interfaz', country: 'País', countryDesc: 'Filtra las tiendas rápidas por región', countryAll: 'Todos los países (populares)', preferences: 'Preferencias', showCompleted: 'Mostrar productos completados', showCompletedDesc: 'Mantener visibles los productos marcados', autocomplete: 'Autocompletado de productos', autocompleteDesc: 'Sugerir productos mientras escribes', soundEffects: 'Efectos de sonido', soundEffectsDesc: 'Sonido sutil al marcar productos', defaultSort: 'Orden predeterminado', defaultSortDesc: 'Orden aplicado al iniciar', customSuggestions: 'Sugerencias personalizadas ({count})', remove: 'Quitar', dataManagement: 'Gestión de datos', exportJson: 'Guardar copia', importJson: 'Importar copia', copyJson: 'Copiar lista', pasteJson: 'Pegar lista', resetData: 'Restablecer datos de la app', shortcuts: 'Atajos de teclado', shortcutFocus: 'Enfocar entrada de producto', shortcutNav: 'Navegar sugerencias', shortcutSelect: 'Elegir sugerencia / Añadir', shortcutClose: 'Cerrar menús / Quitar foco' },
+          toasts: { undo: 'Deshacer', customTag: 'Personalizado', createdShop: '"{name}" creada', renamedShop: '"{name}" actualizada', copiedCard: 'Número de tarjeta copiado', deletedShop: '"{name}" eliminada', needOneShop: 'Necesitas al menos una tienda.', cannotDeleteLastShop: 'No puedes eliminar tu única tienda.', removedItem: '"{name}" eliminado', restoredItem: '"{name}" restaurado', duplicatedItem: '"{name}" duplicado', movedItem: '"{name}" movido a {shop}', updatedItem: '"{name}" actualizado', addedFavorite: '"{name}" añadido a favoritos', removedFavorite: '"{name}" quitado de favoritos', clearedCompleted: '{count} productos completados eliminados', clearedList: 'Lista de {shop} vaciada', noCompleted: 'No hay productos completados para borrar.', alreadyEmpty: 'Esta lista ya está vacía.', exportedJson: 'Copia de seguridad guardada', copiedJson: 'Copia JSON guardada en el portapapeles', importedLists: '{count} listas importadas', copiedList: 'Lista de "{shop}" copiada al portapapeles', copiedAppShare: 'Mensaje para compartir copiado', resetDone: 'Datos restablecidos a valores iniciales', switchCustomReorder: 'Cambia a Orden personalizado para reordenar', removedCustomSuggestion: '"{name}" quitado de sugerencias' }
         },
         fr: {
           app: { name: 'Listed', addShop: 'Magasin', addShopTitle: 'Ajouter un magasin', settings: 'Paramètres', scrollLeft: 'Faire défiler les magasins à gauche', scrollRight: 'Faire défiler les magasins à droite', sponsored: 'Sponsorisé' },
@@ -3188,13 +3655,15 @@
           shopMenu: { rename: 'Modifier le magasin', moveLeft: 'Déplacer l\'onglet à gauche', moveRight: 'Déplacer l\'onglet à droite', print: 'Imprimer la liste', clearCompleted: 'Effacer les articles cochés', clearAll: 'Vider toute la liste', deleteShop: 'Supprimer le magasin' },
           itemMenu: { edit: 'Modifier détails et note', color: 'Couleur du texte', addFavorite: 'Ajouter aux favoris', removeFavorite: 'Retirer des favoris', duplicate: 'Dupliquer l\'article', moveToShop: 'Déplacer vers', delete: 'Supprimer l\'article' },
           colors: { title: 'Couleur du texte', default: 'Défaut', red: 'Rouge', orange: 'Orange', yellow: 'Jaune', green: 'Vert', blue: 'Bleu', purple: 'Violet', pink: 'Rose' },
+          cardColors: { default: 'Défaut', yellow: 'Jaune', blue: 'Bleu', green: 'Vert', red: 'Rouge', orange: 'Orange', purple: 'Violet', pink: 'Rose', teal: 'Turquoise', dark: 'Sombre' },
+          shopGroups: { Supermarket: 'Supermarché', 'Food & Coffee': 'Restauration & Café', 'Beauty & Pharmacy': 'Beauté & Pharmacie', 'Home & DIY': 'Maison & Bricolage', Electronics: 'Électronique', 'Fashion & Sport': 'Mode & Sport', 'Discount & Variety': 'Discount & Bazar', Other: 'Autre' },
           categories: { Fruit: 'Fruits', Vegetables: 'Légumes', Dairy: 'Produits laitiers', Meat: 'Viande', Fish: 'Poisson', Bakery: 'Boulangerie', Drinks: 'Boissons', 'Frozen food': 'Surgelés', Snacks: 'Snacks', Household: 'Maison', 'Personal care': 'Hygiène & soins', Cleaning: 'Entretien', 'Pet food': 'Animaux', Other: 'Autres' },
-          modals: { cancel: 'Annuler', save: 'Enregistrer', saveChanges: 'Enregistrer', done: 'Terminé', confirm: 'Confirmer', addShopTitle: 'Ajouter un magasin', shopNameLabel: 'Nom du magasin', shopNamePlaceholder: 'ex. Aldi, Carrefour, Boulangerie…', customerCardLabel: 'Numéro de carte fidélité', customerCardPlaceholder: 'Numéro de carte, code-barres ou QR', customerCardHint: 'Enregistré par magasin pour un accès rapide et code-barres/QR.', customerCardTitle: 'Carte {shop}', customerCardFormat: 'Type détecté : {format}', copyCardNumber: 'Copier le numéro', editCard: 'Modifier', scanCard: 'Scanner QR / Code-barres', cardTypeDetected: 'Détecté : {type}', switchToQr: 'Afficher en QR', switchToBarcode: 'Afficher en code-barres', quickPresets: 'Suggestions rapides', createShop: 'Ajouter un magasin', iconMatched: 'Icône détectée automatiquement ({file}).', iconTextFallback: 'S\'affichera comme onglet texte.', iconDefaultHint: 'Les icônes sont détectées automatiquement pour les enseignes connues.', renameShopTitle: 'Modifier le magasin', editProductTitle: 'Modifier le produit', productNameLabel: 'Nom du produit', quantityLabel: 'Quantité', optional: 'Optionnel', unitLabel: 'Unité', categoryLabel: 'Groupe / Catégorie', noteLabel: 'Note', notePlaceholder: 'Marque, maturité, rayon…', textColorLabel: 'Couleur du texte', clearCompletedTitle: 'Effacer les articles cochés ?', clearCompletedMsg: 'Supprimer {count} articles cochés de {shop} ?', clearCompletedBtn: 'Effacer cochés', clearListTitle: 'Vider toute la liste ?', clearListMsg: 'Supprimer les {count} articles de {shop} ? Cette action est irréversible.', clearListBtn: 'Vider la liste', deleteShopTitle: 'Supprimer "{shop}" ?', deleteShopMsg: 'Supprimer ce magasin et ses {count} articles ? Les autres magasins restent intacts.', deleteShopBtn: 'Supprimer', importReplaceTitle: 'Remplacer les listes existantes ?', importReplaceMsg: 'L\'importation remplacera vos listes actuelles par {shops} magasins et {items} articles.', importReplaceBtn: 'Importer et remplacer', pasteJsonTitle: 'Importer JSON', pasteJsonLabel: 'Collez les données JSON exportées', validateImport: 'Valider et importer', resetTitle: 'Réinitialiser toutes les données ?', resetMsg: 'Toutes vos listes, magasins, favoris et réglages seront définitivement supprimés.', resetBtn: 'Tout réinitialiser' },
+          modals: { cancel: 'Annuler', save: 'Enregistrer', saveChanges: 'Enregistrer', done: 'Terminé', confirm: 'Confirmer', addShopTitle: 'Ajouter un magasin', shopNameLabel: 'Nom du magasin', shopNamePlaceholder: 'ex. Aldi, Carrefour, Boulangerie…', shopGroupLabel: 'Catégorie du magasin', cardColorLabel: 'Couleur de carte', customerCardLabel: 'Numéro de carte fidélité', customerCardPlaceholder: 'Numéro de carte, code-barres ou QR', customerCardHint: 'Enregistré par magasin pour un accès rapide et code-barres/QR.', customerCardTitle: 'Carte {shop}', customerCardFormat: 'Type détecté : {format}', copyCardNumber: 'Copier le numéro', editCard: 'Modifier', scanCard: 'Scanner QR / Code-barres', cardTypeDetected: 'Détecté : {type}', switchToQr: 'Afficher en QR', switchToBarcode: 'Afficher en code-barres', quickPresets: 'Suggestions rapides', createShop: 'Ajouter un magasin', iconMatched: 'Icône détectée automatiquement ({file}).', iconTextFallback: 'S\'affichera comme onglet texte.', iconDefaultHint: 'Les icônes sont détectées automatiquement pour les enseignes connues.', renameShopTitle: 'Modifier le magasin', editProductTitle: 'Modifier le produit', productNameLabel: 'Nom du produit', quantityLabel: 'Quantité', optional: 'Optionnel', unitLabel: 'Unité', categoryLabel: 'Groupe / Catégorie', noteLabel: 'Note', notePlaceholder: 'Marque, maturité, rayon…', textColorLabel: 'Couleur du texte', clearCompletedTitle: 'Effacer les articles cochés ?', clearCompletedMsg: 'Supprimer {count} articles cochés de {shop} ?', clearCompletedBtn: 'Effacer cochés', clearListTitle: 'Vider toute la liste ?', clearListMsg: 'Supprimer les {count} articles de {shop} ? Cette action est irréversible.', clearListBtn: 'Vider la liste', deleteShopTitle: 'Supprimer "{shop}" ?', deleteShopMsg: 'Supprimer ce magasin et ses {count} articles ? Les autres magasins restent intacts.', deleteShopBtn: 'Supprimer', importReplaceTitle: 'Remplacer les listes existantes ?', importReplaceMsg: 'L\'importation remplacera vos listes actuelles par {shops} magasins et {items} articles.', importReplaceBtn: 'Importer et remplacer', pasteJsonTitle: 'Importer JSON', pasteJsonLabel: 'Collez les données JSON exportées', validateImport: 'Valider et importer', resetTitle: 'Réinitialiser toutes les données ?', resetMsg: 'Toutes vos listes, magasins, favoris et réglages seront définitivement supprimés.', resetBtn: 'Tout réinitialiser', welcomeCountryTitle: 'Bienvenue dans Listed', welcomeCountryDesc: 'Choisissez votre pays pour afficher les enseignes populaires de votre région. Vous pouvez toujours ajouter n\'importe quel magasin manuellement.', countrySkip: 'Monde / Passer', countryContinue: 'Continuer' },
           scanner: { title: 'Scanner QR ou Code-barres', hint: 'Pointez votre caméra vers le QR code ou code-barres de la carte', uploadBtn: 'Scanner une image', switchCamera: 'Changer de caméra', torch: 'Lampe torche', cancel: 'Annuler', noCamera: 'Caméra indisponible. Vous pouvez importer une photo ou capture d\'écran.', notFound: 'Aucun QR code ou code-barres détecté dans cette image.', starting: 'Démarrage de la caméra…', scanned: '{type} scanné' },
           share: { listTitle: 'Partager la liste {shop}', appTitle: 'Partager Listed', appMessage: 'Découvrez Listed — une application rapide de liste de courses multi-magasins avec cartes de fidélité : {url}', includeCompleted: 'Inclure les articles cochés', emptyHint: 'Cette liste est actuellement vide.', nativeShare: 'Partager via l\'appareil…', copyList: 'Copier la liste', copyLink: 'Copier le texte', whatsapp: 'WhatsApp', telegram: 'Telegram', email: 'E-mail', sms: 'SMS' },
-          footer: { rateApp: 'Noter l\'app', shareApp: 'Partager l\'app', follow: 'Suivre :' },
-          settings: { title: 'Paramètres', appearance: 'Apparence', themeLight: 'Clair', themeDark: 'Sombre', themeSystem: 'Système', language: 'Langue', languageDesc: 'Choisir la langue de l\'interface', country: 'Pays', countryDesc: 'Filtrer les enseignes par pays', countryAll: 'Tous les pays (enseignes mondiales)', preferences: 'Préférences', showCompleted: 'Afficher les articles cochés', showCompletedDesc: 'Garder les articles cochés visibles', autocomplete: 'Saisie semi-automatique', autocompleteDesc: 'Suggérer des produits pendant la saisie', soundEffects: 'Effets sonores', soundEffectsDesc: 'Son discret lors du cochage', defaultSort: 'Tri par défaut', defaultSortDesc: 'Ordre appliqué au démarrage', customSuggestions: 'Suggestions personnalisées ({count})', remove: 'Retirer', dataManagement: 'Gestion des données', exportJson: 'Exporter les listes', importJson: 'Importer les listes', copyJson: 'Copier la liste', pasteJson: 'Coller la liste', resetData: 'Réinitialiser les données de l\'app', shortcuts: 'Raccourcis clavier', shortcutFocus: 'Activer le champ produit', shortcutNav: 'Parcourir les suggestions', shortcutSelect: 'Choisir / Ajouter', shortcutClose: 'Fermer les menus' },
-          toasts: { undo: 'Annuler', customTag: 'Perso', createdShop: '"{name}" créé', renamedShop: '"{name}" mis à jour', copiedCard: 'Numéro de carte copié', deletedShop: '"{name}" supprimé', needOneShop: 'Vous devez garder au moins un magasin.', cannotDeleteLastShop: 'Impossible de supprimer le dernier magasin.', removedItem: '"{name}" supprimé', restoredItem: '"{name}" restauré', duplicatedItem: '"{name}" dupliqué', movedItem: '"{name}" déplacé vers {shop}', updatedItem: '"{name}" mis à jour', addedFavorite: '"{name}" ajouté aux favoris', removedFavorite: '"{name}" retiré des favoris', clearedCompleted: '{count} articles cochés effacés', clearedList: 'Liste {shop} vidée', noCompleted: 'Aucun article coché à effacer.', alreadyEmpty: 'Cette liste est déjà vide.', exportedJson: 'Listes exportées en JSON', copiedJson: 'Sauvegarde JSON copiée', importedLists: '{count} listes importées', copiedList: 'Liste "{shop}" copiée', copiedAppShare: 'Message de partage copié', resetDone: 'Données réinitialisées', switchCustomReorder: 'Passez à l\'ordre personnalisé pour réorganiser', removedCustomSuggestion: '"{name}" retiré des suggestions' }
+          footer: { follow: 'Suivre :' },
+          settings: { title: 'Paramètres', appearance: 'Apparence', themeLight: 'Clair', themeDark: 'Sombre', themeSystem: 'Système', language: 'Langue', languageDesc: 'Choisir la langue de l\'interface', country: 'Pays', countryDesc: 'Filtrer les enseignes par pays', countryAll: 'Tous les pays (enseignes mondiales)', preferences: 'Préférences', showCompleted: 'Afficher les articles cochés', showCompletedDesc: 'Garder les articles cochés visibles', autocomplete: 'Saisie semi-automatique', autocompleteDesc: 'Suggérer des produits pendant la saisie', soundEffects: 'Effets sonores', soundEffectsDesc: 'Son discret lors du cochage', defaultSort: 'Tri par défaut', defaultSortDesc: 'Ordre appliqué au démarrage', customSuggestions: 'Suggestions personnalisées ({count})', remove: 'Retirer', dataManagement: 'Gestion des données', exportJson: 'Enregistrer la sauvegarde', importJson: 'Importer une sauvegarde', copyJson: 'Copier la liste', pasteJson: 'Coller la liste', resetData: 'Réinitialiser les données de l\'app', shortcuts: 'Raccourcis clavier', shortcutFocus: 'Activer le champ produit', shortcutNav: 'Parcourir les suggestions', shortcutSelect: 'Choisir / Ajouter', shortcutClose: 'Fermer les menus' },
+          toasts: { undo: 'Annuler', customTag: 'Perso', createdShop: '"{name}" créé', renamedShop: '"{name}" mis à jour', copiedCard: 'Numéro de carte copié', deletedShop: '"{name}" supprimé', needOneShop: 'Vous devez garder au moins un magasin.', cannotDeleteLastShop: 'Impossible de supprimer le dernier magasin.', removedItem: '"{name}" supprimé', restoredItem: '"{name}" restauré', duplicatedItem: '"{name}" dupliqué', movedItem: '"{name}" déplacé vers {shop}', updatedItem: '"{name}" mis à jour', addedFavorite: '"{name}" ajouté aux favoris', removedFavorite: '"{name}" retiré des favoris', clearedCompleted: '{count} articles cochés effacés', clearedList: 'Liste {shop} vidée', noCompleted: 'Aucun article coché à effacer.', alreadyEmpty: 'Cette liste est déjà vide.', exportedJson: 'Sauvegarde enregistrée', copiedJson: 'Sauvegarde JSON copiée', importedLists: '{count} listes importées', copiedList: 'Liste "{shop}" copiée', copiedAppShare: 'Message de partage copié', resetDone: 'Données réinitialisées', switchCustomReorder: 'Passez à l\'ordre personnalisé pour réorganiser', removedCustomSuggestion: '"{name}" retiré des suggestions' }
         }
       };
 
@@ -3274,7 +3743,9 @@
       }
 
       function applyStaticTranslations() {
-        document.documentElement.lang = getActiveLangCode();
+        const activeLang = getActiveLangCode();
+        document.documentElement.lang = activeLang;
+        document.documentElement.dir = activeLang === 'ar' ? 'rtl' : 'ltr';
 
         const addShopBtn = document.getElementById('btn-add-shop');
         if (addShopBtn) {
@@ -3314,12 +3785,8 @@
           shopMenuBtn.setAttribute('aria-label', t('header.shopOptions'));
         }
 
-        const footerRateLink = document.getElementById('link-footer-rate');
-        if (footerRateLink) footerRateLink.textContent = t('footer.rateApp');
-        const footerShareBtn = document.getElementById('btn-footer-share');
-        if (footerShareBtn) footerShareBtn.textContent = t('footer.shareApp');
-        const footerFollowLbl = document.getElementById('lbl-footer-follow');
-        if (footerFollowLbl) footerFollowLbl.textContent = t('footer.follow');
+        const footerFollowLink = document.getElementById('link-footer-follow');
+        if (footerFollowLink) footerFollowLink.textContent = t('footer.follow');
 
         const sortSelect = document.getElementById('sort-select');
         if (sortSelect) {
@@ -3646,8 +4113,9 @@
           version: DATA_VERSION,
           theme: 'system',
           activeShopId: '',
+          countryPrompted: false,
           settings: {
-            language: 'en',
+            language: detectSuggestedLanguageCode(),
             country: '',
             showCompleted: true,
             autocompleteEnabled: true,
@@ -3714,16 +4182,17 @@
       function sanitizeCustomerCard(raw) {
         if (typeof raw === 'string') {
           const num = raw.trim().slice(0, 128);
-          return num ? { number: num, format: detectCardCodeFormat(num, 'qr') } : { number: '', format: 'auto' };
+          return num ? { number: num, format: detectCardCodeFormat(num, 'qr'), color: 'default' } : { number: '', format: 'auto', color: 'default' };
         }
         if (raw && typeof raw === 'object') {
           const num = typeof raw.number === 'string' ? raw.number.trim().slice(0, 128) : '';
           const validFormats = ['auto', 'barcode', 'ean13', 'ean8', 'upca', 'code128', 'code39', 'itf', 'qr'];
           const rawFmt = validFormats.includes(raw.format) ? raw.format : 'auto';
           const fmt = num ? (rawFmt === 'auto' ? detectCardCodeFormat(num, 'qr') : detectCardCodeFormat(num, rawFmt)) : 'auto';
-          return { number: num, format: fmt };
+          const color = sanitizeCardColor(raw.color);
+          return { number: num, format: fmt, color };
         }
-        return { number: '', format: 'auto' };
+        return { number: '', format: 'auto', color: 'default' };
       }
 
       function sanitizeShop(raw) {
@@ -3732,9 +4201,13 @@
         if (!name) return null;
         const items = Array.isArray(raw.items) ? raw.items.map(sanitizeItem).filter(Boolean) : [];
         const cardSource = raw.customerCard !== undefined ? raw.customerCard : raw.customerCardNumber;
+        const group = typeof raw.group === 'string' && SHOP_GROUPS.includes(raw.group)
+          ? raw.group
+          : resolveShopPresetGroup(name);
         return {
           id: typeof raw.id === 'string' && raw.id ? raw.id : uid('shop'),
           name,
+          group,
           icon: typeof raw.icon === 'string' && raw.icon.trim() ? raw.icon.trim() : resolveShopIconFilename(name),
           customerCard: sanitizeCustomerCard(cardSource),
           items
@@ -3773,10 +4246,15 @@
           ? raw.settings.country
           : '';
 
+        const countryPrompted = typeof raw.countryPrompted === 'boolean'
+          ? raw.countryPrompted
+          : (shops.length > 0 || Boolean(validCountry));
+
         return {
           version: DATA_VERSION,
           theme: validTheme,
           activeShopId,
+          countryPrompted,
           settings: {
             language: SUPPORTED_LANGUAGES.some((l) => l.code === raw.settings?.language) ? raw.settings.language : 'en',
             country: validCountry,
@@ -3889,12 +4367,16 @@
         }
       }
 
-      function addShop(name, customerCardNumber) {
+      function addShop(name, customerCardNumber, shopGroup) {
         const cleanName = name.trim().slice(0, 60);
         if (!cleanName) return;
+        const resolvedGroup = shopGroup && SHOP_GROUPS.includes(shopGroup)
+          ? shopGroup
+          : resolveShopPresetGroup(cleanName);
         const newShop = {
           id: uid('shop'),
           name: cleanName,
+          group: resolvedGroup,
           icon: resolveShopIconFilename(cleanName),
           customerCard: sanitizeCustomerCard(customerCardNumber || ''),
           items: []
@@ -3907,12 +4389,15 @@
         showToast(t('toasts.createdShop', { name: cleanName }));
       }
 
-      function renameShop(shopId, newName, customerCardNumber) {
+      function renameShop(shopId, newName, customerCardNumber, shopGroup) {
         const clean = newName.trim().slice(0, 60);
         if (!clean) return;
         const shop = state.shops.find((s) => s.id === shopId);
         if (!shop) return;
         shop.name = clean;
+        if (shopGroup !== undefined) {
+          shop.group = sanitizeShopGroup(shopGroup);
+        }
         shop.icon = resolveShopIconFilename(clean);
         if (customerCardNumber !== undefined) {
           shop.customerCard = sanitizeCustomerCard(customerCardNumber);
@@ -4860,17 +5345,6 @@
         });
       }
 
-      function openShareAppModal() {
-        const cleanUrl = window.location.href.split('#')[0];
-        openSocialShareModal({
-          title: t('share.appTitle'),
-          getInitialText: () => t('share.appMessage', { url: cleanUrl }),
-          allowToggleCompleted: false,
-          hasCompletedItems: false,
-          onCopySuccessToast: t('toasts.copiedAppShare')
-        });
-      }
-
       /* =====================================================================
          12. SOUND EFFECTS & UTILITIES
          ===================================================================== */
@@ -5151,6 +5625,15 @@
         const total = shop.items.length;
         const completed = shop.items.filter((i) => i.completed).length;
         const remaining = total - completed;
+
+        const groupTextEl = document.getElementById('shop-group-text');
+        const groupSepEl = document.getElementById('shop-group-sep');
+        const shopGroup = sanitizeShopGroup(shop.group);
+        if (groupTextEl && groupSepEl) {
+          groupTextEl.textContent = t('shopGroups.' + shopGroup);
+          groupTextEl.hidden = false;
+          groupSepEl.hidden = false;
+        }
 
         document.getElementById('progress-text').textContent = t('header.completedProgress', { completed, total });
         document.getElementById('remaining-text').textContent = t('header.remainingCount', { remaining });
@@ -5879,6 +6362,7 @@
         let explicitFormat = initialCard && initialCard.number && initialCard.format && initialCard.format !== 'auto'
           ? initialCard.format
           : 'qr';
+        let selectedColor = sanitizeCardColor(initialCard && initialCard.color);
 
         const typeRow = document.createElement('div');
         typeRow.className = 'card-type-row';
@@ -5906,6 +6390,41 @@
 
         typeRow.appendChild(formatOptions);
         typeRow.appendChild(typeBadge);
+
+        // Card color picker
+        const colorLabel = document.createElement('span');
+        colorLabel.className = 'field-label';
+        colorLabel.style.marginTop = '6px';
+        colorLabel.textContent = t('modals.cardColorLabel');
+
+        const colorPicker = document.createElement('div');
+        colorPicker.className = 'card-color-picker';
+        colorPicker.setAttribute('role', 'radiogroup');
+        colorPicker.setAttribute('aria-label', t('modals.cardColorLabel'));
+
+        const renderColorDots = () => {
+          colorPicker.innerHTML = '';
+          SHOP_CARD_COLORS.forEach((c) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'card-color-dot' + (selectedColor === c.id ? ' is-selected' : '');
+            btn.style.backgroundColor = c.swatch;
+            btn.title = t('cardColors.' + c.id);
+            btn.setAttribute('role', 'radio');
+            btn.setAttribute('aria-checked', String(selectedColor === c.id));
+            btn.setAttribute('aria-label', t('cardColors.' + c.id));
+            if (selectedColor === c.id) {
+              const ink = (c.id === 'dark' || c.id === 'blue' || c.id === 'red' || c.id === 'purple' || c.id === 'green' || c.id === 'orange' || c.id === 'pink' || c.id === 'teal') ? '#FFFFFF' : '#18181B';
+              btn.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="' + ink + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+            }
+            btn.addEventListener('click', () => {
+              selectedColor = c.id;
+              renderColorDots();
+            });
+            colorPicker.appendChild(btn);
+          });
+        };
+        renderColorDots();
 
         const getDetectedInfo = () => {
           const val = cardInputEl.value.trim();
@@ -6009,6 +6528,8 @@
         cardGroup.appendChild(cardLabel);
         cardGroup.appendChild(row);
         cardGroup.appendChild(typeRow);
+        cardGroup.appendChild(colorLabel);
+        cardGroup.appendChild(colorPicker);
         cardGroup.appendChild(cardHint);
 
         syncTypeBadge();
@@ -6018,18 +6539,54 @@
           inputEl: cardInputEl,
           getValue: () => {
             const num = cardInputEl.value.trim();
-            if (!num) return { number: '', format: 'auto' };
+            if (!num) return { number: '', format: 'auto', color: selectedColor };
             const info = getDetectedInfo();
-            return { number: num, format: info ? info.format : detectCardCodeFormat(num, explicitFormat) };
+            return {
+              number: num,
+              format: info ? info.format : detectCardCodeFormat(num, explicitFormat),
+              color: selectedColor
+            };
           }
         };
+      }
+
+      function createShopGroupField(selectId, initialGroup) {
+        const groupWrap = document.createElement('div');
+        groupWrap.className = 'field-group';
+
+        const lbl = document.createElement('label');
+        lbl.className = 'field-label';
+        lbl.setAttribute('for', selectId);
+        lbl.textContent = t('modals.shopGroupLabel');
+
+        const sel = document.createElement('select');
+        sel.id = selectId;
+        sel.className = 'field-select';
+        SHOP_GROUPS.forEach((g) => {
+          const opt = document.createElement('option');
+          opt.value = g;
+          opt.textContent = t('shopGroups.' + g);
+          if (g === sanitizeShopGroup(initialGroup)) opt.selected = true;
+          sel.appendChild(opt);
+        });
+
+        groupWrap.appendChild(lbl);
+        groupWrap.appendChild(sel);
+        return { element: groupWrap, selectEl: sel };
       }
 
       function openAddShopModal(initialName) {
         const presetName = typeof initialName === 'string' ? initialName : '';
         let inputEl;
+        let groupSelectEl;
+        let groupManuallyChosen = false;
         let cardField;
         let previewHintEl;
+
+        const syncGroupFromName = (nameVal) => {
+          if (groupManuallyChosen || !groupSelectEl) return;
+          groupSelectEl.value = resolveShopPresetGroup(nameVal);
+        };
 
         const updatePreviewHint = () => {
           const val = inputEl.value.trim();
@@ -6051,9 +6608,10 @@
             return;
           }
           const nameVal = inputEl.value;
+          const groupVal = groupSelectEl ? groupSelectEl.value : resolveShopPresetGroup(nameVal);
           const cardVal = cardField ? cardField.getValue() : '';
           closeModal();
-          addShop(nameVal, cardVal);
+          addShop(nameVal, cardVal, groupVal);
         };
 
         openModal({
@@ -6079,7 +6637,10 @@
             previewHintEl.className = 'field-hint';
             updatePreviewHint();
 
-            inputEl.addEventListener('input', updatePreviewHint);
+            inputEl.addEventListener('input', () => {
+              updatePreviewHint();
+              syncGroupFromName(inputEl.value);
+            });
             inputEl.addEventListener('keydown', (e) => {
               if (e.key === 'Enter') {
                 e.preventDefault();
@@ -6091,6 +6652,13 @@
             group.appendChild(inputEl);
             group.appendChild(previewHintEl);
             body.appendChild(group);
+
+            const groupField = createShopGroupField('new-shop-group', resolveShopPresetGroup(presetName));
+            groupSelectEl = groupField.selectEl;
+            groupSelectEl.addEventListener('change', () => {
+              groupManuallyChosen = true;
+            });
+            body.appendChild(groupField.element);
 
             cardField = createCustomerCardInputField('new-shop-card', null, submitAddShop);
             body.appendChild(cardField.element);
@@ -6120,6 +6688,8 @@
               btn.appendChild(span);
               btn.addEventListener('click', () => {
                 inputEl.value = shopName;
+                groupManuallyChosen = false;
+                syncGroupFromName(shopName);
                 updatePreviewHint();
               });
               presetsWrap.appendChild(btn);
@@ -6150,6 +6720,7 @@
 
       function openRenameShopModal(shop) {
         let inputEl;
+        let groupSelectEl;
         let cardField;
         const submitEditShop = () => {
           if (!inputEl.value.trim()) {
@@ -6157,9 +6728,10 @@
             return;
           }
           const nameVal = inputEl.value;
+          const groupVal = groupSelectEl ? groupSelectEl.value : shop.group;
           const cardVal = cardField ? cardField.getValue() : '';
           closeModal();
-          renameShop(shop.id, nameVal, cardVal);
+          renameShop(shop.id, nameVal, cardVal, groupVal);
         };
 
         openModal({
@@ -6188,6 +6760,10 @@
             group.appendChild(label);
             group.appendChild(inputEl);
             body.appendChild(group);
+
+            const groupField = createShopGroupField('edit-shop-group', shop.group || resolveShopPresetGroup(shop.name));
+            groupSelectEl = groupField.selectEl;
+            body.appendChild(groupField.element);
 
             cardField = createCustomerCardInputField('edit-shop-card', shop.customerCard, submitEditShop);
             body.appendChild(cardField.element);
@@ -6220,12 +6796,13 @@
         let currentFormat = (shop.customerCard.format && shop.customerCard.format !== 'auto')
           ? shop.customerCard.format
           : detectCardCodeFormat(cardNum);
+        let currentColor = sanitizeCardColor(shop.customerCard.color);
 
         openModal({
           title: t('modals.customerCardTitle', { shop: shop.name }),
           renderBody: (body) => {
             const box = document.createElement('div');
-            box.className = 'customer-card-box';
+            box.className = 'customer-card-box card-color-' + currentColor;
 
             const shopRow = document.createElement('div');
             shopRow.className = 'customer-card-shop';
@@ -6276,7 +6853,7 @@
               } else {
                 currentFormat = 'qr';
               }
-              shop.customerCard = sanitizeCustomerCard({ number: cardNum, format: currentFormat });
+              shop.customerCard = sanitizeCustomerCard({ number: cardNum, format: currentFormat, color: currentColor });
               saveState();
               renderCodeView();
             });
@@ -6284,6 +6861,41 @@
             metaRow.appendChild(metaEl);
             metaRow.appendChild(toggleBtn);
             box.appendChild(metaRow);
+
+            // Quick color swatches right inside card view
+            const colorPicker = document.createElement('div');
+            colorPicker.className = 'card-color-picker';
+            colorPicker.style.justifyContent = 'center';
+            colorPicker.setAttribute('role', 'radiogroup');
+            colorPicker.setAttribute('aria-label', t('modals.cardColorLabel'));
+
+            const renderCardColors = () => {
+              colorPicker.innerHTML = '';
+              SHOP_CARD_COLORS.forEach((c) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'card-color-dot' + (currentColor === c.id ? ' is-selected' : '');
+                btn.style.backgroundColor = c.swatch;
+                btn.title = t('cardColors.' + c.id);
+                btn.setAttribute('role', 'radio');
+                btn.setAttribute('aria-checked', String(currentColor === c.id));
+                btn.setAttribute('aria-label', t('cardColors.' + c.id));
+                if (currentColor === c.id) {
+                  const ink = (c.id === 'dark' || c.id === 'blue' || c.id === 'red' || c.id === 'purple' || c.id === 'green' || c.id === 'orange' || c.id === 'pink' || c.id === 'teal') ? '#FFFFFF' : '#18181B';
+                  btn.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="' + ink + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+                }
+                btn.addEventListener('click', () => {
+                  currentColor = c.id;
+                  box.className = 'customer-card-box card-color-' + currentColor;
+                  shop.customerCard = sanitizeCustomerCard({ number: cardNum, format: currentFormat, color: currentColor });
+                  saveState();
+                  renderCardColors();
+                });
+                colorPicker.appendChild(btn);
+              });
+            };
+            renderCardColors();
+            box.appendChild(colorPicker);
 
             renderCodeView();
             body.appendChild(box);
@@ -6310,6 +6922,175 @@
 
             footer.appendChild(editBtn);
             footer.appendChild(copyBtn);
+          }
+        });
+      }
+
+      function openFirstUseCountryModal(detectedCountry, detectedLanguage) {
+        let countrySelectEl;
+        let langSelectEl;
+        let descEl;
+        let countryLabelEl;
+        let langLabelEl;
+        let skipBtn;
+        let continueBtn;
+
+        const suggestedCountry = isSupportedCountryCode(state.settings.country || detectedCountry || detectSuggestedCountryCode());
+        const suggestedLang = SUPPORTED_LANGUAGES.some((l) => l.code === (detectedLanguage || state.settings.language))
+          ? (detectedLanguage || state.settings.language)
+          : detectSuggestedLanguageCode();
+
+        const populateCountryOptions = (preferredFirstCode, currentSelectedCode) => {
+          if (!countrySelectEl) return;
+          countrySelectEl.innerHTML = '';
+
+          const validFirst = isSupportedCountryCode(preferredFirstCode);
+          if (validFirst) {
+            const firstOpt = document.createElement('option');
+            firstOpt.value = validFirst;
+            firstOpt.textContent = getCountryDisplayName(validFirst);
+            countrySelectEl.appendChild(firstOpt);
+          }
+
+          const allOpt = document.createElement('option');
+          allOpt.value = '';
+          allOpt.textContent = t('settings.countryAll');
+          countrySelectEl.appendChild(allOpt);
+
+          const sortedCountries = [...SUPPORTED_COUNTRIES]
+            .filter((c) => c.code !== validFirst)
+            .map((c) => ({ code: c.code, label: getCountryDisplayName(c.code) }))
+            .sort((a, b) => a.label.localeCompare(b.label));
+
+          sortedCountries.forEach((c) => {
+            const opt = document.createElement('option');
+            opt.value = c.code;
+            opt.textContent = c.label;
+            countrySelectEl.appendChild(opt);
+          });
+
+          const targetVal = currentSelectedCode !== undefined ? currentSelectedCode : validFirst;
+          countrySelectEl.value = targetVal;
+        };
+
+        const populateLanguageOptions = (preferredFirstCode) => {
+          if (!langSelectEl) return;
+          langSelectEl.innerHTML = '';
+
+          const validFirst = SUPPORTED_LANGUAGES.find((l) => l.code === preferredFirstCode)?.code || 'en';
+          const firstLangObj = SUPPORTED_LANGUAGES.find((l) => l.code === validFirst);
+          if (firstLangObj) {
+            const firstOpt = document.createElement('option');
+            firstOpt.value = firstLangObj.code;
+            firstOpt.textContent = firstLangObj.label;
+            firstOpt.selected = true;
+            langSelectEl.appendChild(firstOpt);
+          }
+
+          SUPPORTED_LANGUAGES
+            .filter((l) => l.code !== validFirst)
+            .forEach((l) => {
+              const opt = document.createElement('option');
+              opt.value = l.code;
+              opt.textContent = l.label;
+              langSelectEl.appendChild(opt);
+            });
+
+          langSelectEl.value = validFirst;
+        };
+
+        const refreshModalTexts = () => {
+          const modalTitleEl = document.getElementById('modal-title');
+          if (modalTitleEl) modalTitleEl.textContent = t('modals.welcomeCountryTitle');
+          if (descEl) descEl.textContent = t('modals.welcomeCountryDesc');
+          if (countryLabelEl) countryLabelEl.textContent = t('settings.country');
+          if (langLabelEl) langLabelEl.textContent = t('settings.language');
+          if (skipBtn) skipBtn.textContent = t('modals.countrySkip');
+          if (continueBtn) continueBtn.textContent = t('modals.countryContinue');
+          if (countrySelectEl) {
+            const currentVal = countrySelectEl.value;
+            populateCountryOptions(suggestedCountry, currentVal);
+          }
+        };
+
+        const finalizeSelection = async (countryCode, langCode) => {
+          const nextLang = SUPPORTED_LANGUAGES.some((l) => l.code === langCode) ? langCode : getActiveLangCode();
+          state.settings.country = isSupportedCountryCode(countryCode);
+          state.countryPrompted = true;
+          if (nextLang !== getActiveLangCode()) {
+            await setLanguage(nextLang);
+          } else {
+            saveState();
+            renderAll();
+          }
+          closeModal();
+        };
+
+        openModal({
+          title: t('modals.welcomeCountryTitle'),
+          renderBody: (body) => {
+            descEl = document.createElement('p');
+            descEl.style.margin = '0';
+            descEl.style.color = 'var(--text-secondary)';
+            descEl.style.fontSize = '0.9rem';
+            descEl.textContent = t('modals.welcomeCountryDesc');
+            body.appendChild(descEl);
+
+            const countryGroup = document.createElement('div');
+            countryGroup.className = 'field-group';
+            countryLabelEl = document.createElement('label');
+            countryLabelEl.className = 'field-label';
+            countryLabelEl.setAttribute('for', 'welcome-country-select');
+            countryLabelEl.textContent = t('settings.country');
+
+            countrySelectEl = document.createElement('select');
+            countrySelectEl.id = 'welcome-country-select';
+            countrySelectEl.className = 'field-select';
+            populateCountryOptions(suggestedCountry, suggestedCountry);
+
+            countryGroup.appendChild(countryLabelEl);
+            countryGroup.appendChild(countrySelectEl);
+            body.appendChild(countryGroup);
+
+            const langGroup = document.createElement('div');
+            langGroup.className = 'field-group';
+            langLabelEl = document.createElement('label');
+            langLabelEl.className = 'field-label';
+            langLabelEl.setAttribute('for', 'welcome-language-select');
+            langLabelEl.textContent = t('settings.language');
+
+            langSelectEl = document.createElement('select');
+            langSelectEl.id = 'welcome-language-select';
+            langSelectEl.className = 'field-select';
+            populateLanguageOptions(suggestedLang);
+
+            langSelectEl.addEventListener('change', async () => {
+              await setLanguage(langSelectEl.value);
+              refreshModalTexts();
+            });
+
+            langGroup.appendChild(langLabelEl);
+            langGroup.appendChild(langSelectEl);
+            body.appendChild(langGroup);
+          },
+          renderFooter: (footer) => {
+            skipBtn = document.createElement('button');
+            skipBtn.type = 'button';
+            skipBtn.className = 'btn-secondary';
+            skipBtn.textContent = t('modals.countrySkip');
+            skipBtn.addEventListener('click', () => finalizeSelection('', langSelectEl ? langSelectEl.value : suggestedLang));
+
+            continueBtn = document.createElement('button');
+            continueBtn.type = 'button';
+            continueBtn.className = 'btn-primary';
+            continueBtn.textContent = t('modals.countryContinue');
+            continueBtn.addEventListener('click', () => finalizeSelection(
+              countrySelectEl ? countrySelectEl.value : '',
+              langSelectEl ? langSelectEl.value : suggestedLang
+            ));
+
+            footer.appendChild(skipBtn);
+            footer.appendChild(continueBtn);
           }
         });
       }
@@ -7173,10 +7954,6 @@
           });
         }
 
-        // Quiet footer links
-        const footerShareBtn = document.getElementById('btn-footer-share');
-        if (footerShareBtn) footerShareBtn.addEventListener('click', openShareAppModal);
-
         // System dark mode live listener
         if (systemThemeMedia && systemThemeMedia.addEventListener) {
           systemThemeMedia.addEventListener('change', () => {
@@ -7188,49 +7965,40 @@
       }
 
       async function loadAdSlot() {
-        const EXTERNAL_AD_URL = 'https://ige.beauty/ad/ad.html';
-        const DEFAULT_AD_HREF = 'https://ige.beauty';
-        const DEFAULT_AD_IMG = 'ad/banner.svg';
-        const DEFAULT_AD_ALT = 'Featured offer — 809×500 golden ratio banner';
+        const EXTERNAL_AD_URL = 'https://ads.ige.beauty/list/ads.html';
+        const EXTERNAL_AD_BASE = 'https://ads.ige.beauty/list/';
 
         const slotEl = document.getElementById('ad-slot');
         const frameEl = document.getElementById('ad-slot-frame');
         if (!slotEl || !frameEl) return;
 
-        // Always keep bottom ad section visible
-        slotEl.hidden = false;
+        let activeMessageCleanup = null;
+        let activeProbeTimer = null;
 
-        const renderAdContent = (href, imgSrc, imgAlt) => {
-          slotEl.hidden = false;
+        const hideAdSlot = () => {
+          if (activeProbeTimer) {
+            clearTimeout(activeProbeTimer);
+            activeProbeTimer = null;
+          }
+          if (activeMessageCleanup) {
+            activeMessageCleanup();
+            activeMessageCleanup = null;
+          }
+          slotEl.classList.remove('is-probing');
+          slotEl.hidden = true;
+          frameEl.classList.remove('is-embed');
           frameEl.innerHTML = '';
-
-          const img = document.createElement('img');
-          img.width = 809;
-          img.height = 500;
-          img.src = imgSrc || DEFAULT_AD_IMG;
-          img.alt = imgAlt || DEFAULT_AD_ALT;
-          img.loading = 'lazy';
-          img.addEventListener('error', () => {
-            if (img.dataset.fallbackApplied) return;
-            img.dataset.fallbackApplied = '1';
-            img.src = DEFAULT_AD_IMG;
-          });
-
-          const targetHref = href || DEFAULT_AD_HREF;
-          const link = document.createElement('a');
-          link.href = targetHref;
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer sponsored';
-          link.appendChild(img);
-          frameEl.appendChild(link);
         };
 
-        const resolveSafeUrl = (rawUrl, baseHref, allowRelative) => {
+        const resolveSafeUrl = (rawUrl, baseHref, allowDataImage) => {
           const val = String(rawUrl || '').trim();
           if (!val) return '';
+          if (allowDataImage && /^data:image\/(?:png|jpe?g|gif|webp|avif|svg\+xml);/i.test(val)) {
+            return val;
+          }
           try {
             const parsed = new URL(val, baseHref);
-            if (parsed.protocol === 'http:' || parsed.protocol === 'https:' || (allowRelative && parsed.protocol === 'file:')) {
+            if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
               return parsed.href;
             }
           } catch (_) {
@@ -7239,59 +8007,291 @@
           return '';
         };
 
-        const parseBannerHtml = (html, baseHref) => {
-          if (!html || (/<!doctype|<html/i.test(html) && !/<img/i.test(html))) return null;
-          const doc = new DOMParser().parseFromString(html, 'text/html');
-          const anchor = doc.querySelector('a[href]');
-          const img = doc.querySelector('img[src]');
-          if (!img) return null;
-          const safeSrc = resolveSafeUrl(img.getAttribute('src'), baseHref, false);
-          if (!safeSrc) return null;
-          const safeHref = anchor ? resolveSafeUrl(anchor.getAttribute('href'), baseHref, false) : DEFAULT_AD_HREF;
-          const alt = img.getAttribute('alt') || DEFAULT_AD_ALT;
-          return { href: safeHref || DEFAULT_AD_HREF, src: safeSrc, alt };
+        const hasValidAdMarkup = (doc, rawHtml) => {
+          const stripped = String(rawHtml || '').replace(/<!--[\s\S]*?-->/g, '').trim();
+          if (!stripped) return false;
+          if (/^(none|null|false|empty|no[\s_-]?ad)$/i.test(stripped)) return false;
+
+          const body = doc && doc.body;
+          const head = doc && doc.head;
+          if (!body) return false;
+
+          const hasMediaOrEmbed = Boolean(
+            body.querySelector('img[src], picture, iframe[src], svg, video, canvas, object, embed, ins, script') ||
+            (head && head.querySelector('script'))
+          );
+          const hasElementNodes = body.children.length > 0;
+          const titleText = (doc.querySelector('title')?.textContent || '').trim();
+
+          if (/\b(404|403|500|502|503|not found|access denied|error)\b/i.test(titleText) && !body.querySelector('img[src], iframe[src], ins')) {
+            return false;
+          }
+          if (!hasElementNodes && !hasMediaOrEmbed) {
+            return false;
+          }
+          if (!hasMediaOrEmbed) {
+            const textOnly = (body.textContent || '').trim();
+            if (!textOnly) return false;
+            if (/^(404|not found|no ads?|empty)$/i.test(textOnly)) return false;
+          }
+          return true;
         };
 
-        // Ensure fallback 809x500 banner is always rendered immediately
-        if (!frameEl.querySelector('img')) {
-          renderAdContent(DEFAULT_AD_HREF, DEFAULT_AD_IMG, DEFAULT_AD_ALT);
-        }
+        const renderPureBanner = (doc) => {
+          const img = doc.querySelector('img[src]');
+          if (!img) return false;
+          const safeSrc = resolveSafeUrl(img.getAttribute('src'), EXTERNAL_AD_URL, true);
+          if (!safeSrc) return false;
 
-        if (!location.protocol.startsWith('http')) {
-          return;
-        }
+          const anchor = img.closest('a[href]') || doc.querySelector('a[href]');
+          const safeHref = anchor ? resolveSafeUrl(anchor.getAttribute('href'), EXTERNAL_AD_URL, false) : '';
 
-        // Try fetching the external demo ad HTML page (<a href=""><img src=""></a>)
-        const sources = [EXTERNAL_AD_URL, new URL('ad/ad.html', location.href).href];
-        for (const sourceUrl of sources) {
-          try {
-            const res = await fetch(sourceUrl, { cache: 'no-cache' });
-            if (!res.ok) continue;
-            const html = await res.text();
-            const parsed = parseBannerHtml(html, sourceUrl);
-            if (parsed) {
-              renderAdContent(parsed.href, parsed.src, parsed.alt);
+          const probeImg = new Image();
+          probeImg.decoding = 'async';
+          probeImg.alt = img.getAttribute('alt') || 'Advertisement';
+
+          const attrW = parseInt(img.getAttribute('width') || '', 10);
+          const attrH = parseInt(img.getAttribute('height') || '', 10);
+          if (Number.isFinite(attrW) && attrW > 0 && !String(img.getAttribute('width')).includes('%')) {
+            probeImg.width = attrW;
+          }
+          if (Number.isFinite(attrH) && attrH > 0 && !String(img.getAttribute('height')).includes('%')) {
+            probeImg.height = attrH;
+          }
+
+          probeImg.addEventListener('load', () => {
+            if (!probeImg.naturalWidth || !probeImg.naturalHeight) {
+              hideAdSlot();
               return;
             }
-          } catch (_) {
-            // Try next fallback source while keeping the bottom ad slot visible
+            frameEl.classList.remove('is-embed');
+            frameEl.innerHTML = '';
+            if (safeHref) {
+              const link = document.createElement('a');
+              link.href = safeHref;
+              link.target = '_blank';
+              link.rel = 'noopener noreferrer sponsored';
+              link.appendChild(probeImg);
+              frameEl.appendChild(link);
+            } else {
+              frameEl.appendChild(probeImg);
+            }
+            slotEl.classList.remove('is-probing');
+            slotEl.hidden = false;
+          });
+
+          probeImg.addEventListener('error', hideAdSlot);
+          probeImg.src = safeSrc;
+          return true;
+        };
+
+        const renderExternalIframe = (rawIframe) => {
+          const safeSrc = resolveSafeUrl(rawIframe.getAttribute('src'), EXTERNAL_AD_URL, false);
+          if (!safeSrc) return false;
+
+          const iframe = document.createElement('iframe');
+          iframe.src = safeSrc;
+          iframe.title = rawIframe.getAttribute('title') || 'Advertisement';
+          iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms allow-top-navigation-by-user-activation');
+          iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+
+          const rawW = parseFloat(rawIframe.getAttribute('width') || '');
+          const rawH = parseFloat(rawIframe.getAttribute('height') || '');
+          if (Number.isFinite(rawW) && rawW > 0 && Number.isFinite(rawH) && rawH > 0) {
+            iframe.style.width = 'min(100%, ' + Math.round(rawW) + 'px)';
+            iframe.style.aspectRatio = Math.round(rawW) + ' / ' + Math.round(rawH);
+            iframe.style.height = 'auto';
+          } else {
+            iframe.style.width = '100%';
+            iframe.style.height = Number.isFinite(rawH) && rawH > 0 ? Math.round(rawH) + 'px' : '120px';
           }
+
+          frameEl.classList.add('is-embed');
+          frameEl.innerHTML = '';
+          frameEl.appendChild(iframe);
+          slotEl.classList.remove('is-probing');
+          slotEl.hidden = false;
+
+          iframe.addEventListener('error', hideAdSlot);
+          return true;
+        };
+
+        const renderEmbedSrcdoc = (doc) => {
+          const embedToken = 'ad-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
+          const headHtml = doc.head ? doc.head.innerHTML : '';
+          const bodyHtml = doc.body ? doc.body.innerHTML : '';
+          const hasBase = Boolean(doc.head && doc.head.querySelector('base'));
+
+          const srcdocHtml = [
+            '<!doctype html><html><head><meta charset="utf-8" />',
+            hasBase ? '' : '<base href="' + EXTERNAL_AD_BASE + '" target="_blank" />',
+            headHtml,
+            '<style>',
+            'html,body{margin:0;padding:0;background:transparent;overflow:hidden;width:100%;height:auto;}',
+            'body{display:flex;justify-content:center;align-items:flex-start;}',
+            '#__listed_ad_wrap{display:inline-flex;justify-content:center;align-items:center;max-width:none;transform-origin:top center;}',
+            '#__listed_ad_wrap img,#__listed_ad_wrap svg,#__listed_ad_wrap video{max-width:100%;height:auto;display:block;}',
+            '</style></head><body>',
+            '<div id="__listed_ad_wrap">' + bodyHtml + '</div>',
+            '<script>(function(){',
+            'var TOKEN=' + JSON.stringify(embedToken) + ';',
+            'var wrap=document.getElementById("__listed_ad_wrap");',
+            'function measure(){',
+            'if(!wrap)return;',
+            'wrap.style.transform="";',
+            'var avail=Math.max(1,document.documentElement.clientWidth||window.innerWidth||1);',
+            'var w=Math.ceil(Math.max(wrap.scrollWidth,wrap.getBoundingClientRect().width));',
+            'var h=Math.ceil(Math.max(wrap.scrollHeight,wrap.getBoundingClientRect().height));',
+            'if(h<=0||w<=0){window.parent.postMessage({type:"listed-ad-resize",token:TOKEN,width:0,height:0},"*");return;}',
+            'var scale=w>avail?(avail/w):1;',
+            'if(scale<1){wrap.style.transform="scale("+scale+")";}',
+            'var outW=Math.ceil(Math.min(w,avail));',
+            'var outH=Math.ceil(h*scale);',
+            'window.parent.postMessage({type:"listed-ad-resize",token:TOKEN,width:outW,height:outH},"*");',
+            '}',
+            'if(typeof ResizeObserver==="function"&&wrap){new ResizeObserver(measure).observe(wrap);}',
+            'if(typeof MutationObserver==="function"&&wrap){new MutationObserver(measure).observe(wrap,{childList:true,subtree:true,attributes:true});}',
+            'window.addEventListener("load",measure);',
+            'window.addEventListener("resize",measure);',
+            'setTimeout(measure,50);setTimeout(measure,300);setTimeout(measure,900);',
+            '})();<\/script>',
+            '</body></html>'
+          ].join('');
+
+          const iframe = document.createElement('iframe');
+          iframe.title = 'Advertisement';
+          iframe.setAttribute('sandbox', 'allow-scripts allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation');
+          iframe.style.width = '100%';
+          iframe.style.height = '1px';
+
+          let receivedValidSize = false;
+          const onMessage = (event) => {
+            if (event.source !== iframe.contentWindow) return;
+            const msg = event.data;
+            if (!msg || msg.type !== 'listed-ad-resize' || msg.token !== embedToken) return;
+            const w = Number(msg.width);
+            const h = Number(msg.height);
+            if (!Number.isFinite(h) || h <= 0 || !Number.isFinite(w) || w <= 0) {
+              return;
+            }
+            receivedValidSize = true;
+            if (activeProbeTimer) {
+              clearTimeout(activeProbeTimer);
+              activeProbeTimer = null;
+            }
+            iframe.style.width = 'min(100%, ' + Math.round(w) + 'px)';
+            iframe.style.height = Math.round(h) + 'px';
+            slotEl.classList.remove('is-probing');
+            slotEl.hidden = false;
+          };
+
+          window.addEventListener('message', onMessage);
+          activeMessageCleanup = () => window.removeEventListener('message', onMessage);
+
+          frameEl.classList.add('is-embed');
+          frameEl.innerHTML = '';
+          frameEl.appendChild(iframe);
+          slotEl.classList.add('is-probing');
+          slotEl.hidden = false;
+          iframe.srcdoc = srcdocHtml;
+
+          activeProbeTimer = setTimeout(() => {
+            if (!receivedValidSize) {
+              hideAdSlot();
+            }
+          }, 3000);
+        };
+
+        hideAdSlot();
+
+        if (typeof fetch !== 'function') return;
+
+        const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+        const fetchTimer = setTimeout(() => {
+          if (ctrl) {
+            try { ctrl.abort(); } catch (_) {}
+          }
+        }, 6000);
+
+        try {
+          const res = await fetch(EXTERNAL_AD_URL, {
+            cache: 'no-cache',
+            signal: ctrl ? ctrl.signal : undefined
+          });
+          clearTimeout(fetchTimer);
+          if (!res.ok) {
+            hideAdSlot();
+            return;
+          }
+          const rawHtml = await res.text();
+          const doc = new DOMParser().parseFromString(rawHtml, 'text/html');
+          if (!hasValidAdMarkup(doc, rawHtml)) {
+            hideAdSlot();
+            return;
+          }
+
+          const hasComplexEmbedNodes = Boolean(
+            doc.querySelector('script, iframe, ins, object, embed, video, svg, style, link') ||
+            (doc.head && doc.head.querySelector('script, style, link'))
+          );
+
+          if (!hasComplexEmbedNodes && doc.querySelector('img[src]')) {
+            if (!renderPureBanner(doc)) {
+              hideAdSlot();
+            }
+            return;
+          }
+
+          const onlyIframe = doc.body &&
+            doc.body.children.length === 1 &&
+            doc.body.firstElementChild.tagName === 'IFRAME' &&
+            !(doc.head && doc.head.querySelector('script, style, link'));
+          if (onlyIframe) {
+            if (!renderExternalIframe(doc.body.firstElementChild)) {
+              hideAdSlot();
+            }
+            return;
+          }
+
+          renderEmbedSrcdoc(doc);
+        } catch (_) {
+          clearTimeout(fetchTimer);
+          hideAdSlot();
         }
       }
 
       async function init() {
+        if (location.protocol.startsWith('http')) {
+          const cleanUrl = window.location.origin + window.location.pathname;
+          const canonEl = document.getElementById('canonical-link');
+          if (canonEl) canonEl.href = cleanUrl;
+          const ogUrlEl = document.getElementById('og-url');
+          if (ogUrlEl) ogUrlEl.setAttribute('content', cleanUrl);
+        }
+
         state = loadState();
         ui.sortBy = state.settings.defaultSort || 'custom';
         applyTheme(state.theme);
-        await Promise.all([
-          loadLanguageFile(getActiveLangCode()),
-          loadShopProductList(getActiveShop(), getActiveLangCode())
+        const needsFirstUsePrompt = !state.countryPrompted;
+        const detectedLanguage = getActiveLangCode();
+
+        const [, , detectedCountry] = await Promise.all([
+          loadLanguageFile(detectedLanguage),
+          loadShopProductList(getActiveShop(), detectedLanguage),
+          needsFirstUsePrompt ? detectSuggestedCountryByIp(1500) : Promise.resolve('')
         ]);
+
         applyStaticTranslations();
         saveState();
         bindGlobalEvents();
         renderAll();
         loadAdSlot();
+
+        if (needsFirstUsePrompt) {
+          state.countryPrompted = true;
+          saveState();
+          openFirstUseCountryModal(detectedCountry, detectedLanguage);
+        }
       }
 
       if (document.readyState === 'loading') {

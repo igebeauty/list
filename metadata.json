@@ -1,6 +1,6 @@
 {
   "name": "Remix Listed",
-  "description": "A clean, modern multi-shop shopping list web application with offline localStorage persistence, smart autocomplete, and custom shop tabs.",
+  "description": "Organize multi-shop grocery lists, scan QR or barcode loyalty cards, and keep everything fast and private offline with Listed.",
   "requestFramePermissions": [
     "camera"
   ],

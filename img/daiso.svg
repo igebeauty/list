@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#E6005A"/>
+  <polygon points="10,32 19,16 19,48" fill="#FFFFFF"/>
+  <polygon points="21,32 30,16 30,48" fill="#FFFFFF"/>
+  <polygon points="32,32 41,16 41,48" fill="#FFFFFF"/>
+  <text x="32" y="57" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="8.5" letter-spacing="1.2" fill="#FFFFFF">DAISO</text>
+</svg>

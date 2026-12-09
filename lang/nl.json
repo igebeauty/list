@@ -11,6 +11,7 @@
   "header": {
     "completedProgress": "{completed} / {total} afgevinkt",
     "remainingCount": "{remaining} over",
+    "customerCardShort": "Kaart",
     "share": "Delen",
     "shopOptions": "Winkelopties",
     "sortCustom": "Eigen volgorde",
@@ -18,8 +19,7 @@
     "sortCategory": "Op categorie",
     "sortUnchecked": "Openstaand eerst",
     "group": "Groepeer",
-    "clearDone": "Wis afgevinkt",
-    "customerCardShort": "Kaart"
+    "clearDone": "Wis afgevinkt"
   },
   "composer": {
     "productPlaceholder": "Product toevoegen…",
@@ -77,6 +77,28 @@
     "purple": "Paars",
     "pink": "Roze"
   },
+  "cardColors": {
+    "default": "Standaard",
+    "yellow": "Geel",
+    "blue": "Blauw",
+    "green": "Groen",
+    "red": "Rood",
+    "orange": "Oranje",
+    "purple": "Paars",
+    "pink": "Roze",
+    "teal": "Zeegroen",
+    "dark": "Donker"
+  },
+  "shopGroups": {
+    "Supermarket": "Supermarkt",
+    "Food & Coffee": "Eten & Koffie",
+    "Beauty & Pharmacy": "Beauty & Drogist",
+    "Home & DIY": "Wonen & Klussen",
+    "Electronics": "Elektronica",
+    "Fashion & Sport": "Mode & Sport",
+    "Discount & Variety": "Voordeel & Huishouden",
+    "Other": "Overig"
+  },
   "categories": {
     "Fruit": "Fruit",
     "Vegetables": "Groenten",
@@ -101,12 +123,14 @@
     "confirm": "Bevestigen",
     "addShopTitle": "Winkel toevoegen",
     "shopNameLabel": "Winkelnaam",
-    "shopNamePlaceholder": "bijv. Aldi, Colruyt, Bakker…",
+    "shopNamePlaceholder": "bijv. Aldi, Albert Heijn, Starbucks…",
+    "shopGroupLabel": "Winkelgroep",
+    "cardColorLabel": "Kaartkleur",
     "quickPresets": "Snelle keuzes",
     "createShop": "Winkel toevoegen",
     "iconMatched": "Icoon automatisch gekoppeld ({file}).",
     "iconTextFallback": "Wordt weergegeven als teksttabblad.",
-    "iconDefaultHint": "Iconen worden automatisch herkend voor ondersteunde supermarkten.",
+    "iconDefaultHint": "Iconen worden automatisch herkend voor ondersteunde winkels.",
     "renameShopTitle": "Winkel bewerken",
     "editProductTitle": "Product bewerken",
     "productNameLabel": "Productnaam",
@@ -137,7 +161,7 @@
     "resetBtn": "Alles resetten",
     "customerCardLabel": "Klantenkaartnummer",
     "customerCardPlaceholder": "Kaart-, barcode- of QR-nummer",
-    "customerCardHint": "Wordt per winkel bewaard voor snelle weergave en latere barcode/QR-weergave.",
+    "customerCardHint": "Wordt per winkel bewaard voor snelle weergave en barcode/QR-weergave.",
     "customerCardTitle": "{shop} Klantenkaart",
     "customerCardFormat": "Gedetecteerd type: {format}",
     "copyCardNumber": "Nummer kopiëren",
@@ -145,7 +169,11 @@
     "scanCard": "QR / Barcode scannen",
     "cardTypeDetected": "Gedetecteerd: {type}",
     "switchToQr": "Toon als QR",
-    "switchToBarcode": "Toon als Barcode"
+    "switchToBarcode": "Toon als Barcode",
+    "welcomeCountryTitle": "Welkom bij Listed",
+    "welcomeCountryDesc": "Kies je land zodat snel toevoegen populaire winkels uit jouw regio toont. Je kunt elke winkel ook handmatig toevoegen of dit aanpassen bij Instellingen.",
+    "countrySkip": "Wereldwijd / Overslaan",
+    "countryContinue": "Doorgaan"
   },
   "scanner": {
     "title": "QR of Barcode scannen",
@@ -174,8 +202,6 @@
     "sms": "SMS"
   },
   "footer": {
-    "rateApp": "App beoordelen",
-    "shareApp": "App delen",
     "follow": "Volg:"
   },
   "settings": {
@@ -201,8 +227,8 @@
     "customSuggestions": "Eigen suggesties ({count})",
     "remove": "Verwijder",
     "dataManagement": "Gegevensbeheer",
-    "exportJson": "Lijsten exporteren",
-    "importJson": "Lijsten importeren",
+    "exportJson": "Back-up opslaan",
+    "importJson": "Back-up importeren",
     "copyJson": "Lijst kopiëren",
     "pasteJson": "Lijst plakken",
     "resetData": "App-gegevens resetten",
@@ -231,7 +257,7 @@
     "clearedList": "Alle items uit {shop} gewist",
     "noCompleted": "Geen afgevinkte items om te wissen.",
     "alreadyEmpty": "Deze lijst is al leeg.",
-    "exportedJson": "Boodschappenlijsten geëxporteerd als JSON",
+    "exportedJson": "Back-upbestand opgeslagen",
     "copiedJson": "JSON-back-up gekopieerd naar klembord",
     "importedLists": "{count} boodschappenlijsten geïmporteerd",
     "copiedList": "\"{shop}\"-lijst gekopieerd naar klembord",

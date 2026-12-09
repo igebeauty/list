@@ -11,6 +11,7 @@
   "header": {
     "completedProgress": "{completed} / {total} completed",
     "remainingCount": "{remaining} remaining",
+    "customerCardShort": "Card",
     "share": "Share",
     "shopOptions": "Shop options",
     "sortCustom": "Custom order",
@@ -18,8 +19,7 @@
     "sortCategory": "By category",
     "sortUnchecked": "Unchecked first",
     "group": "Group",
-    "clearDone": "Clear done",
-    "customerCardShort": "Card"
+    "clearDone": "Clear done"
   },
   "composer": {
     "productPlaceholder": "Add a product…",
@@ -77,6 +77,28 @@
     "purple": "Purple",
     "pink": "Pink"
   },
+  "cardColors": {
+    "default": "Default",
+    "yellow": "Yellow",
+    "blue": "Blue",
+    "green": "Green",
+    "red": "Red",
+    "orange": "Orange",
+    "purple": "Purple",
+    "pink": "Pink",
+    "teal": "Teal",
+    "dark": "Dark"
+  },
+  "shopGroups": {
+    "Supermarket": "Supermarket",
+    "Food & Coffee": "Food & Coffee",
+    "Beauty & Pharmacy": "Beauty & Pharmacy",
+    "Home & DIY": "Home & DIY",
+    "Electronics": "Electronics",
+    "Fashion & Sport": "Fashion & Sport",
+    "Discount & Variety": "Discount & Variety",
+    "Other": "Other"
+  },
   "categories": {
     "Fruit": "Fruit",
     "Vegetables": "Vegetables",
@@ -101,12 +123,14 @@
     "confirm": "Confirm",
     "addShopTitle": "Add Shop",
     "shopNameLabel": "Shop name",
-    "shopNamePlaceholder": "e.g. Aldi, Colruyt, Local Bakery…",
+    "shopNamePlaceholder": "e.g. Aldi, Carrefour, Starbucks…",
+    "shopGroupLabel": "Store group",
+    "cardColorLabel": "Card color",
     "quickPresets": "Quick presets",
     "createShop": "Add Shop",
     "iconMatched": "Icon matched automatically ({file}).",
     "iconTextFallback": "Will display as a clean text shop tab.",
-    "iconDefaultHint": "Icons are detected automatically for supported supermarkets, or displayed cleanly as text.",
+    "iconDefaultHint": "Icons are detected automatically for supported stores, or displayed cleanly as text.",
     "renameShopTitle": "Edit Shop",
     "editProductTitle": "Edit Product",
     "productNameLabel": "Product name",
@@ -137,7 +161,7 @@
     "resetBtn": "Reset Everything",
     "customerCardLabel": "Customer card number",
     "customerCardPlaceholder": "Card, barcode, or QR value",
-    "customerCardHint": "Stored per shop for quick access and future barcode/QR display.",
+    "customerCardHint": "Stored per shop for quick access and barcode/QR display.",
     "customerCardTitle": "{shop} Customer Card",
     "customerCardFormat": "Detected type: {format}",
     "copyCardNumber": "Copy number",
@@ -145,7 +169,11 @@
     "scanCard": "Scan QR / Barcode",
     "cardTypeDetected": "Detected: {type}",
     "switchToQr": "Show as QR",
-    "switchToBarcode": "Show as Barcode"
+    "switchToBarcode": "Show as Barcode",
+    "welcomeCountryTitle": "Welcome to Listed",
+    "welcomeCountryDesc": "Choose your country so quick-add shows popular stores in your region. You can still add any store manually or change this anytime in Settings.",
+    "countrySkip": "Global / Skip",
+    "countryContinue": "Continue"
   },
   "scanner": {
     "title": "Scan QR or Barcode",
@@ -174,8 +202,6 @@
     "sms": "SMS"
   },
   "footer": {
-    "rateApp": "Rate this App",
-    "shareApp": "Share App",
     "follow": "Follow:"
   },
   "settings": {
@@ -201,8 +227,8 @@
     "customSuggestions": "Custom Suggestions ({count})",
     "remove": "Remove",
     "dataManagement": "Data Management",
-    "exportJson": "Export lists",
-    "importJson": "Import lists",
+    "exportJson": "Save backup",
+    "importJson": "Import backup",
     "copyJson": "Copy List",
     "pasteJson": "Paste List",
     "resetData": "Reset app data",
@@ -231,7 +257,7 @@
     "clearedList": "Cleared all items from {shop}",
     "noCompleted": "No completed items to clear.",
     "alreadyEmpty": "This list is already empty.",
-    "exportedJson": "Exported shopping lists as JSON",
+    "exportedJson": "Saved backup file",
     "copiedJson": "Copied JSON backup to clipboard",
     "importedLists": "Imported {count} shopping lists",
     "copiedList": "Copied \"{shop}\" list to clipboard",

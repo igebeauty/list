@@ -11,6 +11,7 @@
   "header": {
     "completedProgress": "{completed} / {total} completados",
     "remainingCount": "{remaining} pendientes",
+    "customerCardShort": "Tarjeta",
     "share": "Compartir",
     "shopOptions": "Opciones de tienda",
     "sortCustom": "Orden personalizado",
@@ -18,8 +19,7 @@
     "sortCategory": "Por categoría",
     "sortUnchecked": "Pendientes primero",
     "group": "Agrupar",
-    "clearDone": "Limpiar hechos",
-    "customerCardShort": "Tarjeta"
+    "clearDone": "Limpiar hechos"
   },
   "composer": {
     "productPlaceholder": "Añadir un producto…",
@@ -77,6 +77,28 @@
     "purple": "Morado",
     "pink": "Rosa"
   },
+  "cardColors": {
+    "default": "Predeterminado",
+    "yellow": "Amarillo",
+    "blue": "Azul",
+    "green": "Verde",
+    "red": "Rojo",
+    "orange": "Naranja",
+    "purple": "Morado",
+    "pink": "Rosa",
+    "teal": "Turquesa",
+    "dark": "Oscuro"
+  },
+  "shopGroups": {
+    "Supermarket": "Supermercado",
+    "Food & Coffee": "Comida y Café",
+    "Beauty & Pharmacy": "Belleza y Farmacia",
+    "Home & DIY": "Hogar y Bricolaje",
+    "Electronics": "Electrónica",
+    "Fashion & Sport": "Moda y Deporte",
+    "Discount & Variety": "Descuento y Hogar",
+    "Other": "Otros"
+  },
   "categories": {
     "Fruit": "Fruta",
     "Vegetables": "Verduras",
@@ -101,12 +123,14 @@
     "confirm": "Confirmar",
     "addShopTitle": "Añadir tienda",
     "shopNameLabel": "Nombre de la tienda",
-    "shopNamePlaceholder": "ej. Aldi, Carrefour, Panadería…",
+    "shopNamePlaceholder": "ej. Mercadona, Carrefour, Starbucks…",
+    "shopGroupLabel": "Grupo de tienda",
+    "cardColorLabel": "Color de tarjeta",
     "quickPresets": "Sugerencias rápidas",
     "createShop": "Añadir tienda",
     "iconMatched": "Icono asignado automáticamente ({file}).",
     "iconTextFallback": "Se mostrará como pestaña de texto.",
-    "iconDefaultHint": "Los iconos se detectan automáticamente para supermercados compatibles.",
+    "iconDefaultHint": "Los iconos se detectan automáticamente para tiendas compatibles.",
     "renameShopTitle": "Editar tienda",
     "editProductTitle": "Editar producto",
     "productNameLabel": "Nombre del producto",
@@ -137,7 +161,7 @@
     "resetBtn": "Restablecer todo",
     "customerCardLabel": "Número de tarjeta de cliente",
     "customerCardPlaceholder": "Tarjeta, código de barras o QR",
-    "customerCardHint": "Se guarda por tienda para acceso rápido y futuro código de barras/QR.",
+    "customerCardHint": "Se guarda por tienda para acceso rápido y código de barras/QR.",
     "customerCardTitle": "Tarjeta de {shop}",
     "customerCardFormat": "Tipo detectado: {format}",
     "copyCardNumber": "Copiar número",
@@ -145,7 +169,11 @@
     "scanCard": "Escanear QR / Código",
     "cardTypeDetected": "Detectado: {type}",
     "switchToQr": "Ver como QR",
-    "switchToBarcode": "Ver como código"
+    "switchToBarcode": "Ver como código",
+    "welcomeCountryTitle": "Bienvenido a Listed",
+    "welcomeCountryDesc": "Elige tu país para mostrar las tiendas populares de tu región. Siempre podrás añadir cualquier tienda manualmente o cambiarlo en Ajustes.",
+    "countrySkip": "Global / Omitir",
+    "countryContinue": "Continuar"
   },
   "scanner": {
     "title": "Escanear QR o Código de barras",
@@ -174,8 +202,6 @@
     "sms": "SMS"
   },
   "footer": {
-    "rateApp": "Valorar app",
-    "shareApp": "Compartir app",
     "follow": "Seguir:"
   },
   "settings": {
@@ -201,8 +227,8 @@
     "customSuggestions": "Sugerencias personalizadas ({count})",
     "remove": "Quitar",
     "dataManagement": "Gestión de datos",
-    "exportJson": "Exportar listas",
-    "importJson": "Importar listas",
+    "exportJson": "Guardar copia",
+    "importJson": "Importar copia",
     "copyJson": "Copiar lista",
     "pasteJson": "Pegar lista",
     "resetData": "Restablecer datos de la app",
@@ -231,7 +257,7 @@
     "clearedList": "Lista de {shop} vaciada",
     "noCompleted": "No hay productos completados para borrar.",
     "alreadyEmpty": "Esta lista ya está vacía.",
-    "exportedJson": "Listas exportadas como JSON",
+    "exportedJson": "Copia de seguridad guardada",
     "copiedJson": "Copia JSON guardada en el portapapeles",
     "importedLists": "{count} listas importadas",
     "copiedList": "Lista de \"{shop}\" copiada al portapapeles",
